@@ -48,6 +48,8 @@ export default function AboutPage() {
           Gia đình làm thêm thảo mộc xông nhà, xông tắm, ngâm chân, cùng vật phẩm phong thủy và thờ cúng.
         </p>
 
+        <img loading="lazy" src="/photos/xuong-chon-800.webp" alt="Chọn lọc thảo mộc khô trên nong" className="mt-6 aspect-[16/10] w-full rounded-2xl object-cover" />
+
         <h2 className="mt-8 text-2xl font-bold">2022: đưa lên sàn</h2>
         <div className="mt-3 flex flex-col items-start gap-5 sm:flex-row">
           <img
