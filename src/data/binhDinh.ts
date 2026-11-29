@@ -567,10 +567,11 @@ export const STORIES: Story[] = [
     },
     {
       "type": "img",
-      "src": "/dat-vo-binh-dinh/hat-boi-san-dinh.webp",
-      "width": 1280,
-      "height": 720,
-      "alt": "Nghệ sĩ hát bội trong một đêm diễn ở sân đình"
+      "src": "/dat-vo-binh-dinh/hat-boi-doan-phuoc-an-tuy-phuoc.webp",
+      "width": 900,
+      "height": 658,
+      "alt": "Sân khấu hát bội của đoàn tuồng Phước An trong một đêm diễn, khán giả ngồi xem",
+      "caption": "Một đêm diễn của Đoàn nghệ thuật tuồng Phước An, Tuy Phước. Ảnh: gia đình người viết."
     },
     {
       "type": "h2",
