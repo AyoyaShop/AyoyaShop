@@ -205,9 +205,9 @@ export const STORIES: Story[] = [
     },
     {
       "type": "img",
-      "src": "/dat-vo-binh-dinh/hu-ruou-ngam-thao-duoc.webp",
-      "width": 836,
-      "height": 1122,
+      "src": "/dat-vo-binh-dinh/hu-ruou-ngam-thao-duoc-xoa-bop.webp",
+      "width": 1280,
+      "height": 1024,
       "alt": "Hũ rượu ngâm thảo dược theo lối thủ công"
     },
     {
