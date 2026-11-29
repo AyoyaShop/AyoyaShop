@@ -65,7 +65,7 @@ export interface Story {
   notes: string[];
 }
 
-// Newest first; the first one is featured on the section page.
+// The first one is featured on the section page; the rest are listed under it.
 export const STORIES: Story[] = [
 {
   "slug": "vo-co-truyen-binh-dinh",
@@ -236,6 +236,258 @@ export const STORIES: Story[] = [
   "notes": [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Phần lịch sử viết theo các nguồn đã dẫn; phần võ đường là ký ức của người viết."
+  ]
+},
+{
+  "slug": "lich-su-binh-dinh-qua-cac-thoi-ky",
+  "topic": "lich-su",
+  "title": "Lịch sử Bình Định qua các thời kỳ: từ văn hóa Sa Huỳnh đến đất Tây Sơn",
+  "seoTitle": "Lịch sử Bình Định: Từ Sa Huỳnh, Champa đến Tây Sơn",
+  "description": "Tìm hiểu lịch sử Bình Định qua các thời kỳ: văn hóa Sa Huỳnh, kinh đô Champa Vijaya, phủ Hoài Nhơn, phong trào Tây Sơn và tên gọi Bình Định.",
+  "excerpt": "Các mốc chính: Sa Huỳnh, Champa, phủ Hoài Nhơn, Tây Sơn và tên gọi Bình Định.",
+  "published": "2026-11-30",
+  "lead": "Bình Định từng là vùng kinh đô của vương quốc Champa, là nơi khởi phát phong trào Tây Sơn, và được người đời gọi là miền \"đất võ, trời văn\".",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/thap-banh-it-binh-dinh.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Cụm tháp Bánh Ít, di tích kiến trúc Champa tại Bình Định",
+    "caption": "Cụm tháp Bánh Ít. Ảnh: [Ms Sarah Welch](https://commons.wikimedia.org/wiki/File:0040323_Thap_Banh_It_complex,_Nhon_Hoa,_Binh_Dinh_Vietnam_012.jpg), Wikimedia Commons, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Bài này tóm lại các mốc chính theo tư liệu đã công bố. Những giai đoạn lớn như Champa hay Tây Sơn sẽ có bài riêng."
+    },
+    {
+      "type": "h2",
+      "text": "1. Thời xa xưa: văn hóa Sa Huỳnh"
+    },
+    {
+      "type": "p",
+      "text": "Khảo cổ học cho thấy cách đây [trên 2.000 năm](https://www.vietnamplus.vn/lich-su-tinh-binh-dinh-mien-dat-vo-troi-van-giau-truyen-thong-post1023615.vnp), vùng đất Bình Định ngày nay đã có cư dân thuộc văn hóa Sa Huỳnh sinh sống."
+    },
+    {
+      "type": "h2",
+      "text": "2. Thời Champa và kinh đô Vijaya"
+    },
+    {
+      "type": "p",
+      "text": "Sau thời kỳ văn hóa Sa Huỳnh, vùng đất miền Trung tiếp tục trải qua những biến đổi về dân cư, văn hóa và tổ chức xã hội. Trong tiến trình ấy, nhà nước Champa hình thành, phát triển và giao lưu với nhiều nền văn hóa trong khu vực, trong đó có ảnh hưởng từ Ấn Độ và Trung Hoa."
+    },
+    {
+      "type": "p",
+      "text": "Vùng Bình Định gắn với giai đoạn Vijaya. [Thành Đồ Bàn](https://gialai.dcs.vn/gioi-thieu-tinh-binh-dinh/-/view-content/61303/lich-su-van-hoa-binh-dinh), kinh đô thời này, tồn tại gần 5 thế kỷ. Đến nay trên đất Bình Định vẫn còn nhiều cụm tháp Chăm, như Tháp Đôi, Bánh Ít, Cánh Tiên, Dương Long."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/thap-canh-tien-thanh-do-ban.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": "Tháp Cánh Tiên, di tích Champa trong khu thành Đồ Bàn",
+      "caption": "Tháp Cánh Tiên. Ảnh: [Ms Sarah Welch](https://commons.wikimedia.org/wiki/File:0040423_Thap_Canh_Tien_Cham_Hindu_temple,_Binh_Dinh_Vietnam_021.jpg), Wikimedia Commons, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/thap-doi-quy-nhon.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": "Tháp Đôi, di tích kiến trúc Champa ở Quy Nhơn",
+      "caption": "Tháp Đôi ở Quy Nhơn. Ảnh: [Ms Sarah Welch](https://commons.wikimedia.org/wiki/File:0040323_Thap_Doi_Cham_Hindu_complex,_Quy_Nhon,_Binh_Dinh_Vietnam_036.jpg), Wikimedia Commons, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "3. Năm 1471: phủ Hoài Nhơn ra đời"
+    },
+    {
+      "type": "p",
+      "text": "Năm 1471, sau khi Đại Việt mở rộng lãnh thổ về phía Nam, vua Lê Thánh Tông cho lập [phủ Hoài Nhơn](https://www.vietnamplus.vn/lich-su-tinh-binh-dinh-mien-dat-vo-troi-van-giau-truyen-thong-post1023615.vnp) gồm ba huyện Bồng Sơn, Phù Ly và Tuy Viễn. Từ đây, vùng đất này được tổ chức trong hệ thống hành chính của Đại Việt, và quá trình người Việt đến khai khẩn, lập làng, mở rộng cư trú tiếp tục diễn ra."
+    },
+    {
+      "type": "h2",
+      "text": "4. Thời các chúa Nguyễn"
+    },
+    {
+      "type": "li",
+      "text": "Năm 1602, chúa Nguyễn Hoàng đổi phủ Hoài Nhơn thành phủ Quy Nhơn."
+    },
+    {
+      "type": "li",
+      "text": "Năm 1651, chúa Nguyễn Phúc Tần đổi phủ Quy Nhơn thành phủ Quy Ninh."
+    },
+    {
+      "type": "li",
+      "text": "Năm 1742, chúa Nguyễn Phúc Khoát [cho lấy lại tên phủ Quy Nhơn](https://baogialai.com.vn/420-nam-danh-xung-quy-nhon-post376864.html), tên này được dùng suốt thời Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Một số tài liệu ghi mốc lấy lại tên là năm 1702, nhưng khi ấy chúa Nguyễn Phúc Khoát chưa ra đời."
+    },
+    {
+      "type": "h2",
+      "text": "5. Đất khởi nghiệp của phong trào Tây Sơn"
+    },
+    {
+      "type": "li",
+      "text": "Năm 1771, anh em Tây Sơn dấy nghĩa ở vùng Tây Sơn."
+    },
+    {
+      "type": "li",
+      "text": "Năm 1773, nghĩa quân chiếm phủ thành Quy Nhơn."
+    },
+    {
+      "type": "li",
+      "text": "Tháng 3/1776, Nguyễn Nhạc cho sửa chữa, mở rộng thành Đồ Bàn và đổi tên là thành Hoàng Đế."
+    },
+    {
+      "type": "li",
+      "text": "Năm 1778, nơi đây trở thành [kinh đô của vương triều Thái Đức](https://baotanglichsu.vn/vi/Articles/3127/11176/thanh-hoang-dje-va-nhung-ton-nghi.html) do Nguyễn Nhạc đứng đầu."
+    },
+    {
+      "type": "p",
+      "text": "Từ phủ Quy Nhơn, phong trào lan ra cả nước, gắn với tên tuổi Nguyễn Huệ, vua Quang Trung, và chiến thắng đại phá quân Thanh mùa xuân Kỷ Dậu 1789."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/bao-tang-quang-trung-tay-son.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Bảo tàng Quang Trung tại vùng đất Tây Sơn, Bình Định cũ",
+      "caption": "Bảo tàng Quang Trung. Ảnh: [Liftold](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_T%C3%A0ng_Quang_Trung.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "6. Tên \"Bình Định\" có từ bao giờ?"
+    },
+    {
+      "type": "li",
+      "text": "Năm 1799, sau khi chiếm thành Hoàng Đế, Nguyễn Ánh [đổi tên thành thành Bình Định](https://baotanglichsu.vn/vi/Articles/3127/11176/thanh-hoang-dje-va-nhung-ton-nghi.html)."
+    },
+    {
+      "type": "li",
+      "text": "Năm 1802, triều Nguyễn đặt dinh Bình Định; đến năm 1808 đổi thành trấn Bình Định."
+    },
+    {
+      "type": "li",
+      "text": "Năm 1832, dưới triều vua Minh Mạng, Bình Định trở thành một tỉnh."
+    },
+    {
+      "type": "p",
+      "text": "Như vậy, tên Bình Định đã có từ trước khi thành tên tỉnh. Thời Nguyễn, Bình Định được mở trường thi hương và cả trường thi võ để tuyển người tài. Trong thế kỷ 19, đô thị Quy Nhơn hình thành và trở thành trung tâm kinh tế của tỉnh."
+    },
+    {
+      "type": "h2",
+      "text": "7. Thời Pháp thuộc và những biến đổi hành chính"
+    },
+    {
+      "type": "p",
+      "text": "Trong thời Pháp thuộc, Bình Định trải qua nhiều thay đổi về địa giới và tổ chức hành chính, có thời điểm được gộp với vùng lân cận rồi lại tách ra. Sau năm 1945, Bình Định tiếp tục trải qua những biến động lịch sử cùng tiến trình chung của đất nước."
+    },
+    {
+      "type": "h2",
+      "text": "8. Từ Nghĩa Bình đến Gia Lai hôm nay"
+    },
+    {
+      "type": "li",
+      "text": "Cuối năm 1975, Bình Định hợp nhất với Quảng Ngãi thành tỉnh Nghĩa Bình."
+    },
+    {
+      "type": "li",
+      "text": "Ngày 30/6/1989, tỉnh Bình Định được tái lập."
+    },
+    {
+      "type": "li",
+      "text": "Từ ngày 1/7/2025, toàn bộ tỉnh Bình Định và tỉnh Gia Lai [được sắp xếp thành tỉnh Gia Lai mới](https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html)."
+    },
+    {
+      "type": "p",
+      "text": "Trong dòng chảy ấy, câu chuyện của gia đình tôi cũng gắn với đất võ Bình Định. Năm 1983, bác tôi lập võ đường Hồng Khanh tại huyện Hoài Nhơn, khi vùng đất này còn thuộc tỉnh Nghĩa Bình. Chuyện võ đường và những ký ức gia đình được kể riêng trong bài [võ cổ truyền Bình Định](/dat-vo-binh-dinh/vo-co-truyen-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "Tóm tắt các mốc"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Thời gian",
+          "Sự kiện"
+        ],
+        [
+          "Trên 2.000 năm trước",
+          "Cư dân văn hóa Sa Huỳnh"
+        ],
+        [
+          "Thời Champa",
+          "Kinh đô Vijaya, thành Đồ Bàn"
+        ],
+        [
+          "1471",
+          "Lập phủ Hoài Nhơn"
+        ],
+        [
+          "1602",
+          "Đổi thành phủ Quy Nhơn"
+        ],
+        [
+          "1742",
+          "Lấy lại tên phủ Quy Nhơn"
+        ],
+        [
+          "1771",
+          "Khởi nghĩa Tây Sơn"
+        ],
+        [
+          "1778",
+          "Thành Hoàng Đế là kinh đô triều Thái Đức"
+        ],
+        [
+          "1799",
+          "Có tên thành Bình Định"
+        ],
+        [
+          "1832",
+          "Lập tỉnh Bình Định"
+        ],
+        [
+          "1975 – 1989",
+          "Thuộc tỉnh Nghĩa Bình"
+        ],
+        [
+          "2025",
+          "Sắp xếp thành tỉnh Gia Lai mới"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Lịch sử tỉnh Bình Định, miền \"Đất võ, Trời văn\" giàu truyền thống](https://www.vietnamplus.vn/lich-su-tinh-binh-dinh-mien-dat-vo-troi-van-giau-truyen-thong-post1023615.vnp), VietnamPlus."
+    },
+    {
+      "type": "li",
+      "text": "[Thành Hoàng Đế và những tồn nghi](https://baotanglichsu.vn/vi/Articles/3127/11176/thanh-hoang-dje-va-nhung-ton-nghi.html), Bảo tàng Lịch sử Quốc gia."
+    },
+    {
+      "type": "li",
+      "text": "[420 năm danh xưng Quy Nhơn](https://baogialai.com.vn/420-nam-danh-xung-quy-nhon-post376864.html), Báo Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Lịch sử văn hóa Bình Định](https://gialai.dcs.vn/gioi-thieu-tinh-binh-dinh/-/view-content/61303/lich-su-van-hoa-binh-dinh), Trang thông tin điện tử Đảng bộ tỉnh."
+    },
+    {
+      "type": "li",
+      "text": "[Nghị quyết 202/2025/QH15 về sắp xếp đơn vị hành chính cấp tỉnh](https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html), LuatVietnam."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Phần lịch sử viết theo các nguồn đã dẫn, một số mốc năm giữa các tài liệu có thể chênh nhau; phần võ đường là câu chuyện của người viết."
   ]
 }
 ];
