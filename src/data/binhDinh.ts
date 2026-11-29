@@ -567,7 +567,7 @@ export const STORIES: Story[] = [
     },
     {
       "type": "img",
-      "src": "/dat-vo-binh-dinh/hat-boi-doan-phuoc-an-tuy-phuoc.webp",
+      "src": "/dat-vo-binh-dinh/hat-boi-phuoc-an-dem-dien.webp",
       "width": 900,
       "height": 658,
       "alt": "Sân khấu hát bội của đoàn tuồng Phước An trong một đêm diễn, khán giả ngồi xem",
