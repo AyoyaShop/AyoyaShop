@@ -5,11 +5,15 @@ import { CONTACT_INFO } from '../data';
 import { applySeo } from '../lib/seo';
 import { ABOUT_META } from '../lib/pageMeta';
 
-const WORKSHOP = '285 Bùi Đức Sơn, Phường Hoài Hảo, Thị xã Hoài Nhơn, Bình Định';
+// The new ward and province names, with the old ones beside them for returning customers. The map
+// searches by the new address alone.
+const WORKSHOP_MAP = '285 Bùi Đức Sơn, Phường Hoài Nhơn Tây, Gia Lai';
+const WORKSHOP =
+  '285 Bùi Đức Sơn, Phường Hoài Nhơn Tây, tỉnh Gia Lai (trước đây là Phường Hoài Hảo, Thị xã Hoài Nhơn, Bình Định)';
 
 const PLACES = [
-  { title: 'Cơ sở chế biến và đóng gói, Bình Định', address: WORKSHOP },
-  { title: 'Điểm giao dịch, TP.HCM', address: CONTACT_INFO.address }
+  { title: 'Cơ sở chế biến và đóng gói, Bình Định', address: WORKSHOP, map: WORKSHOP_MAP },
+  { title: 'Điểm giao dịch, TP.HCM', address: CONTACT_INFO.address, map: CONTACT_INFO.address }
 ];
 
 const mapEmbedSrc = (address: string) => `https://www.google.com/maps?q=${encodeURIComponent(address)}&output=embed`;
@@ -64,7 +68,7 @@ export default function AboutPage() {
             <div key={place.address} className="overflow-hidden rounded-2xl border border-ayoya-sand bg-ayoya-white">
               <iframe
                 title={`Bản đồ ${place.title}`}
-                src={mapEmbedSrc(place.address)}
+                src={mapEmbedSrc(place.map)}
                 className="aspect-[16/10] w-full"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
