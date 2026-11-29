@@ -185,6 +185,13 @@ export const STORIES: Story[] = [
       "text": "Điều tôi nhớ nhất là cái se lạnh của buổi sớm ở quê, tiếng bước chân đều tăm tắp, lưng áo ướt đẫm mồ hôi, và mùi dầu thảo dược thoang thoảng lúc cả nhóm ngồi nghỉ, tự xoa bóp cho nhau."
     },
     {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/san-tap-vo-luc-sang-som.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Roi tre và đao dựng bên sân tập lúc sáng sớm"
+    },
+    {
       "type": "p",
       "text": "Nay võ đường không mở lớp đại trà, không đi thi đấu. Gia đình giữ nếp tập và truyền lại cho con cháu ở quê, thuộc phường Hoài Nhơn Tây, tỉnh Gia Lai ngày nay. Chúng tôi không có giải thưởng lớn để kể, chỉ giữ tinh thần rèn thân. Đọc thêm [Chuyện nhà võ](/ve-chung-toi)."
     },
@@ -195,6 +202,13 @@ export const STORIES: Story[] = [
     {
       "type": "p",
       "text": "Sau buổi tập, khi người đã ráo mồ hôi hoặc đã tắm rửa sạch, chúng tôi xoa dầu vào những vùng cơ khớp mỏi. Dầu làm từ thảo dược chọn lọc, ngâm ủ tự nhiên 30 – 45 ngày. Tỷ lệ phối các vị là phần gia đình giữ riêng."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/hu-ruou-ngam-thao-duoc.webp",
+      "width": 836,
+      "height": 1122,
+      "alt": "Hũ rượu ngâm thảo dược theo lối thủ công"
     },
     {
       "type": "p",
@@ -636,6 +650,18 @@ export const STORIES: Story[] = [
     },
     {
       "type": "p",
+      "text": "Tết 2026 vừa rồi, ở Hoài Nhơn quê tôi có câu thai:"
+    },
+    {
+      "type": "quote",
+      "text": "Đào Duy Từ trí hơn người,\nMưu sâu bày lược rạng ngời sử xanh.\nLũy Thầy Nhật Lệ xây thành,\nMột lòng vì nước công danh muôn đời."
+    },
+    {
+      "type": "p",
+      "text": "Câu thai nhắc đến Đào Duy Từ (1572 – 1634), người [gắn bó sâu với đất Hoài Nhơn](https://baogialai.com.vn/dao-duy-tu-dat-lanh-hoai-nhon-post335731.html). Ông sinh ở Thanh Hóa, vào đất Tùng Châu chăn trâu cho một nhà phú hộ, rồi được quan Khám lý Trần Đức Hòa tiến cử lên chúa Nguyễn Phúc Nguyên. Ông giúp chúa Nguyễn đắp lũy Trường Dục và lũy Thầy ở Quảng Bình. Đền thờ ông ở Hoài Nhơn được xếp hạng di tích quốc gia năm 1994."
+    },
+    {
+      "type": "p",
       "text": "Cổ Nhơn là trò chơi dân gian gắn với ngày Tết ở một số nơi thuộc vùng Hoài Nhơn và An Nhơn xưa; nguồn gốc của nó chưa có kết luận thống nhất. Tôi nhắc đến ở đây không phải như một di sản đã được công nhận, mà vì nó giữ một nét sinh hoạt rất riêng của người quê tôi."
     },
     {
@@ -697,6 +723,10 @@ export const STORIES: Story[] = [
     {
       "type": "li",
       "text": "[Trình UNESCO đưa võ cổ truyền Bình Định thành di sản văn hóa thế giới](https://dantri.com.vn/doi-song/trinh-unesco-dua-vo-co-truyen-binh-dinh-thanh-di-san-van-hoa-the-gioi-20250329154226299.htm), Dân trí."
+    },
+    {
+      "type": "li",
+      "text": "[Đào Duy Từ và đất lành Hoài Nhơn](https://baogialai.com.vn/dao-duy-tu-dat-lanh-hoai-nhon-post335731.html), Báo Gia Lai."
     }
   ],
   "notes": [

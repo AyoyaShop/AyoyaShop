@@ -81,7 +81,7 @@ export function renderBlocks(blocks: ArticleBlock[]): ReactNode[] {
     else if (block.type === 'h2') out.push(<h2 key={i} className="mt-10 mb-3 text-2xl font-bold">{block.text}</h2>);
     else if (block.type === 'h3') out.push(<h3 key={i} className="mt-6 mb-2 text-lg font-bold">{block.text}</h3>);
     else if (block.type === 'quote')
-      out.push(<blockquote key={i} className="mb-4 border-l-4 border-ayoya-amber bg-ayoya-white py-3 pr-3 pl-4 italic">{block.text}</blockquote>);
+      out.push(<blockquote key={i} className="mb-4 border-l-4 border-ayoya-amber bg-ayoya-white py-3 pr-3 pl-4 whitespace-pre-line italic">{block.text}</blockquote>);
     else out.push(<p key={i} className="mb-4">{rich(block.text)}</p>);
   });
   closeList();
