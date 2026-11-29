@@ -20,6 +20,300 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "cach-phan-biet-nhang-sach-tu-nhien",
+    "title": "Cách phân biệt nhang sạch tự nhiên và nhang tẩm hóa chất: 5 dấu hiệu cần biết",
+    "seoTitle": "Cách phân biệt nhang sạch: 5 dấu hiệu cần biết",
+    "description": "Tìm hiểu cách phân biệt nhang sạch qua màu sắc, tăm tre, mùi hương và tàn nhang. Giải đáp nhang cuốn tàn có độc không và cách chọn nhang an toàn.",
+    "published": "2026-11-30",
+    "productIds": [
+      "nhang-tram-cao-cap",
+      "nhang-que",
+      "nhang-bo-que"
+    ],
+    "lead": "Nhang thắp mỗi ngày trên bàn thờ làm từ gì? Nhìn thế nào để chọn được loại dùng nguyên liệu tự nhiên? Nhang cuốn tàn có độc không?",
+    "hero": {
+      "src": "/articles/cach-phan-biet-nhang-sach-tu-nhien/nhang-tram-va-nhang-que-an-moc-huong.webp",
+      "alt": "Phân biệt nhang trầm hương và nhang quế tự nhiên qua màu sắc, tăm tre và nguyên liệu",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Cần nói trước: nhìn màu, ngửi mùi hay xem tàn chỉ giúp đánh giá sơ bộ, không đủ để khẳng định một cây nhang có hóa chất hay không. Muốn biết chắc, phải có thông tin thành phần, nơi sản xuất và kết quả kiểm nghiệm."
+      },
+      {
+        "type": "h2",
+        "text": "1. Nhang sạch tự nhiên là gì?"
+      },
+      {
+        "type": "p",
+        "text": "Nhang tự nhiên thường làm từ bột trầm, bột quế, bột gỗ thơm hoặc lá cây. Muốn bột kết thành cây cần thêm chất kết dính, ví dụ bột vỏ cây bời lời, và tăm tre nếu là nhang cây. Khi chọn, bạn xem:"
+      },
+      {
+        "type": "li",
+        "text": "Nguyên liệu tạo hương là gì."
+      },
+      {
+        "type": "li",
+        "text": "Chất kết dính là gì."
+      },
+      {
+        "type": "li",
+        "text": "Có dùng phẩm màu, hương liệu tổng hợp không."
+      },
+      {
+        "type": "li",
+        "text": "Ai sản xuất, sản xuất ở đâu."
+      },
+      {
+        "type": "li",
+        "text": "Có kết quả kiểm nghiệm không."
+      },
+      {
+        "type": "p",
+        "text": "Chữ \"tự nhiên\" hay \"thảo mộc\" trên bao bì chưa phải là bằng chứng an toàn. Nhang làm từ nguyên liệu tự nhiên khi cháy vẫn sinh khói và bụi mịn."
+      },
+      {
+        "type": "h2",
+        "text": "2. Năm dấu hiệu quan sát khi chọn nhang"
+      },
+      {
+        "type": "h3",
+        "text": "Dấu hiệu 1: Màu thân nhang"
+      },
+      {
+        "type": "li",
+        "text": "Nhang trầm thường nâu trầm hoặc nâu vàng, nhang quế nâu đỏ. Màu có thể không đều hoàn toàn do nguyên liệu."
+      },
+      {
+        "type": "li",
+        "text": "Màu quá rực, đều bất thường, hoặc dính màu ra tay và bao bì: hãy hỏi người bán về chất tạo màu."
+      },
+      {
+        "type": "li",
+        "text": "Màu nâu tự nhiên vẫn chưa chứng minh được cây nhang không có phụ gia."
+      },
+      {
+        "type": "h3",
+        "text": "Dấu hiệu 2: Tăm tre và bề mặt cây nhang"
+      },
+      {
+        "type": "li",
+        "text": "Tăm để mộc thường vàng nhạt hoặc vàng nâu. Tăm có màu nổi bật thì hỏi xem có dùng phẩm màu không."
+      },
+      {
+        "type": "li",
+        "text": "Bột nhang bám đều trên thân tăm."
+      },
+      {
+        "type": "li",
+        "text": "Nhang không ẩm, mốc, không có mùi lạ."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-phan-biet-nhang-sach-tu-nhien/quan-sat-mau-than-nhang-va-tam-tre.webp",
+        "alt": "Quan sát màu thân nhang và tăm tre khi chọn nhang",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h3",
+        "text": "Dấu hiệu 3: Mùi khi chưa đốt"
+      },
+      {
+        "type": "li",
+        "text": "Trầm thơm mùi gỗ ấm, quế thơm cay ấm, nhang lá và thảo mộc thơm mùi lá, vỏ cây."
+      },
+      {
+        "type": "li",
+        "text": "Mùi quá nồng, gắt, giống nước hoa: nên thận trọng và hỏi rõ thành phần tạo hương."
+      },
+      {
+        "type": "li",
+        "text": "Mùi dịu cũng chưa chắc là không có hương liệu tổng hợp."
+      },
+      {
+        "type": "h3",
+        "text": "Dấu hiệu 4: Khói và mùi khi đốt"
+      },
+      {
+        "type": "li",
+        "text": "Khói quá dày, mùi gắt, làm cay mắt, khó chịu mũi họng: dừng thắp và mở cửa."
+      },
+      {
+        "type": "li",
+        "text": "Xem nhang cháy đều hay hay tắt giữa chừng."
+      },
+      {
+        "type": "p",
+        "text": "Lượng khói còn tùy nguyên liệu, độ ẩm, kích thước cây nhang và độ thoáng của phòng. Ít khói không có nghĩa là không phát bụi mịn."
+      },
+      {
+        "type": "h3",
+        "text": "Dấu hiệu 5: Tàn nhang"
+      },
+      {
+        "type": "p",
+        "text": "Có cây rụng tàn sớm, có cây giữ tàn dài rồi cong lại. Hình dạng tàn phụ thuộc thành phần bột, chất kết dính, độ mịn, độ nén và độ ẩm. Chỉ nhìn tàn thì không kết luận được nhang sạch hay nhang hóa chất."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-phan-biet-nhang-sach-tu-nhien/nguyen-lieu-lam-nhang-vo-que-tram-huong.webp",
+        "alt": "Nguyên liệu làm nhang: vỏ quế, trầm hương, bột bời lời và tăm tre",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "3. Nhang cuốn tàn có độc không?"
+      },
+      {
+        "type": "p",
+        "text": "Cuốn tàn là hình dạng của phần tro. Độc hay không lại tùy cây nhang chứa gì và khi cháy sinh ra gì. Vì vậy nhang cuốn tàn chưa chắc có hóa chất độc, nhang rụng tàn cũng chưa chắc không có phụ gia."
+      },
+      {
+        "type": "p",
+        "text": "Đừng chọn nhang chỉ vì tàn cong đẹp. Nếu không muốn dùng loại có phụ gia tạo cuốn tàn, hãy hỏi thẳng người bán về công thức."
+      },
+      {
+        "type": "h2",
+        "text": "4. Khói nhang ảnh hưởng không khí trong nhà thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Mọi loại nhang khi cháy đều sinh khói, gồm các hạt bụi rất nhỏ và khí. Lượng phát ra nhiều hay ít tùy loại nhang và cách đốt."
+      },
+      {
+        "type": "li",
+        "text": "[Nghiên cứu tại các nhà ở Hà Nội](https://doi.org/10.1016/j.buildenv.2021.108228) (Building and Environment, 2021) ghi nhận việc đốt nhang làm tăng bụi mịn PM2.5 trong nhà."
+      },
+      {
+        "type": "li",
+        "text": "[Nghiên cứu đo khói của nhiều loại nhang](https://doi.org/10.1016/S0048-9697%2802%2900043-8) (Science of the Total Environment, 2002) cho thấy lượng bụi phát ra chênh nhau nhiều giữa các loại."
+      },
+      {
+        "type": "li",
+        "text": "[Cơ quan Bảo vệ Môi trường Hoa Kỳ](https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm) khuyên bảo đảm thông gió khi đốt nhang, nến trong nhà."
+      },
+      {
+        "type": "p",
+        "text": "Người bị hen suyễn hay bệnh hô hấp, trẻ nhỏ và người cao tuổi nên hạn chế hít khói nhang."
+      },
+      {
+        "type": "h2",
+        "text": "5. Chọn và thắp nhang cho bàn thờ, căn hộ chung cư"
+      },
+      {
+        "type": "li",
+        "text": "Chọn loại ghi rõ thành phần, nơi sản xuất và có mùi cả nhà thấy dễ chịu."
+      },
+      {
+        "type": "li",
+        "text": "Thắp vừa đủ, không thắp nhiều cây cùng lúc."
+      },
+      {
+        "type": "li",
+        "text": "Mở cửa hoặc bật quạt hút cho thoáng, không thắp trong phòng đóng kín."
+      },
+      {
+        "type": "li",
+        "text": "Đặt bát hương vững, xa rèm, giấy, vải; xa trẻ nhỏ và thú cưng."
+      },
+      {
+        "type": "li",
+        "text": "Không để nhang cháy khi không có người trông."
+      },
+      {
+        "type": "li",
+        "text": "Trong nhà có người ho, cay mắt hay khó thở thì tắt nhang và thông gió."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-phan-biet-nhang-sach-tu-nhien/thap-nhang-vua-du-trong-phong-thoang.webp",
+        "alt": "Thắp nhang vừa đủ và mở cửa cho phòng thông thoáng",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "type": "p",
+        "text": "Đang phân vân mùi nào, xem thêm bài [chọn nhang bàn thờ: nhang trầm hay nhang quế](/bai-viet/chon-nhang-ban-tho)."
+      },
+      {
+        "type": "h2",
+        "text": "6. Ba loại nhang của Ayoya ghi rõ thành phần"
+      },
+      {
+        "type": "p",
+        "text": "Cả ba thuộc thương hiệu An Mộc Hương, sản xuất tại Long An:"
+      },
+      {
+        "type": "li",
+        "text": "[Nhang Trầm Hương Cao Cấp](/san-pham/nhang-tram-cao-cap): bột trầm hương tự nhiên, keo bời lời, tăm tre. Hộp 50 cây, dài 30cm, giá 95.000đ."
+      },
+      {
+        "type": "li",
+        "text": "[Nhang Quế Cao Cấp](/san-pham/nhang-que): 90% vỏ quế, 10% keo bời lời và tăm tre. Hộp 180 cây, giá 109.000đ."
+      },
+      {
+        "type": "li",
+        "text": "[Nhang Vỏ & Lá Quế Dạng Bó](/san-pham/nhang-bo-que): 90% vỏ và lá quế, 10% keo bời lời và tăm tre. Bó 180 cây, giá 67.000đ."
+      },
+      {
+        "type": "p",
+        "text": "Nhang không dùng hóa chất giữ màu nên màu có thể nhạt dần theo thời gian. Đó là đặc điểm của sản phẩm, không phải lỗi. Giá có thể thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "7. Câu hỏi thường gặp"
+      },
+      {
+        "type": "h3",
+        "text": "Nhang sạch có hoàn toàn không có khói không?"
+      },
+      {
+        "type": "p",
+        "text": "Không. Đã đốt là có khói. Ít khói cũng không có nghĩa là không có bụi mịn."
+      },
+      {
+        "type": "h3",
+        "text": "Nhang từ nguyên liệu tự nhiên thắp trong phòng kín được không?"
+      },
+      {
+        "type": "p",
+        "text": "Không nên. Phòng đóng kín, thiếu thông gió làm khói đọng lại, dù là loại nhang nào."
+      },
+      {
+        "type": "h3",
+        "text": "Nhang nhạt màu dần có phải là nhang sạch không?"
+      },
+      {
+        "type": "p",
+        "text": "Màu nhạt dần có thể do không dùng chất giữ màu, nhưng riêng dấu hiệu này chưa đủ để biết toàn bộ thành phần."
+      },
+      {
+        "type": "h3",
+        "text": "Nhà có trẻ nhỏ nên làm gì?"
+      },
+      {
+        "type": "p",
+        "text": "Thắp ít, giữ phòng thoáng, không để trẻ ở gần khói. Trẻ ho hoặc cay mắt khi thắp nhang thì ngừng thắp ở chỗ đó."
+      },
+      {
+        "type": "h2",
+        "text": "Tóm lại"
+      },
+      {
+        "type": "p",
+        "text": "Đừng kết luận chỉ từ màu, mùi hay tàn nhang. Ưu tiên loại ghi rõ thành phần và nơi sản xuất, thắp vừa đủ và giữ phòng thông thoáng."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+      "Nội dung mang tính tham khảo, không thay thế kết quả kiểm nghiệm sản phẩm hoặc tư vấn chuyên môn về không khí và sức khỏe."
+    ]
+  },
+  {
     "slug": "cach-xong-hoi-giai-cam-tai-nha",
     "title": "Xông hơi thảo dược tại nhà: Cách làm an toàn và 5 sai lầm cần tránh",
     "seoTitle": "Cách xông hơi giải cảm tại nhà: 5 sai lầm cần tránh",
