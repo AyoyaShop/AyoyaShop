@@ -571,7 +571,7 @@ export const STORIES: Story[] = [
       "width": 900,
       "height": 658,
       "alt": "Sân khấu hát bội của đoàn tuồng Phước An trong một đêm diễn, khán giả ngồi xem",
-      "caption": "Một đêm diễn của Đoàn nghệ thuật tuồng Phước An, Tuy Phước. Ảnh: gia đình người viết."
+      "caption": "Một đêm diễn của Đoàn nghệ thuật tuồng Phước An, Tuy Phước."
     },
     {
       "type": "h2",
