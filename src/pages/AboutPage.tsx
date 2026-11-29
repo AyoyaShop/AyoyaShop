@@ -19,10 +19,10 @@ const PLACES = [
     note: 'Thảo dược được chọn lọc, phối chế theo công thức gia đình và đóng gói tại đây trước khi gửi đi khắp cả nước. Nhang, nụ trầm và nụ quế được làm tại Long An.'
   },
   {
-    title: 'Điểm giao dịch, TP.HCM',
+    title: 'Showroom giao dịch, TP.HCM',
     address: CONTACT_INFO.address,
     map: CONTACT_INFO.address,
-    note: 'Điểm giao dịch cho khách khu vực TP.HCM. Bạn nhắn Zalo trước khi ghé.'
+    note: 'Khách khu vực TP.HCM có thể ghé xem sản phẩm trực tiếp và được tư vấn tận nơi.'
   }
 ];
 
