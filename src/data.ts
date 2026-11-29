@@ -298,7 +298,7 @@ export const PRODUCTS = [
     ingredients:
       '21 vị thảo mộc 100% tự nhiên: sả, hương nhu, bạc hà, tía tô, kinh giới, gừng, quế chi, đại hồi, vỏ bưởi, ngải cứu, lá tre, lá bưởi, bạch chỉ, huyết đằng, cúc tần, khuynh diệp, trần bì, lá ổi, ngũ trảo, hoa cúc, hoa nhài.',
     usage:
-      'Cho gói xông nấu cùng 5-6 lít nước, đậy nắp nấu sôi rồi xông. Trùm chăn kín, mở hé vung cho hơi thoát ra vừa sức chịu đựng, xông 10-15 phút. Sau khi xông, dùng nước xông pha loãng để tắm/lau người trong vòng 2 tiếng. Không xông quá 3 lần/tuần, không xông khi vừa ăn no, đang say hoặc sốt cao.',
+      'Cho gói xông nấu cùng 5-6 lít nước, đậy nắp nấu sôi rồi xông. Trùm chăn kín, mở hé vung cho hơi thoát ra vừa sức chịu đựng, xông 10-15 phút. Không tắm ngay. Sau khi xông 2 tiếng, pha loãng nước xông và tắm nhanh, không cần tắm lại bằng nước.Không xông quá 3 lần/tuần, không xông khi vừa ăn no, đang say hoặc sốt cao.',
     warnings:
       'Không xông liên tục mỗi ngày. Phụ nữ sau sinh nên tham khảo ý kiến người có chuyên môn trước khi dùng (sinh thường nên đợi 5-7 ngày, sinh mổ đợi vết mổ khô hẳn). Tránh xông khi đang sốt cao hoặc say rượu.',
     origin: 'Hạn sử dụng 18 tháng. Sử dụng trong vòng 3 tháng sau khi mở túi, bảo quản nơi khô ráo.',
