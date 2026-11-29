@@ -20,6 +20,310 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "cach-xong-hoi-giai-cam-tai-nha",
+    "title": "Xông hơi thảo dược tại nhà: Cách làm an toàn và 5 sai lầm cần tránh",
+    "seoTitle": "Cách xông hơi giải cảm tại nhà: 5 sai lầm cần tránh",
+    "description": "Tìm hiểu cách xông hơi thảo dược tại nhà, thời gian phù hợp, cách tắm sau khi xông và 5 sai lầm cần tránh để bảo vệ sức khỏe.",
+    "published": "2026-11-29",
+    "productIds": [
+      "la-xong-moc-an"
+    ],
+    "lead": "Trời đổi mùa hay người mỏi mệt, nhiều gia đình Việt lại nấu một nồi lá xông. Việc này quen thuộc, nhưng làm vội dễ bị bỏng, choáng hoặc nhiễm lạnh.",
+    "hero": {
+      "src": "/articles/cach-xong-hoi-giai-cam-tai-nha/thao-duoc-xong-tam-moc-an-va-la-thom.webp",
+      "alt": "Thảo dược xông tắm Mộc An với các loại lá thơm dùng trong phương pháp xông và tắm thảo mộc",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Xông có chữa được cảm không, xông thế nào, bao giờ mới tắm, ai không nên xông? Bài này trả lời từng câu. Phần cách làm ghi theo tờ hướng dẫn đi kèm gói lá xông và tắm thảo dược Mộc An."
+      },
+      {
+        "type": "h2",
+        "text": "1. Xông hơi thảo dược có chữa được cảm không?"
+      },
+      {
+        "type": "p",
+        "text": "Không nên xem xông hơi là cách chữa cảm. Hơi ấm và mùi thơm của lá có thể giúp bạn dễ chịu, thư giãn, nước lá dùng để tắm cho sạch thơm. Nhưng chưa có bằng chứng chắc chắn rằng xông giúp hết cảm hay nhanh khỏi hơn."
+      },
+      {
+        "type": "li",
+        "text": "[Tổng quan Cochrane](https://www.cochrane.org/evidence/CD001728_heated-humidified-air-common-cold) về hít khí ẩm, nóng khi bị cảm lạnh không thấy lợi ích hay tác hại rõ ràng."
+      },
+      {
+        "type": "li",
+        "text": "[Cơ quan y tế Anh (NHS) và Hiệp hội Bỏng Anh](https://www.royaldevon.nhs.uk/news/nhs-and-british-burn-association-issue-public-safety-warning-steam-inhalation-causes-burns/) khuyên không dùng cách hít hơi nước nóng để trị ho, cảm vì nguy cơ bỏng, nhất là ở trẻ em."
+      },
+      {
+        "type": "p",
+        "text": "Nếu sốt, ho nhiều, khó thở hoặc bệnh kéo dài, hãy đi khám thay vì xông ở nhà."
+      },
+      {
+        "type": "h2",
+        "text": "2. Khi nào không nên xông?"
+      },
+      {
+        "type": "p",
+        "text": "Không xông khi:"
+      },
+      {
+        "type": "li",
+        "text": "Đang sốt cao."
+      },
+      {
+        "type": "li",
+        "text": "Đang say rượu bia."
+      },
+      {
+        "type": "li",
+        "text": "Vừa ăn no."
+      },
+      {
+        "type": "li",
+        "text": "Đã xông đủ 3 lần trong tuần."
+      },
+      {
+        "type": "p",
+        "text": "Nên hỏi bác sĩ trước nếu bạn có bệnh tim, huyết áp, hen hay bệnh hô hấp, đang mang thai, mới sinh, mới ốm dậy, tuổi cao sức yếu, hoặc da đang có vết thương, viêm. Không xông cho trẻ em."
+      },
+      {
+        "type": "h2",
+        "text": "3. Cách xông hơi tại nhà theo từng bước"
+      },
+      {
+        "type": "h3",
+        "text": "Chuẩn bị"
+      },
+      {
+        "type": "li",
+        "text": "Một gói lá xông, nồi có nắp, 5 – 6 lít nước."
+      },
+      {
+        "type": "li",
+        "text": "Chăn, khăn khô, quần áo sạch."
+      },
+      {
+        "type": "li",
+        "text": "Một ly nước ấm nhỏ, uống trước khi xông."
+      },
+      {
+        "type": "li",
+        "text": "Chỗ kín gió, sàn khô. Không để trẻ nhỏ, thú nuôi quanh nồi; nên có người nhà ở gần."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 1: Nấu nước lá"
+      },
+      {
+        "type": "p",
+        "text": "Cho gói xông vào nồi cùng 5 – 6 lít nước, đậy nắp và nấu sôi."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-xong-hoi-giai-cam-tai-nha/noi-nuoc-la-xong-day-nap-tren-bep.webp",
+        "alt": "Nồi nước lá xông đậy nắp trên bếp vững chắc",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h3",
+        "text": "Bước 2: Đặt nồi, trùm chăn, mở hé vung"
+      },
+      {
+        "type": "li",
+        "text": "Tắt bếp, bưng nồi cẩn thận đến chỗ xông, đặt trên mặt phẳng vững, trước mặt chỗ ngồi. Không đặt nồi trên đùi, trên giường hay ghế dễ đổ."
+      },
+      {
+        "type": "li",
+        "text": "Ngồi cho chắc, giữ khoảng cách để tay chân không chạm vào nồi."
+      },
+      {
+        "type": "li",
+        "text": "Trùm chăn kín, tránh gió lùa, rồi từ từ mở hé vung cho hơi nước thoát ra, nóng vừa mức chịu được."
+      },
+      {
+        "type": "li",
+        "text": "Nóng quá thì đậy vung lại hoặc mở chăn ra ngay."
+      },
+      {
+        "type": "p",
+        "text": "Hơi của nồi nước vừa sôi rất nóng. Đừng mở bung cả vung một lúc và đừng cúi sát mặt vào nồi."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 3: Xông 10 – 15 phút"
+      },
+      {
+        "type": "li",
+        "text": "Hít thở sâu, đều."
+      },
+      {
+        "type": "li",
+        "text": "Xông khoảng 10 – 15 phút tùy cơ địa, không cần cố cho đủ giờ."
+      },
+      {
+        "type": "li",
+        "text": "Theo tờ hướng dẫn, nên cởi đồ khi xông để hiệu quả hơn."
+      },
+      {
+        "type": "li",
+        "text": "Thấy choáng, mệt lả, tim đập nhanh, buồn nôn hoặc khó thở: dừng ngay, mở chăn, ra chỗ thoáng và gọi người nhà. Không đỡ thì đi khám."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 4: Lau khô, uống trà gừng"
+      },
+      {
+        "type": "li",
+        "text": "Mở chăn, lau khô người, mặc lại quần áo."
+      },
+      {
+        "type": "li",
+        "text": "Uống một ly trà gừng ít đường. Mỗi gói Mộc An có tặng kèm trà gừng."
+      },
+      {
+        "type": "li",
+        "text": "Nghỉ ngơi ở nơi không có gió lùa."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-xong-hoi-giai-cam-tai-nha/nghi-ngoi-uong-tra-gung-sau-khi-xong.webp",
+        "alt": "Nghỉ ngơi và uống trà gừng ấm sau khi xông",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "4. Xông hơi xong có nên tắm không?"
+      },
+      {
+        "type": "p",
+        "text": "Không tắm ngay sau khi vừa xông xong. Cách làm theo tờ hướng dẫn:"
+      },
+      {
+        "type": "li",
+        "text": "Đợi 2 tiếng sau khi xông."
+      },
+      {
+        "type": "li",
+        "text": "Pha loãng nước xông cho vừa ấm, thử bằng tay trước."
+      },
+      {
+        "type": "li",
+        "text": "Tắm nhanh ở nơi kín gió."
+      },
+      {
+        "type": "li",
+        "text": "Không cần tắm lại bằng nước khác."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-xong-hoi-giai-cam-tai-nha/thau-nuoc-thao-moc-tam-sau-khi-xong.webp",
+        "alt": "Thau nước thảo mộc pha ấm và khăn sạch để tắm sau khi xông",
+        "width": 1280,
+        "height": 1024
+      },
+      {
+        "type": "p",
+        "text": "Nếu da ngứa, đỏ hoặc rát khi tắm nước lá thì rửa lại bằng nước sạch và ngưng dùng."
+      },
+      {
+        "type": "h2",
+        "text": "5. Năm sai lầm cần tránh khi xông hơi"
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 1: Xông càng lâu càng tốt"
+      },
+      {
+        "type": "p",
+        "text": "Ngồi lâu trong chăn làm ra nhiều mồ hôi, dễ choáng và mệt. Giữ trong khoảng 10 – 15 phút, thấy khó chịu thì dừng sớm."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 2: Xông xong tắm ngay, ra gió hoặc vào phòng máy lạnh"
+      },
+      {
+        "type": "p",
+        "text": "Người đang nóng, đang ra mồ hôi, gặp nước hay gió lạnh dễ bị lạnh người. Lau khô, mặc đồ, nghỉ ngơi rồi 2 tiếng sau mới tắm."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 3: Ngày nào cũng xông"
+      },
+      {
+        "type": "p",
+        "text": "Không xông liên tục mỗi ngày. Một tuần tối đa 3 lần."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 4: Xông khi sốt cao, đang say hoặc vừa ăn no"
+      },
+      {
+        "type": "p",
+        "text": "Sốt cao mà xông sẽ khiến người nóng thêm. Đang say thì khó giữ thăng bằng, dễ đụng đổ nồi. Vừa ăn no dễ tức bụng, buồn nôn."
+      },
+      {
+        "type": "h3",
+        "text": "Sai lầm 5: Sau sinh xông quá sớm"
+      },
+      {
+        "type": "p",
+        "text": "Theo tờ hướng dẫn, sinh thường sau 5 – 7 ngày, sinh mổ sau 10 ngày mới bắt đầu xông, khi xông lấy khăn che vết mổ. Đây là mốc sớm nhất, không phải ai cũng phù hợp: hãy hỏi bác sĩ trước, và chưa xông khi vết mổ chưa khô, người còn yếu hay chóng mặt."
+      },
+      {
+        "type": "h2",
+        "text": "6. Lá xông và tắm thảo dược Mộc An"
+      },
+      {
+        "type": "p",
+        "text": "Gói Mộc An gồm thảo mộc khô, trong đó có sả, hương nhu, bạc hà, tía tô, kinh giới, gừng, quế chi, ngải cứu, khuynh diệp, trần bì, vỏ bưởi, lá tre, lá ổi, cúc tần, ngũ trảo, bạch chỉ, huyết đằng, hoa cúc và hoa nhài."
+      },
+      {
+        "type": "li",
+        "text": "Một gói dùng cho một lần xông và tắm; muốn dùng nhẹ có thể chia 2 – 3 lần."
+      },
+      {
+        "type": "li",
+        "text": "Hạn sử dụng 18 tháng. Mở túi rồi dùng trong 3 tháng, để nơi khô ráo, thoáng mát."
+      },
+      {
+        "type": "li",
+        "text": "Giá: gói dùng thử 43.000đ, combo 3 gói 125.000đ, 4 gói 160.000đ."
+      },
+      {
+        "type": "li",
+        "text": "Mỗi gói tặng kèm trà gừng; mua từ 4 gói được tặng thêm 1 thẻ rùa phong thủy cho đơn hàng."
+      },
+      {
+        "type": "p",
+        "text": "[Xem và đặt Thảo Dược Xông và Tắm Cơ Thể Mộc An](/san-pham/la-xong-moc-an). Giá có thể thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "7. Xông cơ thể khác xông nhà thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Lá xông Mộc An dùng để nấu nước xông người và tắm. Xông nhà là đốt thảo dược trên than để tạo khói thơm trong nhà, dùng loại khác: [Thảo Dược Xông Nhà Như Ý - Cát Tường](/san-pham/thao-moc-xong-nha). Không dùng lẫn hai loại. Xem thêm bài [một gói xông nhà dùng mấy lần](/bai-viet/mot-goi-xong-nha-dung-may-lan)."
+      },
+      {
+        "type": "h2",
+        "text": "Tóm lại"
+      },
+      {
+        "type": "p",
+        "text": "Xông hơi thảo dược là cách thư giãn quen thuộc, không thay cho thuốc hay việc đi khám. Nhớ bốn điều: cẩn thận với nồi nước sôi, xông 10 – 15 phút, đợi 2 tiếng mới tắm, và tối đa 3 lần mỗi tuần."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+      "Nội dung mang tính tham khảo, không thay thế tư vấn, chẩn đoán hoặc điều trị y tế."
+    ]
+  },
+  {
     "slug": "cach-su-dung-dau-goi-thao-duoc-moc-an",
     "title": "Cách sử dụng dầu gội thảo dược Mộc An dạng túi lọc đúng cách",
     "seoTitle": "Cách sử dụng dầu gội thảo dược Mộc An dạng túi lọc",
