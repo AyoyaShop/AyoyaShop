@@ -489,6 +489,434 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Phần lịch sử viết theo các nguồn đã dẫn, một số mốc năm giữa các tài liệu có thể chênh nhau; phần võ đường là câu chuyện của người viết."
   ]
+},
+{
+  "slug": "di-san-van-hoa-binh-dinh",
+  "topic": "di-san-van-hoa",
+  "title": "Di sản văn hóa Bình Định: Tiếng bài chòi, câu hát bội và hào khí ngày hội",
+  "seoTitle": "Di sản văn hóa Bình Định: Bài chòi, hát bội và lễ hội",
+  "description": "Khám phá di sản văn hóa Bình Định qua bài chòi, hát bội, lễ hội Đống Đa, tháp Chăm và những nét sinh hoạt dân gian ngày Tết.",
+  "excerpt": "Tiếng bài chòi, câu hát bội, ngày hội Đống Đa, tháp Chăm và trò Cổ Nhơn ngày Tết.",
+  "published": "2026-11-30",
+  "lead": "Nhắc đến Bình Định, nhiều người nghĩ ngay đến những đường quyền, những võ đường lâu đời và hào khí Tây Sơn. Nhưng đất này còn có tiếng trống hát bội trong đêm diễn, câu hô bài chòi rộn ràng sân đình ngày Tết, lễ hội đầu xuân và những ngọn tháp Chăm đứng qua nhiều thế kỷ.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/bai-choi-hoi-an.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Anh hiệu và người chơi trong hội bài chòi ở Hội An",
+    "caption": "Hội bài chòi ở Hội An, di sản chung của Trung Bộ. Ảnh: [Lê Tấn Lộc](https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An_3.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Văn hóa của một vùng đất không chỉ nằm trong sách sử hay những tấm bằng công nhận. Nó còn ở cách người dân vui Tết, ở lời ca truyền từ đời này sang đời khác, ở lễ hội chung và ở những ký ức tưởng rất nhỏ của mỗi gia đình."
+    },
+    {
+      "type": "h2",
+      "text": "1. Bài chòi: tiếng hô dân gian vang ra thế giới"
+    },
+    {
+      "type": "p",
+      "text": "Ngày Tết ở miền Trung, bạn có thể gặp những chiếc chòi nhỏ dựng quanh sân, tiếng trống thúc, tiếng người xem trò chuyện và giọng anh hiệu, chị hiệu cất lên những câu hô đầy ngẫu hứng. Đó là hội bài chòi."
+    },
+    {
+      "type": "p",
+      "text": "Bài chòi kết hợp âm nhạc, thơ ca, diễn xướng và trò chơi. Người tham gia ngồi trong chòi tre, nghe anh hiệu hoặc chị hiệu rút thẻ bài rồi hô những câu thai tương ứng. Sức hấp dẫn nằm ở giọng hô, cách ứng tác linh hoạt, những câu thơ dí dỏm và sự đối đáp tự nhiên giữa người diễn với người xem."
+    },
+    {
+      "type": "p",
+      "text": "Ngày 7/12/2017, [Nghệ thuật Bài chòi Trung Bộ Việt Nam](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222) được UNESCO ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại. Đây là di sản chung của nhiều tỉnh miền Trung, trong đó Bình Định là nơi có truyền thống thực hành và gìn giữ bài chòi."
+    },
+    {
+      "type": "p",
+      "text": "Một di sản chỉ thật sự sống khi còn người muốn nghe, muốn hát và muốn truyền lại cho con cháu."
+    },
+    {
+      "type": "h2",
+      "text": "2. Hát bội Bình Định: sân khấu của những vai diễn hào hùng"
+    },
+    {
+      "type": "p",
+      "text": "Nếu bài chòi gần với không khí hội hè, hát bội đưa người xem vào một sân khấu giàu tính ước lệ, nơi từng động tác, ánh mắt, bộ râu, màu mặt và nhịp trống đều có ý nghĩa riêng. Hát bội, còn gọi là tuồng, kết hợp diễn xuất, ca hát, múa và âm nhạc."
+    },
+    {
+      "type": "p",
+      "text": "Một ánh mắt, một cái vuốt râu hay một nhịp chân cũng diễn tả được sự uy nghiêm, giận dữ hay đau đớn. Chính ngôn ngữ tượng trưng ấy làm nên nét riêng của hát bội."
+    },
+    {
+      "type": "p",
+      "text": "Truyền thống hát bội ở đây gắn với tên tuổi danh nhân Đào Tấn, người quê Tuy Phước, một tác gia và nhà hoạt động sân khấu có đóng góp đặc biệt cho nghệ thuật tuồng Việt Nam."
+    },
+    {
+      "type": "p",
+      "text": "Năm 2014, [Hát bội Bình Định được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia](https://tuoitre.vn/hat-boi-binh-dinh-la-di-san-van-hoa-phi-vat-the-quoc-gia-968010.htm). Ngày nay, nghệ nhân và những người yêu tuồng vẫn gìn giữ, truyền dạy; những đêm diễn trong dịp lễ hội vẫn là lúc khán giả gặp lại câu hát cổ."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/hat-boi-san-dinh.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Nghệ sĩ hát bội trong một đêm diễn ở sân đình"
+    },
+    {
+      "type": "h2",
+      "text": "3. Lễ hội Đống Đa Tây Sơn: hào khí mùa xuân"
+    },
+    {
+      "type": "p",
+      "text": "Đầu năm, Tây Sơn thành điểm hẹn của người dân và du khách khi [Lễ hội Đống Đa](https://baogialai.com.vn/diem-tin-trua-hon-10000-luot-nguoi-tray-hoi-dong-da-mung-5-tet-post580559.html) diễn ra tại khu vực Bảo tàng Quang Trung, với ngày chính là mùng 5 tháng Giêng."
+    },
+    {
+      "type": "p",
+      "text": "Lễ hội tưởng nhớ chiến thắng Ngọc Hồi – Đống Đa mùa xuân Kỷ Dậu 1789 dưới sự chỉ huy của vua Quang Trung. Chương trình có thể khác nhau từng năm, nhưng thường có phần nghi lễ trang trọng và phần hội sôi nổi, với tiếng trống trận Tây Sơn và những màn biểu diễn võ cổ truyền."
+    },
+    {
+      "type": "p",
+      "text": "Với người dân vùng đất này, đó còn là dịp các thế hệ cùng trở về, nhắc lại chuyện quê và dạy con cháu lòng biết ơn tiền nhân."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/tuong-dai-quang-trung-tay-son.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": "Tượng đài Quang Trung ở Tây Sơn",
+      "caption": "Tượng đài Quang Trung trước Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Quang_Trung.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "4. Tháp Chăm: di sản bằng gạch của một nền văn minh"
+    },
+    {
+      "type": "p",
+      "text": "Bên cạnh những di sản sống trong tiếng hát, trò chơi và lễ hội, vùng đất Bình Định còn giữ một hệ thống kiến trúc Champa có giá trị. Đây là di sản vật thể."
+    },
+    {
+      "type": "li",
+      "text": "Tháp Bánh Ít vươn lên trên một ngọn đồi thoáng rộng."
+    },
+    {
+      "type": "li",
+      "text": "Tháp Đôi là hai ngọn tháp đứng cạnh nhau giữa lòng Quy Nhơn."
+    },
+    {
+      "type": "li",
+      "text": "Tháp Cánh Tiên có dáng thanh thoát."
+    },
+    {
+      "type": "li",
+      "text": "Tháp Dương Long gây chú ý bởi quy mô và những chi tiết trang trí bằng đá."
+    },
+    {
+      "type": "p",
+      "text": "Tháp Dương Long được xếp hạng [di tích quốc gia đặc biệt](https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-thap-duong-long-1289); Tháp Đôi, Bánh Ít và Cánh Tiên là di tích cấp quốc gia. Chuyện kinh đô Vijaya được kể trong bài [lịch sử Bình Định qua các thời kỳ](/dat-vo-binh-dinh/lich-su-binh-dinh-qua-cac-thoi-ky)."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/thap-banh-it-binh-dinh.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Tháp Bánh Ít, kiến trúc Champa ở Bình Định",
+      "caption": "Cụm tháp Bánh Ít. Ảnh: [Ms Sarah Welch](https://commons.wikimedia.org/wiki/File:0040323_Thap_Banh_It_complex,_Nhon_Hoa,_Binh_Dinh_Vietnam_012.jpg), Wikimedia Commons, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "5. Cổ Nhơn ngày Tết: thú chơi chữ trong ký ức quê nhà"
+    },
+    {
+      "type": "p",
+      "text": "Ngoài những di sản đã được ghi danh và công trình được xếp hạng, văn hóa địa phương còn đến từ những trò chơi và ký ức đời thường."
+    },
+    {
+      "type": "p",
+      "text": "Ở quê tôi, Tết còn có trò Cổ Nhơn. Một câu thai được đưa ra, thường là vài câu thơ hay ca dao, rồi người lớn người nhỏ bàn nhau giải ý ẩn trong chữ."
+    },
+    {
+      "type": "p",
+      "text": "Điều tôi nhớ là sự rộn ràng quanh câu thai: người một câu, người một ý, ai cũng có cách luận của mình."
+    },
+    {
+      "type": "p",
+      "text": "Cổ Nhơn là trò chơi dân gian gắn với ngày Tết ở một số nơi thuộc vùng Hoài Nhơn và An Nhơn xưa; nguồn gốc của nó chưa có kết luận thống nhất. Tôi nhắc đến ở đây không phải như một di sản đã được công nhận, mà vì nó giữ một nét sinh hoạt rất riêng của người quê tôi."
+    },
+    {
+      "type": "h2",
+      "text": "6. Võ cổ truyền: di sản làm nên bản sắc đất võ"
+    },
+    {
+      "type": "p",
+      "text": "Nói văn hóa Bình Định mà không nói đến võ thì thiếu. Đằng sau những bài quyền, thế đánh và binh khí là quá trình chọn lọc, truyền dạy qua nhiều thế hệ võ nhân, võ đường và cộng đồng."
+    },
+    {
+      "type": "p",
+      "text": "Năm 2012, [Võ cổ truyền Bình Định được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia](https://dantri.com.vn/doi-song/trinh-unesco-dua-vo-co-truyen-binh-dinh-thanh-di-san-van-hoa-the-gioi-20250329154226299.htm). Mời bạn đọc bài [võ cổ truyền Bình Định: từ làng võ bên sông Côn đến sân tập trước nhà](/dat-vo-binh-dinh/vo-co-truyen-binh-dinh)."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/bieu-dien-vo-co-truyen-bao-tang-quang-trung.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Biểu diễn võ cổ truyền tại Bảo tàng Quang Trung",
+      "caption": "Biểu diễn võ cổ truyền tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Bi%E1%BB%83u_di%E1%BB%85n_v%C3%B5_thu%E1%BA%ADt.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "Di sản không chỉ nằm trong quá khứ"
+    },
+    {
+      "type": "p",
+      "text": "Bài chòi vẫn cần người cất tiếng hô. Hát bội vẫn cần nghệ nhân truyền nghề và khán giả. Lễ hội Đống Đa cần được tổ chức với sự trân trọng lịch sử. Tháp Chăm cần được gìn giữ và nghiên cứu. Những trò như Cổ Nhơn cũng cần được kể lại đúng với ký ức."
+    },
+    {
+      "type": "p",
+      "text": "Muốn hiểu một vùng đất, không thể chỉ nhìn vào chiến công và danh nhân. Còn phải nghe người dân hát, xem họ vui hội ngày xuân và tìm hiểu những điều bình dị đã giữ qua bao đời."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[The art of Bài Chòi in Central Viet Nam](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222), UNESCO (tiếng Anh)."
+    },
+    {
+      "type": "li",
+      "text": "[Nghệ thuật Bài chòi Trung Bộ trở thành di sản của nhân loại](https://bvhttdl.gov.vn/nghe-thuat-bai-choi-trung-bo-viet-nam-tro-thanh-di-san-van-hoa-phi-vat-the-dai-dien-cua-nhan-loai-619704.htm), Bộ Văn hóa, Thể thao và Du lịch."
+    },
+    {
+      "type": "li",
+      "text": "[Hát bội Bình Định là di sản văn hóa phi vật thể quốc gia](https://tuoitre.vn/hat-boi-binh-dinh-la-di-san-van-hoa-phi-vat-the-quoc-gia-968010.htm), Tuổi Trẻ."
+    },
+    {
+      "type": "li",
+      "text": "[Trẩy hội Đống Đa mùng 5 Tết](https://baogialai.com.vn/diem-tin-trua-hon-10000-luot-nguoi-tray-hoi-dong-da-mung-5-tet-post580559.html), Báo Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Di tích kiến trúc nghệ thuật tháp Dương Long](https://dsvh.gov.vn/di-tich-kien-truc-nghe-thuat-thap-duong-long-1289), Cục Di sản văn hóa."
+    },
+    {
+      "type": "li",
+      "text": "[Trình UNESCO đưa võ cổ truyền Bình Định thành di sản văn hóa thế giới](https://dantri.com.vn/doi-song/trinh-unesco-dua-vo-co-truyen-binh-dinh-thanh-di-san-van-hoa-the-gioi-20250329154226299.htm), Dân trí."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Phần di sản viết theo các nguồn đã dẫn; phần Cổ Nhơn là ký ức của người viết. \"Bình Định\" và tên huyện được dùng theo cách gọi trước khi sắp xếp thành tỉnh Gia Lai mới ngày 1/7/2025."
+  ]
+},
+{
+  "slug": "danh-thang-dac-san-binh-dinh",
+  "topic": "danh-thang-am-thuc",
+  "title": "Danh thắng và món ngon Bình Định: Từ Eo Gió đến bánh ít lá gai",
+  "seoTitle": "Danh thắng và đặc sản Bình Định: Cảnh đẹp, món ngon quê nhà",
+  "description": "Khám phá Eo Gió, Kỳ Co, Ghềnh Ráng, đầm Thị Nại, Hầm Hô và thưởng thức 3 món ngon Bình Định đậm hương vị quê nhà.",
+  "excerpt": "Từ Eo Gió, Ghềnh Ráng, Hầm Hô đến ba món quê tôi nhớ nhất.",
+  "published": "2026-11-30",
+  "lead": "Bình Định có biển xanh, có những dãy núi đá vươn ra đại dương, có đầm nước mênh mang và những dòng suối len qua ghềnh đá giữa núi rừng. Vẻ đẹp ấy còn nằm trong những món ăn dân dã, thứ hương vị mà người đi xa bao năm vẫn nhớ.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/eo-gio-nhon-ly.webp",
+    "width": 1280,
+    "height": 686,
+    "alt": "Eo Gió, Nhơn Lý: lối mòn giữa vách đá nhìn ra biển",
+    "caption": "Eo Gió, Nhơn Lý. Ảnh: [Hưng Hồ Bá](https://commons.wikimedia.org/wiki/File:Eo_Gi%C3%B3_-_Nh%C6%A1n_L%C3%BD.jpg), Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Bài này đi từ biển Quy Nhơn, qua đầm nước mặn, lên miền suối đá Tây Sơn, rồi trở về với ba món quê tôi nhớ nhất."
+    },
+    {
+      "type": "h2",
+      "text": "1. Eo Gió và Kỳ Co: biển trời vùng Nhơn Lý"
+    },
+    {
+      "type": "p",
+      "text": "[Eo Gió](https://baogialai.com.vn/kham-pha-ve-dep-hoang-so-cua-eo-gio-giua-menh-mong-bien-troi-post247471.html) nằm ở Nhơn Lý, trên bán đảo Phương Mai, là một eo biển được núi đá nhô sát biển ôm thành vòng cung. Đi trên những lối men sườn núi, bạn nghe gió thổi, sóng vỗ dưới chân vách đá và nhìn thấy mặt nước trải đến chân trời."
+    },
+    {
+      "type": "p",
+      "text": "Buổi sáng, nắng làm mặt biển trong và tươi. Về chiều, vách núi và mặt nước phủ một màu vàng ấm, nên Eo Gió nổi tiếng với cảnh hoàng hôn."
+    },
+    {
+      "type": "p",
+      "text": "Cách đó không xa là bãi Kỳ Co, cát sáng màu, nước xanh trong, núi ôm lấy bãi tắm. Khoảng tháng 3 đến tháng 9 thường là mùa thuận lợi, nhưng bạn vẫn nên xem dự báo thời tiết và tình hình biển trước khi đi, nhất là khi đi cano hay xuống nước."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/bai-ky-co-nhon-ly.webp",
+      "width": 1280,
+      "height": 788,
+      "alt": "Nước biển xanh ở bãi Kỳ Co, Nhơn Lý",
+      "caption": "Bãi Kỳ Co, Nhơn Lý. Ảnh: [Lê Hồ Bắc](https://commons.wikimedia.org/wiki/File:Ky-Co-Beach,-Quy-Nhon,-Vietnam-1300px.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "2. Ghềnh Ráng – Tiên Sa: nơi biển gặp thi ca"
+    },
+    {
+      "type": "p",
+      "text": "[Ghềnh Ráng](https://baogialai.com.vn/ve-dat-vo-binh-dinh-tham-noi-an-nghi-cua-nha-tho-han-mac-tu-post245023.html) cách trung tâm Quy Nhơn cũ chừng 3 km, là quần thể bãi đá và triền đồi nhìn ra biển, được xếp hạng cấp quốc gia năm 1991. Bãi đá Trứng, còn gọi là bãi tắm Hoàng Hậu, với những viên đá tròn nhẵn nằm chen nhau, là nét rất riêng ở đây."
+    },
+    {
+      "type": "p",
+      "text": "Ghềnh Ráng còn gắn với nhà thơ Hàn Mặc Tử. Ông sinh năm 1912 ở Quảng Bình, gắn bó với Quy Nhơn và mất tại trại phong Quy Hòa năm 1940. Phần mộ ông về sau được chuyển lên đồi Thi Nhân ở Ghềnh Ráng, nơi người yêu thơ vẫn tìm đến."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/mo-han-mac-tu-ghenh-rang.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Mộ nhà thơ Hàn Mặc Tử trên đồi ở Ghềnh Ráng",
+      "caption": "Mộ nhà thơ Hàn Mặc Tử ở Ghềnh Ráng. Ảnh: [Liftold](https://commons.wikimedia.org/wiki/File:M%E1%BB%99_h%C3%A0n_m%E1%BA%A1c_T%E1%BB%AD.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "3. Đầm Thị Nại: mênh mang giữa đầm và biển"
+    },
+    {
+      "type": "p",
+      "text": "Đầm Thị Nại là một đầm nước mặn lớn ở phía đông bắc Quy Nhơn cũ, có cầu Thị Nại bắc qua, nối đất liền với bán đảo Phương Mai. Vùng cửa biển này cũng từng giữ vai trò trong giao thương, quân sự và đời sống cư dân ven biển."
+    },
+    {
+      "type": "p",
+      "text": "Đến Thị Nại, điều đáng nhớ đôi khi chỉ là đứng ngắm một vùng nước rộng và nhịp sống của người làm nghề biển. Chuyện xưa của vùng đất được kể trong bài [lịch sử Bình Định qua các thời kỳ](/dat-vo-binh-dinh/lich-su-binh-dinh-qua-cac-thoi-ky)."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/dam-thi-nai.webp",
+      "width": 1280,
+      "height": 850,
+      "alt": "Mặt nước rộng của đầm Thị Nại",
+      "caption": "Đầm Thị Nại. Ảnh: [Lê Thy](https://commons.wikimedia.org/wiki/File:DamThiNai.jpg), Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "4. Hầm Hô: suối đá giữa núi rừng Tây Sơn"
+    },
+    {
+      "type": "p",
+      "text": "Rời biển Quy Nhơn đi về phía tây bắc, cảnh đổi thành núi đồi và cây xanh. Ở Tây Sơn có [thắng cảnh Hầm Hô](https://baogialai.com.vn/ham-ho-mon-qua-thien-nhien-ban-tang-co-1-0-2-cho-vung-dat-vo-tay-son-binh-dinh-post355599.html), một khúc sông suối nhiều ghềnh đá lớn nhỏ, nước len qua đá thành từng đoạn thác, có chỗ trong vắt, có chỗ sâu và lặng."
+    },
+    {
+      "type": "p",
+      "text": "Người địa phương còn gọi nơi này là thác Cá Bay, gắn với những đàn cá ngược dòng vượt thác và những chuyện kể quanh vùng. Nếu Eo Gió là vẻ phóng khoáng của biển thì Hầm Hô là một Bình Định xanh mát, tĩnh lặng."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/ham-ho-tay-son.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Suối đá ở thắng cảnh Hầm Hô",
+      "caption": "Thắng cảnh Hầm Hô, Tây Sơn. Ảnh: [Uranus2808](https://commons.wikimedia.org/wiki/File:HamHo.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "5. Ba món ngon Bình Định tôi nhớ nhất"
+    },
+    {
+      "type": "p",
+      "text": "Đất này nhiều món ngon, như nem Chợ Huyện, bún Song Thằn, bánh xèo tôm nhảy hay hải sản. Nhưng nếu hỏi tôi nhớ nhất món gì, thì vẫn là ba món bình dị dưới đây."
+    },
+    {
+      "type": "h3",
+      "text": "Bánh ít lá gai"
+    },
+    {
+      "type": "p",
+      "text": "Ca dao có câu: [\"Muốn ăn bánh ít lá gai, lấy chồng Bình Định sợ dài đường đi\"](https://vnexpress.net/thuong-tham-banh-it-la-gai-2952924.html)."
+    },
+    {
+      "type": "p",
+      "text": "Bánh thường gói lá chuối thành hình chóp nhỏ. Lá gai được sơ chế kỹ, nấu nhừ, giã nhuyễn rồi trộn với bột nếp và đường mật làm vỏ; nhân là đậu xanh, có khi thêm dừa. Bóc lớp lá ra, phần bánh đen bóng, dẻo thơm mùi lá gai. Bánh thường có mặt trong lễ Tết, cưới hỏi, giỗ chạp và là quà quê người ta mang theo."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/banh-it-la-gai.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Bánh ít lá gai gói lá, có chiếc bóc vỏ và cắt đôi"
+    },
+    {
+      "type": "h3",
+      "text": "Bún chả cá Quy Nhơn"
+    },
+    {
+      "type": "p",
+      "text": "Món quen của buổi sáng thành phố biển. Cái ngon trước hết ở chả: cá biển tươi lọc thịt, quết cùng gia vị rồi hấp hoặc chiên. [Nước dùng](https://baogialai.com.vn/5-dac-san-doc-dao-phai-thu-mot-lan-khi-ghe-tham-binh-dinh-post233015.html) ninh từ xương và đầu cá, vớt bọt kỹ cho trong và ngọt. Chan nước nóng lên bún, thêm chả, hành, rau và chút tương ớt kiểu địa phương là đủ."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/to-bun-cha-ca.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Tô bún chả cá nóng",
+      "caption": "Một tô bún chả cá. Ảnh: [Everyday English](https://commons.wikimedia.org/wiki/File:Bun_cha_ca.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Bánh hỏi lòng heo"
+    },
+    {
+      "type": "p",
+      "text": "Bánh hỏi làm từ gạo, ép thành những sợi nhỏ mảnh đan khít thành từng miếng, thường phết dầu hẹ cho thơm và đỡ khô. [Ăn sáng](https://vietnamnet.vn/nhung-mon-ngon-dat-vo-binh-dinh-thu-la-ghien-208670.html) là bánh hỏi với đĩa lòng heo luộc, thêm rau sống, nước mắm tỏi ớt và một chén cháo nóng."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/dia-banh-hoi.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Đĩa bánh hỏi rắc hành lá",
+      "caption": "Đĩa bánh hỏi. Ảnh: [Ngô Trung](https://commons.wikimedia.org/wiki/File:Banh-hoi-1500px.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "Một vùng đất, nhiều điều để nhớ"
+    },
+    {
+      "type": "p",
+      "text": "Eo Gió với vách đá nhìn ra đại dương, Kỳ Co nước xanh, Ghềnh Ráng nơi biển gặp thơ, đầm Thị Nại rộng lớn, Hầm Hô giữa núi rừng. Và chiếc bánh ít nhỏ, tô bún chả cá nóng, đĩa bánh hỏi lòng heo buổi sáng."
+    },
+    {
+      "type": "p",
+      "text": "Với tôi, Bình Định không chỉ là nơi có cảnh đẹp để người ta đến thăm. Đó là quê nhà, có những hương vị đi xa rồi mới thấy nhớ. Nếu ghé vùng đất này, bạn đừng chỉ đến những điểm chụp ảnh: hãy ngồi ăn một tô bún chả cá buổi sáng, thử chiếc bánh ít lá gai, qua cầu Thị Nại lúc chiều muộn và ngắm biển từ Eo Gió."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Eo Gió giữa mênh mông biển trời](https://baogialai.com.vn/kham-pha-ve-dep-hoang-so-cua-eo-gio-giua-menh-mong-bien-troi-post247471.html), Báo Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Thăm nơi an nghỉ của nhà thơ Hàn Mặc Tử](https://baogialai.com.vn/ve-dat-vo-binh-dinh-tham-noi-an-nghi-cua-nha-tho-han-mac-tu-post245023.html), Báo Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Thiên nhiên Hầm Hô](https://baogialai.com.vn/ham-ho-mon-qua-thien-nhien-ban-tang-co-1-0-2-cho-vung-dat-vo-tay-son-binh-dinh-post355599.html), Báo Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Đặc sản nên thử ở Bình Định](https://baogialai.com.vn/5-dac-san-doc-dao-phai-thu-mot-lan-khi-ghe-tham-binh-dinh-post233015.html), Báo Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Những món ngon đất võ](https://vietnamnet.vn/nhung-mon-ngon-dat-vo-binh-dinh-thu-la-ghien-208670.html), VietNamNet."
+    },
+    {
+      "type": "li",
+      "text": "[Thương thầm bánh ít lá gai](https://vnexpress.net/thuong-tham-banh-it-la-gai-2952924.html), VnExpress."
+    },
+    {
+      "type": "li",
+      "text": "[Phường Quy Nhơn Đông sau sắp xếp](https://thuvienphapluat.vn/phap-luat/phuong-quy-nhon-dong-moi-tinh-gia-lai-sau-sap-nhap-tu-ngay-172025-hinh-thanh-tu-nhung-phuong-xa-nao-238574.html), Thư viện Pháp luật."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Bài dùng tên địa phương quen thuộc trước khi sắp xếp. Nay Bình Định thuộc tỉnh Gia Lai; Nhơn Lý thuộc phường Quy Nhơn Đông, Ghềnh Ráng thuộc phường Quy Nhơn Nam."
+  ]
 }
 ];
 
