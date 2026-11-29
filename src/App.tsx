@@ -25,6 +25,8 @@ import ArticlesPage from './pages/ArticlesPage';
 import ArticlePage from './pages/ArticlePage';
 import LibraryPage from './pages/LibraryPage';
 import BookPage from './pages/BookPage';
+import BinhDinhPage from './pages/BinhDinhPage';
+import BinhDinhEntryPage from './pages/BinhDinhEntryPage';
 import { PILLARS } from './data/pillars';
 
 // The router is chosen by the caller: the browser's here, a static one when pages are pre-rendered.
@@ -45,6 +47,8 @@ export function AppLayout() {
             <Route path="/bo-qua-tet" element={<TetSetsPage />} />
             <Route path="/tra-cuu-don" element={<TrackOrderPage />} />
             <Route path="/ve-chung-toi" element={<AboutPage />} />
+            <Route path="/dat-vo-binh-dinh" element={<BinhDinhPage />} />
+            <Route path="/dat-vo-binh-dinh/:slug" element={<BinhDinhEntryPage />} />
             <Route path="/bai-viet" element={<ArticlesPage />} />
             <Route path="/bai-viet/:slug" element={<ArticlePage />} />
             <Route path="/thu-vien-sach" element={<LibraryPage />} />

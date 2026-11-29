@@ -5,7 +5,8 @@ import { createServer, type Plugin } from 'vite';
 import { ALL_PRODUCTS, PRODUCT_GALLERIES } from '../src/data';
 import { ARTICLES } from '../src/data/articles';
 import { BOOKS } from '../src/data/books';
-import { allPageMeta, type PageMeta } from '../src/lib/pageMeta';
+import { BINH_DINH_COVER, STORIES } from '../src/data/binhDinh';
+import { allPageMeta, storyImages, type PageMeta } from '../src/lib/pageMeta';
 import { ORGANIZATION_JSON_LD, SITE_URL } from '../src/lib/seo';
 
 const escapeHtml = (s: string) =>
@@ -59,7 +60,12 @@ function sitemap(): string {
     const product = ALL_PRODUCTS.find(p => meta.path === `/san-pham/${p.id}`);
     const article = ARTICLES.find(a => meta.path === `/bai-viet/${a.slug}`);
     const book = BOOKS.find(b => meta.path === `/thu-vien-sach/${b.slug}`);
-    const photos = product
+    const story = STORIES.find(s => meta.path === `/dat-vo-binh-dinh/${s.slug}`);
+    const photos = story
+      ? storyImages(story)
+      : meta.path === '/dat-vo-binh-dinh'
+        ? [BINH_DINH_COVER.src]
+        : product
       ? (PRODUCT_GALLERIES[product.id] ?? [product.image])
       : article
         ? [article.hero.src, ...article.blocks.flatMap(block => (block.type === 'img' ? [block.src] : []))]

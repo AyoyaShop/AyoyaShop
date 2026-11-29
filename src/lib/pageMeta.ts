@@ -4,6 +4,7 @@ import { POLICIES, type Policy } from '../data/policies';
 import { PILLARS, type Pillar } from '../data/pillars';
 import { ARTICLES, type Article } from '../data/articles';
 import { BOOKS, type Book } from '../data/books';
+import { BINH_DINH_COVER, STORIES, activeTopics, type Story, type Topic } from '../data/binhDinh';
 import { DEFAULT_SEO, SITE_URL } from './seo';
 
 // Shared by the pages (runtime head tags) and scripts/prerender.ts (static HTML per route).
@@ -34,6 +35,54 @@ export const ABOUT_META = page(
   'Câu chuyện AYOYA: từ bài thuốc xoa bóp của gia đình ở võ đường Hồng Khanh, Bình Định năm 1983 đến thảo mộc, trầm hương và phong thủy hôm nay.',
   '/products/nguyen-tuan-kiet-founder.jpg'
 );
+
+export const BINH_DINH_META = page(
+  '/dat-vo-binh-dinh',
+  'Đất Võ Bình Định: lịch sử, văn hóa, cảnh sắc, con người',
+  'Chuyên mục về vùng đất Bình Định: võ cổ truyền, lịch sử, di sản, danh thắng, ẩm thực và con người xứ Nẫu.',
+  BINH_DINH_COVER.src
+);
+
+const binhDinhCrumbs = (last?: { name: string; item: string }) => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { name: 'Trang chủ', item: `${SITE_URL}/` },
+    { name: 'Chuyện nhà võ', item: `${SITE_URL}/ve-chung-toi` },
+    { name: 'Đất Võ Bình Định', item: BINH_DINH_META.url },
+    ...(last ? [last] : [])
+  ].map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, ...crumb }))
+});
+
+export function topicMeta(topic: Topic): PageMeta {
+  const meta = page(`/dat-vo-binh-dinh/${topic.id}`, topic.seoTitle, topic.description, BINH_DINH_COVER.src);
+  return { ...meta, jsonLd: { '@context': 'https://schema.org', '@graph': [binhDinhCrumbs({ name: topic.title, item: meta.url })] } };
+}
+
+export const storyImages = (story: Story) => [story.hero.src, ...story.blocks.flatMap(block => (block.type === 'img' ? [block.src] : []))];
+
+export function storyMeta(story: Story): PageMeta {
+  const meta = page(`/dat-vo-binh-dinh/${story.slug}`, story.seoTitle, story.description, story.hero.src);
+  return {
+    ...meta,
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BlogPosting',
+          headline: story.title,
+          description: story.description,
+          datePublished: story.published,
+          dateModified: story.published,
+          image: storyImages(story).map(absoluteUrl),
+          mainEntityOfPage: meta.url,
+          author: { '@type': 'Person', name: 'Nguyễn Tuấn Kiệt' },
+          publisher: { '@type': 'Organization', name: 'AYOYA Shop', url: SITE_URL }
+        },
+        binhDinhCrumbs({ name: story.title, item: meta.url })
+      ]
+    }
+  };
+}
 
 export const TET_META = page(
   '/bo-qua-tet',
@@ -192,6 +241,9 @@ export function allPageMeta(): PageMeta[] {
     TET_META,
     TRACK_META,
     ABOUT_META,
+    BINH_DINH_META,
+    ...activeTopics().map(topicMeta),
+    ...STORIES.map(storyMeta),
     ARTICLES_META,
     ...ARTICLES.map(articleMeta),
     LIBRARY_META,

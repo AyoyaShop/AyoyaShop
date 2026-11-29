@@ -4,6 +4,9 @@ import { ArrowRight, HeartHandshake, MapPin, MessageCircle, Shield, Sparkles } f
 import { ALL_PRODUCTS, CONTACT_INFO, CORE_VALUES, REVIEW_SUMMARY } from '../data';
 import { applySeo } from '../lib/seo';
 import { ABOUT_META } from '../lib/pageMeta';
+import { BINH_DINH_COVER } from '../data/binhDinh';
+import { smallImage } from '../lib/article';
+import { rich } from '../components/ArticleBody';
 
 // The new ward and province names, with the old ones beside them for returning customers. The map
 // searches by the new address alone.
@@ -134,6 +137,25 @@ export default function AboutPage() {
             alt="Thầy chỉnh thế roi cho học trò trong sân võ"
             className="aspect-[4/3] w-full rounded-2xl object-cover"
           />
+        </section>
+
+        <section className="mt-14 grid items-center gap-6 rounded-2xl bg-ayoya-sand p-5 md:grid-cols-2 md:p-8">
+          <img
+            loading="lazy"
+            src={smallImage(BINH_DINH_COVER.src)}
+            alt={BINH_DINH_COVER.alt}
+            width={BINH_DINH_COVER.width}
+            height={BINH_DINH_COVER.height}
+            className="aspect-[16/10] w-full rounded-2xl object-cover"
+          />
+          <div>
+            <p className="eyebrow">Miền đất quê nhà</p>
+            <h2 className={H2}>Đất Võ Bình Định</h2>
+            <p className="mt-2 text-sm font-semibold">Lịch sử, văn hóa, cảnh sắc và con người</p>
+            <p className="mt-3 leading-relaxed">Nơi tôi ghi lại những câu chuyện về miền đất võ, quê hương của tôi.</p>
+            <Link to="/dat-vo-binh-dinh" className="btn mt-4">Khám phá miền đất Bình Định</Link>
+            <p className="mt-3 text-xs text-ayoya-brown/70">{rich(BINH_DINH_COVER.caption ?? '')}</p>
+          </div>
         </section>
 
         <section className="mt-14">

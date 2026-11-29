@@ -1,8 +1,16 @@
 // Articles under /bai-viet, each approved by the shop before it goes up.
 // Text blocks may hold links written [label](address); addresses starting with "/" stay on the site.
+export interface ArticlePhoto {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  caption?: string; // photo credit; may hold links like the text blocks
+}
+
 export type ArticleBlock =
   | { type: 'h2' | 'h3' | 'p' | 'li' | 'quote'; text: string }
-  | { type: 'img'; src: string; alt: string; width: number; height: number }
+  | ({ type: 'img' } & ArticlePhoto)
   | { type: 'table'; rows: string[][] }; // the first row is the header
 
 export interface Article {
@@ -13,7 +21,7 @@ export interface Article {
   published: string; // YYYY-MM-DD
   productIds: string[]; // product pages that link to this article
   lead?: string; // shown above the photo, for a question that should be answered at once
-  hero: { src: string; alt: string; width: number; height: number };
+  hero: ArticlePhoto;
   blocks: ArticleBlock[];
   notes: string[];
 }
