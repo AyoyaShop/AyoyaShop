@@ -3855,16 +3855,23 @@ export const STORIES: Story[] = [
   "published": "2026-11-30",
   "lead": "Có những vùng đất được nhớ đến bởi cảnh sắc thiên nhiên. Có những vùng đất được nhắc tên bởi những trang sử hào hùng. Còn Bình Định xưa, vùng đất được mệnh danh là miền đất võ, có một âm thanh mà chỉ cần cất lên cũng đủ gợi nhớ đến khí phách của một thời dựng nghiệp: tiếng trống trận Tây Sơn.",
   "hero": {
-    "src": "/dat-vo-binh-dinh/trong-tran-trung-bay-bao-tang-quang-trung.webp",
+    "src": "/dat-vo-binh-dinh/trong-tran-tay-son-12-trong.webp",
     "width": 1280,
-    "height": 960,
-    "alt": "Chiếc trống trận trưng bày trong bảo tàng",
-    "caption": "Trống trận Tây Sơn trưng bày tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Tr%E1%BB%91ng_tr%E1%BA%ADn_th%E1%BB%9Di_T%C3%A2y_S%C6%A1n.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã cắt và thu nhỏ)."
+    "height": 721,
+    "alt": "Minh họa tiết mục trống trận Tây Sơn với dàn 12 trống"
   },
   "blocks": [
     {
       "type": "p",
       "text": "Giữa không gian trầm mặc của Bảo tàng Quang Trung, tiếng trống vang lên từng hồi, lúc khoan thai, lúc dồn dập, khi mạnh mẽ như thúc quân ra trận, khi rộn ràng như khúc khải hoàn. Đứng trước dàn trống, người xem không chỉ thưởng thức một tiết mục nghệ thuật mà còn cảm nhận được phần nào tinh thần thượng võ, lòng tự hào và ký ức lịch sử của vùng đất từng sinh ra phong trào Tây Sơn."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/trong-tran-trung-bay-bao-tang-quang-trung.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Chiếc trống trận trưng bày trong bảo tàng",
+      "caption": "Trống trận Tây Sơn trưng bày tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Tr%E1%BB%91ng_tr%E1%BA%ADn_th%E1%BB%9Di_T%C3%A2y_S%C6%A1n.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã cắt và thu nhỏ)."
     },
     {
       "type": "p",
