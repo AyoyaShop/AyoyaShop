@@ -16,28 +16,28 @@ export const TOPICS: Topic[] = [
   {
     id: 'dat-vo',
     title: 'Đất võ',
-    short: 'Làng võ, võ đường, võ sư',
+    short: 'Làng võ, võ đường, võ sư, tinh hoa võ học',
     seoTitle: 'Đất võ: võ cổ truyền và làng võ Bình Định',
     description: 'Bài viết về võ cổ truyền Bình Định, các làng võ, võ đường và nếp tập luyện ở miền đất võ.'
   },
   {
     id: 'lich-su',
     title: 'Lịch sử',
-    short: 'Tây Sơn, Champa, Vijaya',
+    short: 'Tây Sơn, Champa, Vijaya và những dấu mốc lịch sử',
     seoTitle: 'Lịch sử vùng đất Bình Định',
     description: 'Bài viết về lịch sử vùng đất Bình Định: Champa, Vijaya, Tây Sơn và các nhân vật lịch sử.'
   },
   {
     id: 'di-san-van-hoa',
     title: 'Di sản & Văn hóa',
-    short: 'Di tích, lễ hội, nghệ thuật',
+    short: 'Di tích, lễ hội, nghệ thuật và phong tục',
     seoTitle: 'Di sản và văn hóa Bình Định',
     description: 'Bài viết về di tích, lễ hội, nghệ thuật và phong tục của vùng đất Bình Định.'
   },
   {
     id: 'danh-thang-am-thuc',
     title: 'Danh thắng & Ẩm thực',
-    short: 'Cảnh đẹp, món ngon, đặc sản',
+    short: 'Cảnh đẹp, món ngon và đặc sản quê hương',
     seoTitle: 'Danh thắng và ẩm thực Bình Định',
     description: 'Bài viết về cảnh đẹp, biển đảo, món ngon và đặc sản của vùng đất Bình Định.'
   }
