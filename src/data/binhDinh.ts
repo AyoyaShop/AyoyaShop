@@ -2380,6 +2380,369 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Giá vé, giờ mở cửa và lịch ca nô thay đổi theo thời điểm, bạn nên hỏi lại trước khi đi."
   ]
+},
+{
+  "slug": "dao-tan-danh-nhan-binh-dinh-nghe-thuat-tuong",
+  "topic": "di-san-van-hoa",
+  "title": "Đào Tấn – Danh nhân Bình Định và dấu ấn lớn trong nghệ thuật tuồng",
+  "seoTitle": "Đào Tấn – Danh nhân Bình Định và Hậu tổ nghệ thuật tuồng",
+  "description": "Tìm hiểu cuộc đời Đào Tấn (1845–1907), danh nhân quê Bình Định được tôn vinh là Hậu tổ nghệ thuật tuồng, cùng tác phẩm và di sản sân khấu.",
+  "excerpt": "Cuộc đời, kịch bản, Học bộ đình và di sản của người được tôn là Hậu tổ nghệ thuật tuồng.",
+  "published": "2026-11-30",
+  "lead": "Có những con người được lịch sử ghi nhớ bởi chức tước và công danh. Cũng có những người được hậu thế trân trọng bởi những giá trị họ để lại cho văn hóa dân tộc. Đào Tấn là một trường hợp như thế.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/den-tho-dao-tan-tuy-phuoc.webp",
+    "width": 1280,
+    "height": 835,
+    "alt": "Đền thờ danh nhân văn hóa Đào Tấn ở Tuy Phước",
+    "caption": "Đền thờ Đào Tấn ở Tuy Phước. Ảnh: [Daoduyan09](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_%C4%90%C3%A0o_T%E1%BA%A5n_t%E1%BA%A1i_huy%E1%BB%87n_Tuy_Ph%C6%B0%E1%BB%9Bc,_t%E1%BB%89nh_B%C3%ACnh_%C4%90%E1%BB%8Bnh.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã cắt và thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Sinh ra trên vùng đất Bình Định, nơi võ học và nghệ thuật dân gian cùng tạo nên bản sắc văn hóa đặc sắc, Đào Tấn đã dành phần lớn cuộc đời mình cho nghệ thuật tuồng. Ông vừa là một vị quan từng giữ nhiều trọng trách dưới triều Nguyễn, vừa là nhà thơ, nhà soạn tuồng và người tổ chức sân khấu có ảnh hưởng sâu rộng."
+    },
+    {
+      "type": "p",
+      "text": "Với những đóng góp đặc biệt trong sáng tác, chỉnh lý kịch bản, đào tạo nghệ nhân và phát triển hoạt động biểu diễn, Đào Tấn được giới sân khấu cả nước tôn vinh là Hậu tổ của nghệ thuật tuồng Việt Nam."
+    },
+    {
+      "type": "p",
+      "text": "Nhưng điều làm nên tầm vóc của ông không chỉ nằm ở số lượng tác phẩm hay danh vị được hậu thế trao tặng. Đó còn là cách ông nhìn nhận sân khấu như một nghệ thuật có chiều sâu tư tưởng, có khả năng phản ánh đời sống và nuôi dưỡng những giá trị nhân văn của con người."
+    },
+    {
+      "type": "h2",
+      "text": "1. Đào Tấn – Người con ưu tú của đất Bình Định"
+    },
+    {
+      "type": "p",
+      "text": "Đào Tấn (1845–1907), tên đầy đủ là Đào Đăng Tấn, tự Chỉ Thúc, hiệu Mộng Mai, Tô Giang, biệt hiệu Mai Tăng, sinh ngày 3 tháng 4 năm 1845 tại làng Vinh Thạnh, vùng Tuy Phước, tỉnh Bình Định xưa. Quê hương ông ngày nay thuộc xã Tuy Phước, tỉnh Gia Lai."
+    },
+    {
+      "type": "p",
+      "text": "Ngay từ nhỏ, Đào Tấn đã bộc lộ tư chất thông minh, ham học và có năng khiếu văn chương. Một dấu mốc quan trọng trong quá trình trưởng thành của ông là thời gian theo học cụ Nguyễn Diêu, một nhà nho đồng thời là người am hiểu và sáng tác tuồng ở địa phương."
+    },
+    {
+      "type": "p",
+      "text": "Sự gặp gỡ với người thầy này có ý nghĩa đặc biệt. Nguyễn Diêu không chỉ truyền dạy chữ nghĩa mà còn mở ra cho Đào Tấn con đường đến với sân khấu truyền thống. Từ môi trường ấy, ông sớm tiếp xúc với nghệ thuật tuồng, tìm hiểu cách xây dựng nhân vật, tổ chức tình tiết và sử dụng ngôn từ trong kịch bản."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/chan-dung-dao-tan.webp",
+      "width": 836,
+      "height": 836,
+      "alt": "Ảnh tư liệu Đào Tấn đứng bên ghế mây",
+      "caption": "Ảnh tư liệu chân dung Đào Tấn. Ảnh: [không rõ tác giả](https://commons.wikimedia.org/wiki/File:Dao_Tan,_Ancien_Tong_Doc_du_Nghe_An._Ministre_des_Travaux_publics_%28cropped%29.jpg), Wikimedia Commons, [phạm vi công cộng](https://creativecommons.org/publicdomain/mark/1.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1867, Đào Tấn đỗ Cử nhân tại trường thi Bình Định. Sau đó, ông bước vào quan trường triều Nguyễn, trải qua gần ba thập niên phục vụ dưới các triều vua Tự Đức, Đồng Khánh và Thành Thái."
+    },
+    {
+      "type": "p",
+      "text": "Trong sự nghiệp làm quan, ông từng đảm nhiệm nhiều chức vụ quan trọng, trong đó có Phủ doãn Thừa Thiên, Tổng đốc An Tĩnh và các chức Thượng thư ở những bộ trọng yếu như Bộ Công, Bộ Hình, Bộ Binh."
+    },
+    {
+      "type": "p",
+      "text": "Con đường quan trường đưa Đào Tấn đến với những trung tâm chính trị và văn hóa lớn của đất nước. Tuy nhiên, dù ở vị trí nào, niềm say mê nghệ thuật vẫn luôn hiện diện trong cuộc đời ông."
+    },
+    {
+      "type": "p",
+      "text": "Điều đáng chú ý là Đào Tấn không xem tuồng như một thú vui bên lề của người trí thức. Ông dành thời gian sáng tác, chỉnh lý kịch bản, tổ chức gánh hát, xây dựng môi trường đào tạo và trực tiếp tham gia vào đời sống sân khấu. Nghệ thuật đối với ông không chỉ là sự thưởng thức, mà còn là một lĩnh vực cần được nghiên cứu, truyền dạy và phát triển nghiêm túc."
+    },
+    {
+      "type": "h2",
+      "text": "2. Đào Tấn và hành trình đưa nghệ thuật tuồng lên tầm cao mới"
+    },
+    {
+      "type": "p",
+      "text": "Trước thời Đào Tấn, tuồng đã có lịch sử phát triển lâu đời, đặc biệt trong môi trường cung đình và đời sống văn hóa miền Trung. Đây là loại hình sân khấu tổng hợp, kết hợp văn học, âm nhạc, ca hát, vũ đạo, diễn xuất và nghệ thuật hóa trang."
+    },
+    {
+      "type": "p",
+      "text": "Trong dòng chảy ấy, Đào Tấn không phải người khai sinh ra tuồng. Đóng góp của ông nằm ở việc kế thừa những thành tựu trước đó, đồng thời sáng tạo và nâng cao chất lượng nghệ thuật của loại hình sân khấu này."
+    },
+    {
+      "type": "p",
+      "text": "Ông để lại dấu ấn trên nhiều phương diện, từ kịch bản văn học đến tổ chức biểu diễn và đào tạo người làm nghề."
+    },
+    {
+      "type": "h3",
+      "text": "2.1. Sáng tác và chỉnh lý những kịch bản tuồng có giá trị"
+    },
+    {
+      "type": "p",
+      "text": "Đào Tấn để lại một di sản kịch bản đồ sộ. [Theo nhiều tài liệu nghiên cứu và thống kê](https://gialai.dcs.vn/hoat-dong-tuyen-truyen/-/view-content/365564/k-niem-180-nam-ngay-sinh-danh-nhan-van-hoa-dao-tan-03-4-1845-03-4-2025-nhung-cong-hien-to-lon-cua-danh-nhan-van-hoa-dao-tan-voi-nghe-thuat-tuong-viet-nam), ông đã sáng tác, chỉnh lý, cải biên và dàn dựng hơn 40 vở tuồng. Cần hiểu con số này bao gồm nhiều hình thức đóng góp khác nhau, chứ không phải toàn bộ đều là tác phẩm do ông sáng tác hoàn toàn từ đầu."
+    },
+    {
+      "type": "p",
+      "text": "Một số tác phẩm tiêu biểu gắn với tên tuổi Đào Tấn có thể kể đến:"
+    },
+    {
+      "type": "li",
+      "text": "Tân Dã đồn: Một trong những sáng tác tuồng sớm của ông, cho thấy tài năng nghệ thuật đã hình thành từ khi còn trẻ."
+    },
+    {
+      "type": "li",
+      "text": "Diễn võ đình: Tác phẩm thể hiện khả năng tổ chức tình huống sân khấu và xây dựng nhân vật."
+    },
+    {
+      "type": "li",
+      "text": "Cổ thành: Khai thác những tình tiết lịch sử quen thuộc, đồng thời tạo không gian cho nghệ thuật biểu diễn phát huy sức hấp dẫn."
+    },
+    {
+      "type": "li",
+      "text": "Trầm Hương các: Một trong những kịch bản tiêu biểu trong di sản sáng tác của ông."
+    },
+    {
+      "type": "li",
+      "text": "Hộ sanh đàn: Tác phẩm cho thấy sự phong phú trong đề tài và cách đưa những tình huống đời sống vào sân khấu."
+    },
+    {
+      "type": "li",
+      "text": "Hoàng Phi Hổ quá Giới Bài quan: Một tác phẩm tiêu biểu khác trong hệ thống kịch bản gắn với tên tuổi Đào Tấn."
+    },
+    {
+      "type": "li",
+      "text": "Sơn Hậu: Vở tuồng cổ nổi tiếng được ông tham gia chỉnh lý, nhuận sắc, góp phần làm giàu thêm giá trị nghệ thuật của tác phẩm."
+    },
+    {
+      "type": "p",
+      "text": "Điểm đáng chú ý trong tuồng Đào Tấn là sự kết hợp giữa tính bác học và sức biểu cảm của sân khấu truyền thống. Ngôn từ trong kịch bản được trau chuốt, giàu hình ảnh, có nhịp điệu và khả năng biểu đạt cảm xúc. Những đoạn thơ, lời ca, lời thoại không chỉ phục vụ diễn biến câu chuyện mà còn góp phần khắc họa tính cách và nội tâm nhân vật."
+    },
+    {
+      "type": "p",
+      "text": "Đặc biệt, thế giới nhân vật trong tác phẩm của ông không chỉ xoay quanh những khuôn mẫu trung thần, gian thần hay anh hùng quen thuộc. Các mối quan hệ gia đình, tình yêu, tình bạn, tình mẫu tử và những lựa chọn đầy giằng co trong đời sống cũng được đưa lên sân khấu."
+    },
+    {
+      "type": "p",
+      "text": "Chính sự mở rộng ấy giúp tuồng không chỉ là nơi tái hiện những câu chuyện trung quân, tiết nghĩa, mà còn trở thành không gian để con người đối diện với tình cảm, bổn phận, danh dự và những nghịch cảnh của cuộc đời."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/san-khau-hat-tuong-dinh-my-phuoc.webp",
+      "width": 1280,
+      "height": 928,
+      "alt": "Nghệ sĩ hát tuồng trên sân khấu đình",
+      "caption": "Một đêm hát tuồng trong lễ Kỳ Yên ở đình Mỹ Phước, Long Xuyên, 2014. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:H%C3%A1t_tu%E1%BB%93ng_2014.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "2.2. Xây dựng Học bộ đình – Gìn giữ nghệ thuật bằng con đường đào tạo"
+    },
+    {
+      "type": "p",
+      "text": "Một di sản quan trọng khác của Đào Tấn là hoạt động tổ chức và đào tạo nghệ thuật tuồng."
+    },
+    {
+      "type": "p",
+      "text": "Ông từng sáng lập và chủ trì hoạt động các Học bộ đình tại thành Vinh, tỉnh Nghệ An, và quê hương Vinh Thạnh. Đây là những cơ sở gắn với việc luyện tập, truyền dạy và biểu diễn tuồng, góp phần hình thành môi trường đào tạo nghệ thuật có tổ chức."
+    },
+    {
+      "type": "p",
+      "text": "Trong Học bộ đình, việc học nghề không đơn thuần là ghi nhớ lời ca hay bắt chước động tác. Người học phải rèn luyện giọng hát, cách phát âm, nhịp điệu, hình thể, vũ đạo, kỹ thuật biểu cảm và khả năng hóa thân vào nhân vật."
+    },
+    {
+      "type": "p",
+      "text": "Tuồng là nghệ thuật có hệ thống quy ước biểu diễn riêng. Một ánh mắt, một bước chân, một động tác phất tay hay cách đưa binh khí đều có thể mang ý nghĩa sân khấu nhất định. Bởi vậy, để trở thành nghệ sĩ tuồng, người học cần sự kiên trì, kỷ luật và quá trình rèn luyện lâu dài."
+    },
+    {
+      "type": "p",
+      "text": "Đào Tấn hiểu rằng một tác phẩm hay có thể làm nên danh tiếng cho người sáng tác, nhưng chỉ có truyền dạy và đào tạo mới giúp nghệ thuật tiếp tục tồn tại qua nhiều thế hệ."
+    },
+    {
+      "type": "p",
+      "text": "Từ góc nhìn ấy, Học bộ đình không chỉ là nơi luyện nghề, mà còn là một phần trong nỗ lực xây dựng nền tảng cho sự kế tục của nghệ thuật tuồng."
+    },
+    {
+      "type": "h3",
+      "text": "2.3. Đóng góp vào tư duy và lý luận sân khấu"
+    },
+    {
+      "type": "p",
+      "text": "Đào Tấn không chỉ sáng tác và tổ chức biểu diễn. Ông còn được ghi nhận là người quan tâm đến việc đúc kết kinh nghiệm nghề nghiệp và suy ngẫm về nghệ thuật sân khấu."
+    },
+    {
+      "type": "p",
+      "text": "Tên tuổi ông thường gắn với tập Hý trường tùy bút, một tài liệu được nhắc đến trong các công trình nghiên cứu về lý luận tuồng. Tuy nhiên, vấn đề văn bản và tác quyền của tài liệu này từng được giới nghiên cứu đặt ra, vì vậy cần thận trọng khi khẳng định toàn bộ nội dung hiện lưu truyền đều là trước tác trực tiếp của Đào Tấn."
+    },
+    {
+      "type": "p",
+      "text": "Dù nhìn từ góc độ nào, những đóng góp của ông trong hoạt động sáng tác, chỉnh lý, tổ chức biểu diễn và đào tạo cũng cho thấy một tư duy nghệ thuật vượt ra ngoài phạm vi của người viết kịch bản thông thường."
+    },
+    {
+      "type": "p",
+      "text": "Ông quan tâm đến cả tác phẩm lẫn người biểu diễn, cả nội dung câu chuyện lẫn phương thức đưa câu chuyện ấy đến với công chúng."
+    },
+    {
+      "type": "p",
+      "text": "Đây chính là một trong những lý do khiến di sản Đào Tấn có ý nghĩa lâu dài đối với lịch sử sân khấu tuồng Việt Nam."
+    },
+    {
+      "type": "h2",
+      "text": "3. Nghệ thuật tuồng Bình Định và mối liên hệ với truyền thống võ học"
+    },
+    {
+      "type": "p",
+      "text": "Nhắc đến Bình Định, nhiều người nghĩ ngay đến vùng đất võ với những võ đường, bài quyền và truyền thống thượng võ được gìn giữ qua nhiều thế hệ. Nhưng bên cạnh võ học, vùng đất này còn có đời sống sân khấu truyền thống phong phú, trong đó hát bội – tuồng giữ một vị trí đặc biệt."
+    },
+    {
+      "type": "p",
+      "text": "Tuồng là loại hình nghệ thuật tổng hợp. Trên sân khấu, người nghệ sĩ phải phối hợp lời ca, giọng hát, động tác hình thể, vũ đạo, âm nhạc và biểu cảm để kể nên câu chuyện."
+    },
+    {
+      "type": "p",
+      "text": "Trong nghệ thuật biểu diễn tuồng, những động tác múa binh khí, giao đấu, tiến thoái, xuất trận hay thể hiện khí phách nhân vật đòi hỏi sự chuẩn xác và khả năng kiểm soát cơ thể rất cao."
+    },
+    {
+      "type": "p",
+      "text": "Vì vậy, khi thưởng thức tuồng Bình Định, khán giả có thể cảm nhận được sự gần gũi giữa tinh thần sân khấu và truyền thống võ học của vùng đất này. Cả hai đều đề cao sự khổ luyện, tính kỷ luật, sự chuẩn xác trong động tác và bản lĩnh của người thực hành."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, không nên đồng nhất vũ đạo tuồng với võ cổ truyền. Vũ đạo sân khấu có hệ thống quy ước và mục đích biểu đạt riêng. Động tác võ thuật khi đưa lên sân khấu còn được cách điệu để thể hiện tính cách, tâm thế và diễn biến của nhân vật."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/vai-dien-tuong-dich-thanh.webp",
+      "width": 966,
+      "height": 571,
+      "alt": "Diễn viên tuồng trong vai Địch Thanh đang ra bộ",
+      "caption": "Một vai diễn Địch Thanh trên sân khấu tuồng, 2018. Ảnh: [Tô Lan Phương](https://commons.wikimedia.org/wiki/File:Ho%C3%A0ng_H%E1%BA%A3i_-_%C4%90%E1%BB%8Bch_Thanh.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Có thể nói, sự hiện diện song song của võ học và nghệ thuật tuồng đã góp phần tạo nên diện mạo văn hóa đặc sắc cho Bình Định xưa. Một bên rèn luyện thân thể và bản lĩnh, một bên nuôi dưỡng khả năng biểu đạt và cảm thụ nghệ thuật. Cả hai cùng phản ánh tinh thần trọng nghĩa, trọng danh dự và sự kiên trì trong đời sống văn hóa của người dân nơi đây."
+    },
+    {
+      "type": "p",
+      "text": "Bạn có thể tìm hiểu thêm về [nghệ thuật Bài chòi Bình Định](/dat-vo-binh-dinh/nghe-thuat-bai-choi-binh-dinh) và [những võ đường nổi tiếng ở Bình Định](/dat-vo-binh-dinh/nhung-vo-duong-noi-tieng-o-binh-dinh) để thấy rõ hơn sự phong phú của di sản văn hóa vùng đất này."
+    },
+    {
+      "type": "h2",
+      "text": "4. Di sản Đào Tấn – Từ quê hương Vinh Thạnh đến sân khấu tuồng Việt Nam"
+    },
+    {
+      "type": "p",
+      "text": "Đào Tấn qua đời năm 1907, nhưng những giá trị ông để lại không khép lại cùng cuộc đời của một nhà soạn tuồng. Di sản ấy tiếp tục được lưu giữ trong các tác phẩm, tư liệu nghiên cứu, hoạt động biểu diễn và những không gian tưởng niệm gắn với tên tuổi ông."
+    },
+    {
+      "type": "h3",
+      "text": "Đền thờ và khu lăng mộ Đào Tấn"
+    },
+    {
+      "type": "p",
+      "text": "Tại quê hương Vinh Thạnh có [đền thờ Đào Tấn](https://baodaklak.vn/van-hoa-du-lich-van-hoc-nghe-thuat/202506/tham-den-tho-danh-nhan-van-hoa-dao-tan-9270a95/). Khu lăng mộ của ông nằm ở núi Huỳnh Mai, thuộc xã Phước Nghĩa trước đây, nay cũng là xã Tuy Phước, và được [xếp hạng di tích quốc gia năm 1998](https://tuyphuoc.gialai.gov.vn/du-lich/mo-dao-tan.html). Đó là những địa chỉ văn hóa có ý nghĩa đối với người dân địa phương và những người quan tâm đến lịch sử nghệ thuật tuồng."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/mo-dao-tan-nui-huynh-mai.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Khu mộ Đào Tấn bên sườn núi",
+      "caption": "Khu mộ Đào Tấn trên núi Huỳnh Mai. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:M%E1%BB%99_%C4%90%C3%A0o_T%E1%BA%A5n_%E1%BB%9F_Tuy_Ph%C6%B0%E1%BB%9Bc,_B%C3%ACnh_%C4%90%E1%BB%8Bnh.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Đây không chỉ là nơi tưởng niệm một danh nhân mà còn là điểm nhắc nhớ về truyền thống văn hóa của vùng đất Tuy Phước. Qua những tư liệu, hiện vật và hoạt động tưởng niệm, công chúng có thêm cơ hội tìm hiểu cuộc đời, sự nghiệp cũng như những đóng góp của ông đối với nghệ thuật dân tộc."
+    },
+    {
+      "type": "p",
+      "text": "Đối với những người yêu tuồng, việc tìm về quê hương Đào Tấn cũng là một cách để hiểu sâu hơn về cội nguồn của một dòng nghệ thuật từng có ảnh hưởng lớn trong đời sống văn hóa Việt Nam."
+    },
+    {
+      "type": "h3",
+      "text": "Đoàn Tuồng Đào Tấn và hoạt động bảo tồn nghệ thuật"
+    },
+    {
+      "type": "p",
+      "text": "Di sản của Đào Tấn không chỉ nằm trong sách vở hay những công trình tưởng niệm. Giá trị ấy còn được tiếp nối thông qua hoạt động của các nghệ sĩ và đơn vị biểu diễn tuồng."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, Đoàn Tuồng Đào Tấn thuộc Nhà hát Nghệ thuật truyền thống tỉnh Gia Lai tiếp tục tham gia bảo tồn, biểu diễn và phát huy nghệ thuật tuồng. Bên cạnh các chương trình phục vụ công chúng, việc phục dựng, khai thác những kịch bản truyền thống và truyền dạy nghề cho thế hệ kế tiếp có ý nghĩa quan trọng trong nỗ lực gìn giữ di sản."
+    },
+    {
+      "type": "p",
+      "text": "Dẫu vậy, bảo tồn một loại hình nghệ thuật truyền thống không chỉ là giữ lại những vở diễn cũ. Điều quan trọng hơn là duy trì được đội ngũ nghệ nhân, môi trường thực hành, khả năng truyền nghề và sự quan tâm của công chúng, đặc biệt là thế hệ trẻ."
+    },
+    {
+      "type": "p",
+      "text": "Đó cũng là thách thức chung đối với nhiều loại hình nghệ thuật truyền thống trong đời sống hiện đại."
+    },
+    {
+      "type": "h2",
+      "text": "5. Đào Tấn – Giá trị của một đời người dành cho nghệ thuật dân tộc"
+    },
+    {
+      "type": "p",
+      "text": "Nhìn lại cuộc đời Đào Tấn, có thể thấy ông đã đi qua nhiều vị trí khác nhau: một người học trò trên đất Bình Định, một vị quan trong triều Nguyễn, một nhà thơ, một nhà soạn tuồng và một người tổ chức hoạt động sân khấu."
+    },
+    {
+      "type": "p",
+      "text": "Nhưng nếu phải tìm ra điều làm nên dấu ấn bền vững nhất của ông, có lẽ đó chính là sự tận tâm đối với nghệ thuật tuồng."
+    },
+    {
+      "type": "p",
+      "text": "Ông không chỉ để lại những kịch bản có giá trị, mà còn góp phần xây dựng môi trường để tác phẩm được biểu diễn, người nghệ sĩ được đào tạo và nghề truyền thống có cơ hội tiếp tục lưu truyền."
+    },
+    {
+      "type": "p",
+      "text": "Một vở tuồng có thể được viết ra trong một đời người. Nhưng để nghệ thuật ấy tồn tại qua nhiều thế hệ, cần có người truyền dạy, người thực hành và một cộng đồng biết trân trọng những giá trị mình đang sở hữu."
+    },
+    {
+      "type": "p",
+      "text": "Đào Tấn đã dành phần quan trọng của cuộc đời để vun đắp cho những điều ấy."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, khi nhắc đến Đào Tấn, chúng ta không chỉ nhắc đến một danh nhân của vùng đất Bình Định xưa, mà còn nhắc đến một người đã góp phần làm giàu thêm di sản sân khấu dân tộc."
+    },
+    {
+      "type": "p",
+      "text": "Và có lẽ, cách tưởng nhớ ý nghĩa nhất đối với ông không chỉ là gìn giữ tên tuổi trong những trang sử, mà còn là để tiếng trống tuồng, lời ca và những tích diễn cổ tiếp tục có mặt trong đời sống hôm nay."
+    },
+    {
+      "type": "p",
+      "text": "Bởi một di sản chỉ thực sự sống khi vẫn còn người hiểu, người yêu và người tiếp tục trao truyền nó cho thế hệ sau."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Những cống hiến to lớn của danh nhân văn hóa Đào Tấn với nghệ thuật tuồng Việt Nam](https://gialai.dcs.vn/hoat-dong-tuyen-truyen/-/view-content/365564/k-niem-180-nam-ngay-sinh-danh-nhan-van-hoa-dao-tan-03-4-1845-03-4-2025-nhung-cong-hien-to-lon-cua-danh-nhan-van-hoa-dao-tan-voi-nghe-thuat-tuong-viet-nam), Đảng bộ tỉnh Gia Lai."
+    },
+    {
+      "type": "li",
+      "text": "[Đào Tấn: Ông vua của nghệ thuật tuồng](https://vienamnhac.vn/bai-viet/nhac-co/%C4%91ao-tan-ong-vua-cua-nghe-thuat-tuong), Viện Âm nhạc Việt Nam."
+    },
+    {
+      "type": "li",
+      "text": "[Thân thế và sự nghiệp Đào Tấn](https://nhahatntttbinhdinh.com.vn/vi/nghe-thuat-tuong/than-the-va-su-nghiep-dao-tan.html), Nhà hát Nghệ thuật truyền thống."
+    },
+    {
+      "type": "li",
+      "text": "[Ông quan viết tuồng](https://tuoitre.vn/ong-quan-viet-tuong-727529.htm), Tuổi Trẻ."
+    },
+    {
+      "type": "li",
+      "text": "[Đào Tấn, ông quan kịch tác gia: Mở trường dạy hát bội](https://plo.vn/dao-tan-ong-quan-kich-tac-gia-ky-3-mo-truong-day-hat-boi-post329772.html), Pháp Luật TP.HCM."
+    },
+    {
+      "type": "li",
+      "text": "[Thăm đền thờ danh nhân văn hóa Đào Tấn](https://baodaklak.vn/van-hoa-du-lich-van-hoc-nghe-thuat/202506/tham-den-tho-danh-nhan-van-hoa-dao-tan-9270a95/), Báo Đắk Lắk."
+    },
+    {
+      "type": "li",
+      "text": "[Mộ Đào Tấn](https://tuyphuoc.gialai.gov.vn/du-lich/mo-dao-tan.html), Trang thông tin xã Tuy Phước."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Địa danh hành chính trong bài ghi theo thời điểm tháng 11/2026."
+  ]
 }
 ];
 
