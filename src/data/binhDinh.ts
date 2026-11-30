@@ -959,11 +959,11 @@ export const STORIES: Story[] = [
   "published": "2026-11-30",
   "lead": "Ca dao có câu: \"Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền\". Nhắc đến đất võ, người ta nhớ tới những khoảng sân tập, những làng quê bên sông Côn và những thầy võ bền bỉ truyền nghề qua nhiều thế hệ.",
   "hero": {
-    "src": "/dat-vo-binh-dinh/bieu-dien-vo-co-truyen-bao-tang-quang-trung.webp",
-    "width": 1280,
-    "height": 960,
-    "alt": "Biểu diễn võ cổ truyền tại Bảo tàng Quang Trung",
-    "caption": "Biểu diễn võ cổ truyền tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Bi%E1%BB%83u_di%E1%BB%85n_v%C3%B5_thu%E1%BA%ADt.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    "src": "/dat-vo-binh-dinh/vo-sinh-tap-binh-khi-binh-dinh.webp",
+    "width": 1024,
+    "height": 683,
+    "alt": "Võ sinh tập binh khí trên sân bên ruộng lúa ở Bình Định",
+    "caption": "Một buổi tập võ cổ truyền với binh khí ở Bình Định, 2016. Ảnh: [Lê Hồ Bắc](https://www.flickr.com/photos/26796585@N07/27648591032), Flickr, giấy phép [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) (đã thu nhỏ)."
   },
   "blocks": [
     {
@@ -999,6 +999,14 @@ export const STORIES: Story[] = [
       "text": "Người Bình Định truyền nhau câu \"Roi Thuận Truyền, quyền An Thái\". Đó là cách dân gian ghi nhớ sở trường của mỗi nơi, không phải phép so hơn kém."
     },
     {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/song-con-doan-phu-phong.webp",
+      "width": 1280,
+      "height": 605,
+      "alt": "Sông Côn đoạn qua thị trấn Phú Phong lúc trời xế",
+      "caption": "Sông Côn đoạn qua Phú Phong. Ảnh: [Uranus2808](https://commons.wikimedia.org/wiki/File:Kon_river_and_PhuPhong_town.jpg), Wikimedia Commons, giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
       "type": "h2",
       "text": "2. Võ đường chùa Long Phước (Tuy Phước)"
     },
@@ -1021,14 +1029,6 @@ export const STORIES: Story[] = [
     {
       "type": "p",
       "text": "Võ đường mang tên ông ở thôn Thủ Thiện Thượng, xã Bình Nghi, huyện Tây Sơn. Năm 2019, [Báo Gia Lai](https://baogialai.com.vn/vo-duong-phan-tho-tiep-noi-va-phat-trien-post445558.html) cho biết võ đường đã có lịch sử gần 70 năm; từ năm 2018, huấn luyện viên Phan Minh Hải, cháu ngoại của đại võ sư, làm chưởng môn đời thứ ba. Học trò từ nhiều tỉnh, thành tìm về đây tập luyện."
-    },
-    {
-      "type": "img",
-      "src": "/dat-vo-binh-dinh/tuong-vo-si-bo-bien-quy-nhon.webp",
-      "width": 1280,
-      "height": 853,
-      "alt": "Tượng võ sĩ với thế roi trên bờ biển Quy Nhơn",
-      "caption": "Tượng võ sĩ với thế roi bên bờ biển Quy Nhơn. Ảnh: [Lê Hồ Bắc](https://commons.wikimedia.org/wiki/File:Martial-arts-statue,-Quy-Nhon-beach,-1500px.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
     },
     {
       "type": "h2",
@@ -1060,10 +1060,11 @@ export const STORIES: Story[] = [
     },
     {
       "type": "img",
-      "src": "/dat-vo-binh-dinh/san-tap-vo-luc-sang-som.webp",
-      "width": 1280,
-      "height": 720,
-      "alt": "Roi tre và đao dựng bên sân tập lúc sáng sớm"
+      "src": "/dat-vo-binh-dinh/bai-kiem-truoc-nha-co-binh-dinh.webp",
+      "width": 1024,
+      "height": 683,
+      "alt": "Nữ võ sinh đi bài kiếm trên sân trước ngôi nhà cổ",
+      "caption": "Một bài kiếm trước ngôi nhà cổ ở Bình Định, 2016. Ảnh: [Lê Hồ Bắc](https://www.flickr.com/photos/26796585@N07/27648661562), Flickr, giấy phép [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) (đã thu nhỏ)."
     },
     {
       "type": "h2",
