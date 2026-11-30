@@ -1925,6 +1925,461 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Chuyện chòi canh rẫy là lời kể dân gian về nguồn gốc, chưa phải sử liệu đã kiểm chứng."
   ]
+},
+{
+  "slug": "ky-co-eo-gio-quy-nhon",
+  "topic": "danh-thang-am-thuc",
+  "title": "Kỳ Co – Eo Gió: Vẻ đẹp biển trời làm nên dấu ấn Quy Nhơn",
+  "seoTitle": "Kỳ Co – Eo Gió Quy Nhơn: Vẻ đẹp biển trời Bình Định",
+  "description": "Khám phá Kỳ Co – Eo Gió ở Quy Nhơn: biển xanh, vách đá, làng chài Nhơn Lý, hải sản địa phương và kinh nghiệm tham quan.",
+  "excerpt": "Biển xanh Kỳ Co, vách đá Eo Gió, làng chài Nhơn Lý và gợi ý một ngày khám phá.",
+  "published": "2026-11-30",
+  "lead": "Có những vùng đất khiến người ta nhớ bởi chiều sâu lịch sử. Có những nơi lưu dấu trong lòng du khách bằng những công trình kiến trúc cổ kính. Còn với vùng biển Quy Nhơn, đôi khi chỉ cần một buổi sáng đứng trước biển Kỳ Co, hay một chiều lặng nhìn sóng vỗ dưới chân vách đá Eo Gió, người ta đã có thể hiểu vì sao nơi này được nhiều người yêu mến đến vậy.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/bai-ky-co-nhin-tu-tren-nui.webp",
+    "width": 1280,
+    "height": 853,
+    "alt": "Bãi Kỳ Co với bãi cát cong và núi đá nhìn từ trên cao",
+    "caption": "Bãi Kỳ Co nhìn từ trên núi. Ảnh: [Lê Hồ Bắc](https://commons.wikimedia.org/wiki/File:Ky_Co_beach,_Quy_Nhon_city,_Binh_Dinh_province,_Vietnam.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Một bên là Kỳ Co với bãi cát sáng màu, làn nước biển trong xanh và những ghềnh đá tự nhiên. Một bên là Eo Gió, nơi núi đá vươn mình ra biển, tạo thành một vòng cung ôm lấy mặt nước mênh mang. Hai địa danh nằm gần nhau trên bán đảo Phương Mai, tạo nên một trong những hành trình khám phá biển đảo đáng nhớ của vùng đất Bình Định xưa."
+    },
+    {
+      "type": "p",
+      "text": "Không chỉ có cảnh sắc thiên nhiên, hành trình đến Kỳ Co – Eo Gió còn đưa du khách đi qua cầu Thị Nại, những cung đường ven biển, làng chài Nhơn Lý và những món ăn mang hương vị đặc trưng của miền biển miền Trung."
+    },
+    {
+      "type": "h2",
+      "text": "1. Kỳ Co – Eo Gió ở đâu?"
+    },
+    {
+      "type": "p",
+      "text": "Kỳ Co và Eo Gió nằm trên bán đảo Phương Mai, thuộc khu vực Nhơn Lý trước đây, nay là [phường Quy Nhơn Đông](https://thuvienphapluat.vn/phap-luat/tp-quy-nhon-cu-binh-dinh-sau-sap-nhap-don-vi-hanh-chinh-co-may-phuong-xa-ten-goi-cac-phuong-xa-cua--233694-224092.html), tỉnh Gia Lai."
+    },
+    {
+      "type": "p",
+      "text": "Hai địa danh cách trung tâm Quy Nhơn [khoảng 20–25 km](https://vnexpress.net/cam-nang-du-lich-ky-co-4475856.html) tùy điểm xuất phát và cung đường. Đây là hai điểm tham quan thường được kết hợp trong cùng một chuyến đi bởi khoảng cách tương đối gần và cảnh quan bổ trợ cho nhau."
+    },
+    {
+      "type": "p",
+      "text": "Nếu Kỳ Co hấp dẫn bởi bãi biển và làn nước xanh trong, thì Eo Gió lại gây ấn tượng bằng địa hình núi đá ven biển, những vách đá có hình dáng độc đáo và con đường đi bộ men theo sườn núi."
+    },
+    {
+      "type": "p",
+      "text": "Một chuyến đi trong ngày có thể bắt đầu từ trung tâm Quy Nhơn, đi qua cầu Thị Nại, tiếp tục theo tuyến đường trên bán đảo Phương Mai để đến khu vực Nhơn Lý."
+    },
+    {
+      "type": "p",
+      "text": "Từ đây, du khách có thể lựa chọn tham quan Kỳ Co trước, sau đó trở về làng chài dùng bữa và tiếp tục khám phá Eo Gió. Tuy nhiên, thứ tự tham quan nên linh hoạt theo thời tiết, lịch cano và thời gian mở cửa của từng điểm."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/bien-quy-nhon-ban-dao-phuong-mai.webp",
+      "width": 1280,
+      "height": 853,
+      "alt": "Biển Quy Nhơn và bán đảo Phương Mai nhìn từ trên cao",
+      "caption": "Biển Quy Nhơn và bán đảo Phương Mai nhìn từ trên cao. Ảnh: [Khachoangmmo](https://commons.wikimedia.org/wiki/File:B%C3%A1n_%C4%91%E1%BA%A3o_Ph%C6%B0%C6%A1ng_Mai.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "2. Kỳ Co – Bãi biển xanh trong nép mình bên núi đá"
+    },
+    {
+      "type": "p",
+      "text": "Nếu có một nơi khiến du khách muốn dừng lại lâu hơn để ngắm biển, đó có lẽ là Kỳ Co."
+    },
+    {
+      "type": "p",
+      "text": "Bãi biển này có địa hình đặc biệt, được bao quanh bởi những dãy núi đá và mở ra phía biển. Sự kết hợp giữa bãi cát, ghềnh đá và mặt nước tạo nên một khung cảnh vừa khoáng đạt vừa có nét riêng của một vùng vịnh ven bờ."
+    },
+    {
+      "type": "h3",
+      "text": "Làn nước xanh với những sắc độ khác nhau"
+    },
+    {
+      "type": "p",
+      "text": "Điều dễ nhận ra khi đến Kỳ Co vào ngày nắng đẹp là màu nước biển thay đổi theo độ sâu và ánh sáng."
+    },
+    {
+      "type": "p",
+      "text": "Vùng nước gần bờ thường có sắc xanh nhạt, trong trẻo. Khi nhìn ra xa, màu biển chuyển dần sang xanh lam đậm. Sự chuyển sắc ấy, kết hợp với nền cát sáng và những mỏm đá tự nhiên, tạo nên khung cảnh rất đặc trưng của Kỳ Co."
+    },
+    {
+      "type": "p",
+      "text": "Đây cũng là lý do nơi này thường xuất hiện trong những bức ảnh giới thiệu du lịch Quy Nhơn."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, màu nước không phải lúc nào cũng giống nhau. Sau mưa, khi biển động hoặc có nhiều phù sa, độ trong và màu sắc của nước có thể thay đổi đáng kể."
+    },
+    {
+      "type": "h3",
+      "text": "Bãi cát và những ghềnh đá tự nhiên"
+    },
+    {
+      "type": "p",
+      "text": "Không chỉ có biển xanh, Kỳ Co còn có những bãi cát nằm xen giữa các mỏm đá. Khi thủy triều thay đổi, một số khu vực có thể xuất hiện những vũng nước nhỏ giữa ghềnh đá, tạo nên cảnh quan thú vị cho người thích khám phá và chụp ảnh."
+    },
+    {
+      "type": "p",
+      "text": "Du khách nên chú ý khi di chuyển qua những khu vực này. Đá ven biển có thể trơn, sắc cạnh hoặc bị sóng đánh bất ngờ. Không nên tự ý trèo lên những mỏm đá nguy hiểm hay xuống các vũng nước không có khu vực tắm được hướng dẫn."
+    },
+    {
+      "type": "h3",
+      "text": "Đi Kỳ Co bằng cách nào?"
+    },
+    {
+      "type": "p",
+      "text": "Có hai lựa chọn phổ biến:"
+    },
+    {
+      "type": "li",
+      "text": "Đi cano: Từ khu vực Nhơn Lý, du khách có thể đi cano ra Kỳ Co. Thời gian di chuyển thường khoảng 10–20 phút tùy phương tiện và điều kiện biển. Đây là lựa chọn thuận tiện với người muốn trải nghiệm cảnh biển từ mặt nước."
+    },
+    {
+      "type": "li",
+      "text": "Đi đường bộ: Có thể tiếp cận Kỳ Co bằng tuyến đường qua sườn núi. Tuyến đường có những đoạn dốc và khúc cua, vì vậy người tự lái cần có kinh nghiệm, tuân thủ biển báo và hướng dẫn tại địa phương."
+    },
+    {
+      "type": "p",
+      "text": "Nếu đi cano, hãy lựa chọn đơn vị vận chuyển có trang bị áo phao, tuân thủ hướng dẫn của người điều khiển và không chủ quan khi thời tiết thay đổi."
+    },
+    {
+      "type": "h2",
+      "text": "3. Eo Gió – Nơi núi đá gặp gỡ đại dương"
+    },
+    {
+      "type": "p",
+      "text": "Rời Kỳ Co, du khách có thể tiếp tục đến Eo Gió. Nếu Kỳ Co mang vẻ đẹp dịu dàng của một bãi biển, thì Eo Gió lại gây ấn tượng bởi sự mạnh mẽ của núi đá và những đợt sóng biển không ngừng chuyển động."
+    },
+    {
+      "type": "p",
+      "text": "Tên gọi Eo Gió bắt nguồn từ đặc điểm địa hình nơi đây. Hai dãy núi đá vươn ra biển, tạo thành một eo nhỏ có hình vòng cung, nơi gió biển thường xuyên thổi qua."
+    },
+    {
+      "type": "p",
+      "text": "Đứng từ trên cao nhìn xuống, du khách có thể cảm nhận rõ sự giao hòa giữa núi, biển và bầu trời. Những dãy đá nối tiếp nhau, mặt nước trải rộng phía dưới và tiếng sóng va vào chân núi tạo nên một khung cảnh khó quên."
+    },
+    {
+      "type": "h3",
+      "text": "Con đường đi bộ men theo vách núi"
+    },
+    {
+      "type": "p",
+      "text": "Một trong những điểm nhấn của Eo Gió là lối đi tham quan được xây dựng men theo sườn núi."
+    },
+    {
+      "type": "p",
+      "text": "Con đường uốn lượn theo địa hình tự nhiên, có lan can bảo vệ ở những đoạn cần thiết. Từ đây, du khách có thể ngắm nhìn những lớp đá ven biển, những con sóng trắng xóa và toàn cảnh vùng biển Nhơn Lý."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/duong-di-bo-ven-nui-eo-gio.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Du khách trên đường đi bộ men sườn núi ở Eo Gió",
+      "caption": "Đường đi bộ men sườn núi ở Eo Gió. Ảnh: [Trường Sơn](https://commons.wikimedia.org/wiki/File:Nh%C6%A1n_L%C3%BD,_Quy_Nh%C6%A1n_-_33869263562.jpg), Wikimedia Commons, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Điều thú vị là cảnh quan thay đổi theo từng bước chân. Có đoạn núi đá dựng lên sừng sững, có đoạn mở ra tầm nhìn rộng về phía đại dương. Đứng trước không gian ấy, con người dễ cảm nhận được sự nhỏ bé của mình giữa thiên nhiên rộng lớn."
+    },
+    {
+      "type": "p",
+      "text": "Khi tham quan, nên đi đúng lối quy định, không trèo qua lan can và không đứng sát mép đá để chụp ảnh. Gió biển tại đây có thể mạnh, đặc biệt vào những ngày thời tiết xấu."
+    },
+    {
+      "type": "h3",
+      "text": "Ngắm biển vào buổi sáng và chiều muộn"
+    },
+    {
+      "type": "p",
+      "text": "Buổi sáng sớm, ánh nắng còn dịu, mặt biển thường mang sắc xanh trong trẻo. Đây là thời điểm thích hợp để đi dạo và quan sát cảnh sinh hoạt của vùng biển."
+    },
+    {
+      "type": "p",
+      "text": "Vào chiều muộn, ánh nắng thay đổi màu sắc, phủ lên những vách đá và mặt nước một vẻ trầm lắng hơn. Đây cũng là khoảng thời gian được nhiều người lựa chọn để chụp ảnh và ngắm cảnh."
+    },
+    {
+      "type": "p",
+      "text": "Dù vậy, không nên mặc định Eo Gió luôn có thể ngắm hoàng hôn đẹp trong mọi điều kiện. Mây, gió, mùa biển và thời tiết từng ngày đều ảnh hưởng đến trải nghiệm."
+    },
+    {
+      "type": "h2",
+      "text": "4. Làng chài Nhơn Lý – Một phần không thể thiếu của hành trình"
+    },
+    {
+      "type": "p",
+      "text": "Kỳ Co và Eo Gió sẽ chỉ là một chuyến tham quan cảnh đẹp nếu du khách bỏ qua Nhơn Lý."
+    },
+    {
+      "type": "p",
+      "text": "Làng chài nằm gần hai danh thắng, nơi cuộc sống của người dân vẫn gắn bó với biển cả. Những con đường nhỏ, những ngôi nhà nằm san sát, những chiếc thuyền và hoạt động mua bán hải sản tạo nên một bức tranh đời sống khác hẳn không gian du lịch ngoài bãi biển."
+    },
+    {
+      "type": "p",
+      "text": "Đến Nhơn Lý, du khách có thể dành thời gian tìm hiểu cuộc sống của ngư dân, thưởng thức hải sản tại các quán ăn địa phương và cảm nhận nhịp sống của một làng biển miền Trung."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/thuyen-ca-nhon-ly.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Thuyền cá neo đậu trên vùng biển Nhơn Lý",
+      "caption": "Thuyền cá trên vùng biển Nhơn Lý. Ảnh: [Pulencio](https://commons.wikimedia.org/wiki/File:Nhon_Ly,_Quy_Nhon,_Vietnam_%2853001404016%29.jpg), Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Điều đáng quý ở một chuyến đi không chỉ là những bức ảnh đẹp, mà còn là cơ hội hiểu thêm về con người và vùng đất mình ghé thăm."
+    },
+    {
+      "type": "h3",
+      "text": "Ăn gì khi đến Nhơn Lý?"
+    },
+    {
+      "type": "p",
+      "text": "Ẩm thực biển là một trong những trải nghiệm đáng chờ đợi khi đến khu vực này. Tùy mùa đánh bắt và nguồn hàng trong ngày, du khách có thể tìm thấy nhiều món hải sản tươi ngon."
+    },
+    {
+      "type": "h3",
+      "text": "Nhum biển nướng mỡ hành"
+    },
+    {
+      "type": "p",
+      "text": "Nhum biển có phần thịt béo, mềm và mang vị đặc trưng của biển. Khi nướng cùng mỡ hành, món ăn có thêm mùi thơm của hành phi, vị béo và chút bùi của đậu phộng nếu được dùng kèm."
+    },
+    {
+      "type": "p",
+      "text": "Đây là món ăn được nhiều người yêu thích khi đến các vùng biển miền Trung."
+    },
+    {
+      "type": "h3",
+      "text": "Mực nướng hoặc hấp gừng"
+    },
+    {
+      "type": "p",
+      "text": "Mực tươi có độ giòn và vị ngọt tự nhiên. Tùy cách chế biến, mực có thể được nướng trực tiếp trên than hoặc hấp cùng gừng, hành. Mỗi cách làm mang đến một hương vị riêng, nhưng đều phù hợp với những ai thích thưởng thức hải sản theo cách giản dị."
+    },
+    {
+      "type": "h3",
+      "text": "Ốc biển và các món hải sản địa phương"
+    },
+    {
+      "type": "p",
+      "text": "Tùy mùa, thực đơn ở các quán ăn có thể có nhiều loại ốc, hàu và hải sản khác. Du khách nên hỏi rõ loại hải sản, trọng lượng và giá trước khi gọi món, đặc biệt khi chọn hải sản tính theo kilogram."
+    },
+    {
+      "type": "h3",
+      "text": "Những món ăn đặc trưng của Quy Nhơn"
+    },
+    {
+      "type": "p",
+      "text": "Nếu còn thời gian trở về trung tâm, bạn có thể thưởng thức thêm những món ăn quen thuộc của vùng đất này như bánh xèo tôm nhảy, bún chả cá Quy Nhơn hay bánh hỏi lòng heo."
+    },
+    {
+      "type": "p",
+      "text": "Đó đều là những món ăn bình dị nhưng góp phần tạo nên dấu ấn riêng của ẩm thực Bình Định."
+    },
+    {
+      "type": "h3",
+      "text": "Một chút trải nghiệm trên hành trình đến Kỳ Co – Eo Gió"
+    },
+    {
+      "type": "p",
+      "text": "Điều thú vị của hành trình đến Kỳ Co – Eo Gió đôi khi bắt đầu ngay từ khi rời trung tâm Quy Nhơn. Qua cầu Thị Nại, trước mắt mở ra một khoảng trời rộng với mặt đầm mênh mang, gió biển thổi lồng lộng và những triền cát trải dài trên bán đảo Phương Mai. Cảm giác phố thị dần lùi lại phía sau, nhường chỗ cho một không gian khoáng đạt, bình yên rất riêng của miền biển."
+    },
+    {
+      "type": "p",
+      "text": "Sau một buổi tham quan Kỳ Co và Eo Gió, ghé lại làng chài Nhơn Lý thưởng thức một bữa hải sản cũng là trải nghiệm đáng nhớ. Không cần những món ăn quá cầu kỳ, chỉ một đĩa mực tươi, vài con ốc hấp, món nhum nướng mỡ hành cùng chén nước chấm đậm vị miền Trung cũng đủ để cảm nhận sự hào sảng của vùng biển. Có lẽ, điều khiến người ta nhớ về một vùng đất không chỉ là cảnh đẹp, mà còn là hương vị và những khoảnh khắc bình dị như thế."
+    },
+    {
+      "type": "h2",
+      "text": "5. Thời điểm đẹp để khám phá Kỳ Co – Eo Gió"
+    },
+    {
+      "type": "p",
+      "text": "Khoảng thời gian từ tháng 3 đến tháng 9 thường được xem là mùa thuận lợi để khám phá biển Quy Nhơn. Trời có nhiều ngày nắng, lượng mưa thường thấp hơn so với những tháng cuối năm và điều kiện biển nhìn chung thuận lợi hơn cho các hoạt động ngoài trời."
+    },
+    {
+      "type": "p",
+      "text": "Trong khoảng thời gian này, du khách có thể kết hợp tắm biển, đi cano, tham quan ghềnh đá và chụp ảnh."
+    },
+    {
+      "type": "p",
+      "text": "Từ khoảng tháng 10 đến tháng 2 năm sau, khu vực miền Trung có thể chịu ảnh hưởng của mưa lớn, gió mùa và biển động. Những chuyến cano ra Kỳ Co có thể bị điều chỉnh hoặc tạm dừng để bảo đảm an toàn."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, thời tiết biển không phải năm nào cũng giống nhau. Trước khi khởi hành, bạn nên:"
+    },
+    {
+      "type": "li",
+      "text": "Theo dõi dự báo thời tiết và cảnh báo biển."
+    },
+    {
+      "type": "li",
+      "text": "Xác nhận lịch cano với đơn vị vận chuyển."
+    },
+    {
+      "type": "li",
+      "text": "Kiểm tra giờ mở cửa và điều kiện tham quan tại từng điểm."
+    },
+    {
+      "type": "li",
+      "text": "Không cố gắng ra biển khi có cảnh báo thời tiết nguy hiểm."
+    },
+    {
+      "type": "p",
+      "text": "Một chuyến đi đẹp trước hết phải là một chuyến đi an toàn."
+    },
+    {
+      "type": "h2",
+      "text": "6. Gợi ý lịch trình khám phá Kỳ Co – Eo Gió trong một ngày"
+    },
+    {
+      "type": "p",
+      "text": "Nếu xuất phát từ trung tâm Quy Nhơn, bạn có thể tham khảo lịch trình sau:"
+    },
+    {
+      "type": "h3",
+      "text": "Buổi sáng: Khám phá Kỳ Co"
+    },
+    {
+      "type": "li",
+      "text": "Khởi hành từ trung tâm Quy Nhơn, đi qua cầu Thị Nại và hướng về bán đảo Phương Mai."
+    },
+    {
+      "type": "li",
+      "text": "Đến khu vực Nhơn Lý, lựa chọn phương tiện phù hợp để ra Kỳ Co."
+    },
+    {
+      "type": "li",
+      "text": "Tham quan bãi biển, tắm biển tại khu vực được phép và chụp ảnh cảnh quan."
+    },
+    {
+      "type": "h3",
+      "text": "Buổi trưa: Thưởng thức ẩm thực Nhơn Lý"
+    },
+    {
+      "type": "li",
+      "text": "Trở về làng chài."
+    },
+    {
+      "type": "li",
+      "text": "Dùng bữa với các món hải sản địa phương."
+    },
+    {
+      "type": "li",
+      "text": "Nghỉ ngơi trước khi tiếp tục hành trình."
+    },
+    {
+      "type": "h3",
+      "text": "Buổi chiều: Tham quan Eo Gió"
+    },
+    {
+      "type": "li",
+      "text": "Dạo bộ trên lối tham quan ven núi."
+    },
+    {
+      "type": "li",
+      "text": "Ngắm cảnh biển và chụp ảnh."
+    },
+    {
+      "type": "li",
+      "text": "Tìm hiểu thêm về đời sống làng chài trước khi trở về trung tâm."
+    },
+    {
+      "type": "p",
+      "text": "Lịch trình trên chỉ mang tính gợi ý. Bạn nên điều chỉnh theo thời tiết, thời gian hoạt động của cano và thời gian tham quan thực tế."
+    },
+    {
+      "type": "h2",
+      "text": "7. Một số lưu ý để chuyến đi trọn vẹn hơn"
+    },
+    {
+      "type": "p",
+      "text": "Để tận hưởng vẻ đẹp của Kỳ Co – Eo Gió mà vẫn bảo đảm an toàn, bạn nên chuẩn bị một số điều sau:"
+    },
+    {
+      "type": "li",
+      "text": "Trang phục: Ưu tiên quần áo thoải mái, đồ bơi phù hợp, mũ và kính chống nắng."
+    },
+    {
+      "type": "li",
+      "text": "Giày dép: Chọn dép hoặc giày có độ bám tốt, nhất là khi đi trên những đoạn đường có đá và bậc dốc."
+    },
+    {
+      "type": "li",
+      "text": "Chống nắng: Mang theo kem chống nắng, nước uống và hạn chế phơi nắng quá lâu vào giữa trưa."
+    },
+    {
+      "type": "li",
+      "text": "An toàn khi đi biển: Không bơi ra xa bờ, không tách khỏi khu vực được phép tắm và luôn chú ý hướng dẫn của nhân viên cứu hộ."
+    },
+    {
+      "type": "li",
+      "text": "Bảo vệ môi trường: Không xả rác, không bẻ san hô, không lấy sinh vật biển làm kỷ niệm và hạn chế sử dụng đồ nhựa dùng một lần."
+    },
+    {
+      "type": "li",
+      "text": "Tôn trọng đời sống địa phương: Giữ gìn vệ sinh tại làng chài, hỏi trước khi chụp ảnh người dân và lựa chọn dịch vụ có niêm yết giá rõ ràng."
+    },
+    {
+      "type": "h2",
+      "text": "8. Kỳ Co – Eo Gió: Vẻ đẹp đáng nhớ của vùng biển Bình Định xưa"
+    },
+    {
+      "type": "p",
+      "text": "Có lẽ điều khiến Kỳ Co và Eo Gió trở nên đặc biệt không chỉ nằm ở màu nước xanh hay những vách núi đá kỳ thú."
+    },
+    {
+      "type": "p",
+      "text": "Đó còn là cảm giác khi đi qua cầu Thị Nại, nhìn bán đảo Phương Mai dần hiện ra phía trước; là lúc đứng giữa gió biển Eo Gió, nghe tiếng sóng vỗ vào chân núi; là bữa hải sản giản dị ở làng chài Nhơn Lý và những câu chuyện đời thường của người dân miền biển."
+    },
+    {
+      "type": "p",
+      "text": "Một vùng đất không chỉ được nhớ đến bởi cảnh đẹp, mà còn bởi những gì con người cảm nhận và mang theo sau chuyến đi."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/vinh-bien-nhon-ly-tu-tren-nui.webp",
+      "width": 1280,
+      "height": 853,
+      "alt": "Làng chài và vịnh biển Nhơn Lý nhìn từ trên núi",
+      "caption": "Làng biển Nhơn Lý nhìn từ trên núi. Ảnh: [Boconganh Phan](https://commons.wikimedia.org/wiki/File:Ky_Co_-_Nhon_Ly_-_Quy_Nhon_-_Binh_Dinh_-_Viet_Nam.jpg), Wikimedia Commons, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Với Kỳ Co và Eo Gió, đó có thể là một buổi sáng trong xanh, một chiều lộng gió, một món ăn đậm vị biển hay đơn giản là cảm giác được trở về gần hơn với thiên nhiên."
+    },
+    {
+      "type": "p",
+      "text": "Nếu có dịp đến Quy Nhơn, hãy dành một ngày khám phá hai địa danh này. Bởi đôi khi, vẻ đẹp của quê hương không cần được kể bằng những lời hoa mỹ. Chỉ cần một lần tận mắt nhìn thấy biển trời nơi đây, bạn sẽ hiểu vì sao người ta luôn muốn quay trở lại."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: [Danh thắng và món ngon Bình Định](/dat-vo-binh-dinh/danh-thang-dac-san-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Cẩm nang du lịch Kỳ Co](https://vnexpress.net/cam-nang-du-lich-ky-co-4475856.html), VnExpress, 2022."
+    },
+    {
+      "type": "li",
+      "text": "[Các phường, xã của TP Quy Nhơn cũ sau sáp nhập](https://thuvienphapluat.vn/phap-luat/tp-quy-nhon-cu-binh-dinh-sau-sap-nhap-don-vi-hanh-chinh-co-may-phuong-xa-ten-goi-cac-phuong-xa-cua--233694-224092.html), Thư Viện Pháp Luật."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Giá vé, giờ mở cửa và lịch ca nô thay đổi theo thời điểm, bạn nên hỏi lại trước khi đi."
+  ]
 }
 ];
 
