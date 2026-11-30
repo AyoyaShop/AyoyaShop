@@ -1151,6 +1151,261 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Thông tin về các võ đường lấy từ những bài báo đã dẫn, đúng tại thời điểm bài báo đăng; hoạt động hiện nay có thể đã thay đổi."
   ]
+},
+{
+  "slug": "vuong-trieu-tay-son-tu-dat-vo-binh-dinh",
+  "topic": "lich-su",
+  "title": "Vương triều Tây Sơn: Từ đất võ Bình Định đến một triều đại làm nên lịch sử",
+  "seoTitle": "Vương triều Tây Sơn: Lịch sử, chiến công và di sản",
+  "description": "Khám phá Vương triều Tây Sơn (1778–1802), từ cuộc khởi nghĩa ở Bình Định đến chiến thắng Rạch Gầm – Xoài Mút, Ngọc Hồi – Đống Đa và di sản còn lại.",
+  "excerpt": "Từ ngày dấy binh năm 1771 đến Ngọc Hồi – Đống Đa và những dấu tích còn lại trên đất Bình Định xưa.",
+  "published": "2026-11-30",
+  "lead": "Có những triều đại được nhớ vì tồn tại lâu dài, cũng có triều đại chỉ hơn hai mươi năm mà để lại dấu ấn rất sâu. Vương triều Tây Sơn (1778–1802) là một trường hợp như thế.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/tuong-quang-trung-bao-tang-tay-son.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Tượng Hoàng đế Quang Trung tại Bảo tàng Quang Trung",
+    "caption": "Tượng Hoàng đế Quang Trung tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_Ho%C3%A0ng_%C4%91%E1%BA%BF_Quang_Trung.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã cắt và thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Khởi đầu từ cuộc nổi dậy ở vùng Tây Sơn, phủ Quy Nhơn, gắn với ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ, phong trào đã lớn thành một lực lượng có ảnh hưởng trên cả nước. Bài này kể lại những mốc chính và vài địa chỉ còn lưu dấu trên đất Bình Định xưa, nay thuộc tỉnh Gia Lai."
+    },
+    {
+      "type": "h2",
+      "text": "1. Bối cảnh và buổi đầu khởi nghĩa năm 1771"
+    },
+    {
+      "type": "p",
+      "text": "Nửa sau thế kỷ 18, Đại Việt khủng hoảng: đất nước chia hai Đàng Trong – Đàng Ngoài, thuế khóa và sưu dịch nặng nề. Ở Đàng Trong, chính quyền chúa Nguyễn Phúc Thuần rối ren, quyền thần Trương Phúc Loan thao túng triều chính, mâu thuẫn xã hội ngày càng gay gắt."
+    },
+    {
+      "type": "p",
+      "text": "Mùa xuân năm 1771, ba anh em Tây Sơn dựng cờ khởi nghĩa. Căn cứ buổi đầu đặt ở Tây Sơn thượng đạo, vùng gắn với An Khê ngày nay, thuận lợi để gây dựng lực lượng, liên kết với cư dân miền núi rồi phát triển xuống đồng bằng."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/di-tich-an-khe-dinh.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Ao sen và mái ngói ở di tích An Khê Đình",
+      "caption": "Một góc di tích An Khê Đình, vùng Tây Sơn thượng đạo. Ảnh: [Thuhm](https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_g%C3%B3c_di_t%C3%ADch_An_Kh%C3%AA_%C4%90%C3%ACnh_%28%C4%90i%E1%BB%87n_th%E1%BB%9D_tam_ki%E1%BB%87t%29_-_thu%E1%BB%99c_Qu%E1%BA%A7n_th%E1%BB%83_di_t%C3%ADch_l%E1%BB%8Bch_s%E1%BB%AD_qu%E1%BB%91c_gia_%C4%91%E1%BA%B7c_bi%E1%BB%87t_T%C3%A2y_S%C6%A1n_Th%C6%B0%E1%BB%A3ng_%C4%91%E1%BA%A1o.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1773, nghĩa quân chiếm được thành Quy Nhơn, một bước ngoặt của phong trào. Tây Sơn thu hút nhiều tầng lớp tham gia, trong đó có những người về sau nổi tiếng như Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng, Ngô Văn Sở."
+    },
+    {
+      "type": "h2",
+      "text": "2. Ba anh em Tây Sơn và sự hình thành một triều đại"
+    },
+    {
+      "type": "li",
+      "text": "Nguyễn Nhạc là anh cả, giữ vai trò lớn trong việc khởi dựng và tổ chức lực lượng. Năm 1778, ông lên ngôi hoàng đế, niên hiệu Thái Đức, mở đầu vương triều Tây Sơn."
+    },
+    {
+      "type": "li",
+      "text": "Nguyễn Huệ nổi bật về tài cầm quân, chỉ huy nhiều chiến dịch lớn. Năm 1788, ông lên ngôi, lấy niên hiệu Quang Trung."
+    },
+    {
+      "type": "li",
+      "text": "Nguyễn Lữ cũng tham gia chính quyền và hoạt động quân sự, đặc biệt ở vùng Gia Định."
+    },
+    {
+      "type": "p",
+      "text": "[Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/en/Articles/4204/tay-son-dynasty-1778-1802-ad) ghi triều Tây Sơn trải qua ba đời vua: Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Quang Toản. Chính quyền ấy hình thành giữa chiến tranh và biến động, nội bộ có lúc phân chia quyền lực giữa các thủ lĩnh."
+    },
+    {
+      "type": "h2",
+      "text": "3. Những chiến công làm nên tên tuổi Tây Sơn"
+    },
+    {
+      "type": "h3",
+      "text": "Thay đổi cục diện Đàng Trong – Đàng Ngoài"
+    },
+    {
+      "type": "p",
+      "text": "Năm 1777, quân Tây Sơn đánh đổ chính quyền chúa Nguyễn ở Đàng Trong, dù lực lượng của Nguyễn Ánh vẫn còn và về sau là đối thủ lâu dài. Năm 1786, Nguyễn Huệ tiến quân ra Bắc, lật đổ chính quyền chúa Trịnh, trả quyền cho vua Lê trên danh nghĩa. Cục diện chia cắt kéo dài bị phá vỡ, mở ra bước ngoặt lớn trong tiến trình thống nhất đất nước."
+    },
+    {
+      "type": "h3",
+      "text": "Rạch Gầm – Xoài Mút, đầu năm 1785"
+    },
+    {
+      "type": "p",
+      "text": "Cuối năm 1784, quân Xiêm vào Gia Định, phối hợp với lực lượng của Nguyễn Ánh; con số thường được ghi là khoảng 5 vạn quân. Tháng 1/1785, Nguyễn Huệ chọn đoạn sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa, tận dụng địa hình sông nước để phục kích. Quân Xiêm thua nặng và phải rút khỏi Gia Định."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/khu-di-tich-rach-gam-xoai-mut.webp",
+      "width": 1280,
+      "height": 954,
+      "alt": "Tượng đài tại khu di tích chiến thắng Rạch Gầm – Xoài Mút",
+      "caption": "Khu di tích chiến thắng Rạch Gầm – Xoài Mút (tỉnh Tiền Giang trước đây). Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Khu_di_t%C3%ADch_chi%E1%BA%BFn_th%E1%BA%AFng_G%E1%BA%A1ch_G%E1%BA%A7m_Xo%C3%A0i_M%C3%BAt.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Ngọc Hồi – Đống Đa, xuân Kỷ Dậu 1789"
+    },
+    {
+      "type": "p",
+      "text": "Cuối năm 1788, quân Thanh tiến vào nước ta với danh nghĩa giúp Lê Chiêu Thống. Nguyễn Huệ lên ngôi hoàng đế tại Phú Xuân rồi nhanh chóng tiến quân ra Bắc. Từ đêm giao thừa đến mùng 5 Tết, quân Tây Sơn liên tiếp đánh Hà Hồi, Ngọc Hồi và khu vực Đống Đa. Quân Thanh tan rã, Tôn Sĩ Nghị phải rút chạy khỏi Thăng Long."
+    },
+    {
+      "type": "p",
+      "text": "Giá trị của chiến thắng không chỉ ở tốc độ hành quân, mà còn ở khả năng nắm thời cơ, tổ chức lực lượng và quyết đoán trong chỉ huy."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/tuong-quang-trung-go-dong-da.webp",
+      "width": 1200,
+      "height": 805,
+      "alt": "Tượng Quang Trung trước đền thờ ở gò Đống Đa, Hà Nội",
+      "caption": "Tượng Quang Trung ở gò Đống Đa, Hà Nội. Ảnh: [Tonbi ko](https://commons.wikimedia.org/wiki/File:G%C3%B2_%C4%90%E1%BB%91ng_%C4%90a.JPG), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "4. Hoàng đế Quang Trung và việc xây dựng đất nước"
+    },
+    {
+      "type": "p",
+      "text": "Sau chiến thắng là nhiệm vụ khó không kém: ổn định một đất nước vừa qua nhiều thập kỷ chiến tranh. Quang Trung trị vì từ năm 1788 đến năm 1792 và đề ra nhiều chủ trương."
+    },
+    {
+      "type": "li",
+      "text": "Khuyến nông: đưa dân lưu tán về quê, khôi phục ruộng đồng. Bảo tàng Lịch sử Quốc gia hiện lưu giữ [văn bản lệnh thi hành chiếu khuyến nông](https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html) đề ngày 15/5 năm Quang Trung thứ 3 (1790)."
+    },
+    {
+      "type": "li",
+      "text": "Chữ Nôm và việc học: triều đình đề cao chữ Nôm; La Sơn Phu tử Nguyễn Thiếp được giao trông coi Sùng Chính viện, lo việc dịch kinh sách và giáo dục."
+    },
+    {
+      "type": "li",
+      "text": "Trọng dụng người tài: Nguyễn Thiếp, Ngô Thì Nhậm, Phan Huy Ích là những tên tuổi tiêu biểu, trong đó có người từng làm quan triều Lê."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/chieu-quang-trung-chu-nom.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Bản chiếu của vua Quang Trung đóng khung trưng bày",
+      "caption": "Chiếu của vua Quang Trung về việc dịch sách chữ Hán ra chữ Nôm; chú thích trên khung ghi năm 1792. Ảnh: [Nguyễn Thanh Quang](https://commons.wikimedia.org/wiki/File:Chi%E1%BA%BFu_ch%E1%BB%89_Quang_Trung.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Thời gian trị vì ngắn nên nhiều dự định chưa kịp triển khai rộng và đánh giá hết kết quả lâu dài."
+    },
+    {
+      "type": "h2",
+      "text": "5. Vì sao vương triều Tây Sơn suy yếu?"
+    },
+    {
+      "type": "p",
+      "text": "Năm 1792, Quang Trung đột ngột qua đời. Con ông là Nguyễn Quang Toản nối ngôi khi còn nhỏ tuổi, niên hiệu Cảnh Thịnh. Triều đình có nhiều mâu thuẫn, trong khi ở phía Nam, Nguyễn Ánh củng cố lực lượng và mở nhiều chiến dịch."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1801, quân Nguyễn Ánh chiếm Phú Xuân. Năm 1802, họ tiến ra Bắc, Nguyễn Quang Toản bị bắt và triều Tây Sơn kết thúc."
+    },
+    {
+      "type": "p",
+      "text": "Tài năng của một cá nhân có thể tạo nên bước ngoặt, nhưng để giữ được một triều đại còn cần bộ máy ổn định, người kế tục vững vàng và khả năng hóa giải mâu thuẫn bên trong."
+    },
+    {
+      "type": "h2",
+      "text": "6. Di sản Tây Sơn trên đất Bình Định xưa"
+    },
+    {
+      "type": "h3",
+      "text": "Bảo tàng Quang Trung, cây me và giếng nước"
+    },
+    {
+      "type": "p",
+      "text": "Bảo tàng Quang Trung là nơi trưng bày tư liệu, hiện vật về phong trào Tây Sơn. Năm 2014, khu di tích Đền thờ Tây Sơn Tam Kiệt, gồm Điện thờ Tây Sơn và bến Trường Trầu, được [xếp hạng di tích quốc gia đặc biệt](https://nhandan.vn/post-796965.html)."
+    },
+    {
+      "type": "p",
+      "text": "Trong khuôn viên còn cây me và giếng nước, [tương truyền do cụ Hồ Phi Phúc](https://baovanhoa.vn/di-san/ve-bao-tang-quang-trung-tham-cay-me-gieng-co-cua-nha-tay-son-13686.html), thân sinh ba anh em Tây Sơn, trồng và đào trong vườn nhà."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/cay-me-vuon-nha-tay-son.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Cây me cổ thụ tại Bảo tàng Quang Trung",
+      "caption": "Cây me trong khu vườn nhà Tây Sơn xưa, tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:C%C3%A2y_me.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Đàn tế Trời Đất trên núi Ấn"
+    },
+    {
+      "type": "p",
+      "text": "[Tương truyền](https://thanhnien.vn/tham-dan-te-troi-dat-noi-troi-trao-xa-tac-cho-nha-tay-son-185251016163752311.htm), Nguyễn Nhạc có được quả ấn khắc bốn chữ \"Sơn hà xã tắc\" tại ngọn núi này, từ đó núi mang tên Ấn Sơn. Đây là truyền thuyết dân gian. Công trình Đàn tế Trời Đất (còn gọi là Đài Kính Thiên) mà du khách thấy ngày nay được xây từ năm 2011 và hoàn thành năm 2012."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/nhin-tu-dan-te-troi-dat-tay-son.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Thung lũng và núi nhìn từ Đàn tế Trời Đất lúc chiều muộn",
+      "caption": "Cảnh vùng Tây Sơn nhìn từ Đàn tế Trời Đất. Ảnh: [Uranus2808](https://commons.wikimedia.org/wiki/File:DanTeTroi.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Mạch nối với võ cổ truyền"
+    },
+    {
+      "type": "p",
+      "text": "Nhắc đến Tây Sơn, người ta nhớ đến đất võ. Ngày nay, quyền, roi và binh khí vẫn được truyền dạy ở các võ đường, câu lạc bộ và lò võ gia truyền. Mời bạn đọc [Những võ đường nổi tiếng ở Bình Định](/dat-vo-binh-dinh/nhung-vo-duong-noi-tieng-o-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "7. Từ hào khí Tây Sơn đến đất võ hôm nay"
+    },
+    {
+      "type": "p",
+      "text": "Từ Tây Sơn thượng đạo đến phủ thành Quy Nhơn, từ những ngày dấy binh đến chiến thắng Ngọc Hồi – Đống Đa, hành trình ấy để lại dấu ấn sâu đậm trong lịch sử Việt Nam. Trở lại đất Bình Định xưa, ta vẫn gặp dấu tích của một thời qua bảo tàng, di tích, lễ hội và những câu chuyện truyền từ đời này sang đời khác."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: [Lịch sử Bình Định qua các thời kỳ](/dat-vo-binh-dinh/lich-su-binh-dinh-qua-cac-thoi-ky), [Di sản văn hóa Bình Định](/dat-vo-binh-dinh/di-san-van-hoa-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Triều Tây Sơn (1778–1802)](https://baotanglichsu.vn/en/Articles/4204/tay-son-dynasty-1778-1802-ad), Bảo tàng Lịch sử Quốc gia (tiếng Anh)."
+    },
+    {
+      "type": "li",
+      "text": "[Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html)."
+    },
+    {
+      "type": "li",
+      "text": "[Về nơi xuất phát Tây Sơn tam kiệt](https://nhandan.vn/post-796965.html), Báo Nhân Dân."
+    },
+    {
+      "type": "li",
+      "text": "[Về Bảo tàng Quang Trung, thăm cây me, giếng cổ của nhà Tây Sơn](https://baovanhoa.vn/di-san/ve-bao-tang-quang-trung-tham-cay-me-gieng-co-cua-nha-tay-son-13686.html), Báo Văn hóa."
+    },
+    {
+      "type": "li",
+      "text": "[Thăm đàn tế trời đất](https://thanhnien.vn/tham-dan-te-troi-dat-noi-troi-trao-xa-tac-cho-nha-tay-son-185251016163752311.htm), Báo Thanh Niên."
+    },
+    {
+      "type": "li",
+      "text": "Sách giáo khoa Lịch sử và Địa lí, phần phong trào Tây Sơn thế kỷ 18."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Những chi tiết ghi \"tương truyền\" là truyền thuyết, không phải sử liệu đã kiểm chứng."
+  ]
 }
 ];
 
