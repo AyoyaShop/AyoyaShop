@@ -116,7 +116,7 @@ export default function LibraryPage() {
         </p>
         <h1 className="text-[clamp(1.9rem,3.6vw,2.75rem)] font-bold">Thư Viện Sách</h1>
         <p className="mt-3 max-w-2xl">
-          Quà đọc sách từ AYOYA: sách xưa về sử, văn học, truyện cổ và Phật giáo, tải miễn phí, không cần đăng ký.
+          Quà đọc sách từ AYOYA: sách xưa về sử, văn học, truyện cổ, Phật giáo và y học cổ truyền, tải miễn phí, không cần đăng ký.
         </p>
         <div role="search" className="mt-5 grid gap-2 sm:grid-cols-[2fr_1.4fr_1fr]">
           <input

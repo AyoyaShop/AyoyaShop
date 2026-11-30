@@ -21,7 +21,7 @@ export interface Book {
   files: BookFile[];
 }
 
-export type BookGroupId = 'kinh-dien' | 'lich-su' | 'van-hoc' | 'phat-giao';
+export type BookGroupId = 'kinh-dien' | 'lich-su' | 'van-hoc' | 'phat-giao' | 'y-hoc';
 
 export const BOOK_GROUPS: { id: BookGroupId; title: string; note: string }[] = [
   {
@@ -43,6 +43,11 @@ export const BOOK_GROUPS: { id: BookGroupId; title: string; note: string }[] = [
     "id": "phat-giao",
     "title": "Phật giáo",
     "note": "Sự tích, triết học và lịch sử Phật giáo."
+  },
+  {
+    "id": "y-hoc",
+    "title": "Y học cổ truyền",
+    "note": "Sách thuốc xưa để tham khảo, tìm hiểu; không dùng thay cho khám và chữa bệnh."
   }
 ];
 
@@ -89,7 +94,7 @@ export const READING_LIST: { school: string; works: { title: string; by: string;
       {
         "title": "Kinh Dịch",
         "by": "Ngô Tất Tố dịch",
-        "status": "none"
+        "status": "kinh-dich-ngo-tat-to"
       },
       {
         "title": "Kinh Dịch, đạo của người quân tử",
@@ -1178,5 +1183,182 @@ export const BOOKS: Book[] = [
       "width": 480,
       "height": 694
     }
+  },
+  {
+    "slug": "kinh-dich-ngo-tat-to",
+    "group": "kinh-dien",
+    "title": "Kinh Dịch trọn bộ",
+    "author": "Ngô Tất Tố dịch và chú giải",
+    "printing": "Bản scan",
+    "language": "Tiếng Việt",
+    "intro": "Kinh Dịch đủ Thượng kinh và Hạ kinh qua bản dịch của Ngô Tất Tố: lời kinh chữ Hán, phiên âm, dịch nghĩa và phần giải nghĩa theo Trình Di, Chu Hy cùng các nhà Nho đời trước.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1LQOvSN3TBwcIMG010fWFTjP7CSxICcFq",
+        "format": "PDF",
+        "bytes": 31676245,
+        "pages": 661
+      }
+    ]
+  },
+  {
+    "slug": "ton-tu-binh-phap",
+    "group": "kinh-dien",
+    "title": "Tôn Tử Binh Pháp",
+    "author": "Tôn Vũ; Ngô Văn Triện dịch",
+    "printing": "Đánh máy lại theo bản Trúc Khê Thư Xã",
+    "language": "Tiếng Việt",
+    "intro": "Mười ba thiên binh pháp của Tôn Tử qua bản dịch của Trúc Khê Ngô Văn Triện, kèm lời chú của các nhà bình giải xưa. Bản này chỉ có phần Tôn Tử, không có phần Ngô Tử in trên bìa.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1VxB6nRxxPhzP1DXUbOmpbKNw5WtGeXb9",
+        "format": "PDF",
+        "bytes": 827570,
+        "pages": 209
+      }
+    ],
+    "cover": {
+      "src": "/books/ton-tu-binh-phap.webp",
+      "width": 480,
+      "height": 622
+    }
+  },
+  {
+    "slug": "lam-son-thuc-luc",
+    "group": "lich-su",
+    "title": "Lam Sơn Thực Lục",
+    "author": "Mạc Bảo Thần (Nhượng Tống) dịch",
+    "printing": "Đánh máy lại theo bản Tân Việt",
+    "language": "Tiếng Việt",
+    "intro": "Sách chép cuộc khởi nghĩa Lam Sơn và sự nghiệp dựng nước của Lê Lợi, có bài tựa của vua Lê Thái Tổ và lời bạt của người dịch.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1AoEb4lFwkJHcVsGZo2xtEQjSDwLZMobu",
+        "format": "PDF",
+        "bytes": 324388,
+        "pages": 35
+      }
+    ]
+  },
+  {
+    "slug": "viet-su-xu-dang-trong",
+    "group": "lich-su",
+    "title": "Việt Sử Xứ Đàng Trong 1558 – 1777",
+    "author": "Phan Khoang",
+    "printing": "Nhà sách Khai Trí, Sài Gòn",
+    "language": "Tiếng Việt",
+    "intro": "Công trình sử học về xứ Đàng Trong thời các chúa Nguyễn và cuộc mở đất về phương Nam, từ năm 1558 đến năm 1777.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1OgH-UgnV8lQ7bL8hCXeIUkp25vBDzvTz",
+        "format": "PDF",
+        "bytes": 52339242,
+        "pages": 710
+      }
+    ],
+    "cover": {
+      "src": "/books/viet-su-xu-dang-trong.webp",
+      "width": 480,
+      "height": 709
+    }
+  },
+  {
+    "slug": "nhung-dan-ba-lung-danh",
+    "group": "lich-su",
+    "title": "Những Đàn Bà Lừng Danh Trong Lịch Sử",
+    "author": "Nguyễn Vỹ",
+    "printing": "Nhà xuất bản Sống Mới",
+    "language": "Tiếng Việt",
+    "intro": "Nguyễn Vỹ kể chuyện những người phụ nữ nổi tiếng trong lịch sử Việt Nam và thế giới, mở đầu bằng Trưng Nữ Vương.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1TNWy0aZZse772c6kyMdml9FcrwKguvfO",
+        "format": "PDF",
+        "bytes": 45809719,
+        "pages": 192
+      }
+    ],
+    "cover": {
+      "src": "/books/nhung-dan-ba-lung-danh.webp",
+      "width": 404,
+      "height": 699
+    }
+  },
+  {
+    "slug": "tam-quoc-dien-nghia",
+    "group": "van-hoc",
+    "title": "Tam Quốc Diễn Nghĩa",
+    "author": "La Quán Trung; Phan Kế Bính dịch",
+    "printing": "Bản đánh máy",
+    "language": "Tiếng Việt",
+    "intro": "Bộ tiểu thuyết lịch sử Trung Hoa về thời Tam Quốc, đủ 120 hồi, qua bản dịch quen thuộc của Phan Kế Bính.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "126C7e2HTw4a4QHiOmZ_elr4G1xji1g10",
+        "format": "PDF",
+        "bytes": 8270794,
+        "pages": 1513
+      }
+    ]
+  },
+  {
+    "slug": "than-ho",
+    "group": "van-hoc",
+    "title": "Thần Hổ",
+    "author": "TchyA",
+    "printing": "Viết năm 1936, bản scan",
+    "language": "Tiếng Việt",
+    "intro": "Truyện đường rừng nhuốm màu kỳ ảo của TchyA Đái Đức Tuấn, mở đầu với chàng trai Đèo Lầm Khẳng ở miền núi Thạch Thành.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1ZZytEJiytv9mgToQcNA9xYbGD7oxzXuz",
+        "format": "PDF",
+        "bytes": 8242172,
+        "pages": 65
+      }
+    ]
+  },
+  {
+    "slug": "long-da-dan-ba",
+    "group": "van-hoc",
+    "title": "Lòng Dạ Đàn Bà",
+    "author": "Hồ Biểu Chánh",
+    "printing": "Bản đánh máy",
+    "language": "Tiếng Việt",
+    "intro": "Truyện ngắn Nam Bộ của Hồ Biểu Chánh về gia đình ông Hội đồng, tình vợ chồng và lòng vị tha của người đàn bà.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "1kgAhvbP3jfA9h9xfEMgaejbGx8etT57R",
+        "format": "PDF",
+        "bytes": 639644,
+        "pages": 17
+      }
+    ]
+  },
+  {
+    "slug": "hoang-de-noi-kinh-to-van",
+    "group": "y-hoc",
+    "title": "Hoàng Đế Nội Kinh Tố Vấn",
+    "author": "Nguyễn Tử Siêu dịch",
+    "printing": "Bản scan",
+    "language": "Tiếng Việt",
+    "intro": "Phần Tố Vấn của Hoàng Đế Nội Kinh, bộ sách nền tảng của y học cổ truyền phương Đông, qua bản dịch của lương y Nguyễn Tử Siêu.",
+    "files": [
+      {
+        "label": "Trọn cuốn",
+        "driveId": "19nXL7uPR--o0410gI_dberjVE_zviyg4",
+        "format": "PDF",
+        "bytes": 16145518,
+        "pages": 570
+      }
+    ]
   }
 ];

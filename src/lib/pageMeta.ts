@@ -138,7 +138,7 @@ export function articleMeta(article: Article): PageMeta {
 export const LIBRARY_META = page(
   '/thu-vien-sach',
   'Thư Viện Sách: sách xưa tải miễn phí',
-  'Sách xưa về lịch sử, văn học, truyện cổ và Phật giáo, tải miễn phí từ AYOYA Shop, không cần đăng ký.'
+  'Sách xưa về lịch sử, văn học, truyện cổ, Phật giáo và y học cổ truyền, tải miễn phí từ AYOYA Shop, không cần đăng ký.'
 );
 
 export function bookMeta(book: Book): PageMeta {

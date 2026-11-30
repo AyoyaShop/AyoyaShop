@@ -18,7 +18,7 @@ export default function LibraryBanner() {
       <div className="order-2 text-center md:order-1 md:text-left">
         <p className="font-serif text-2xl font-bold md:text-3xl">Thư Viện Sách</p>
         <p className="mt-2 text-sm text-ayoya-brown/80 md:text-base">
-          Sách chọn lọc về lịch sử, văn học, truyện cổ, Phật giáo và tinh hoa văn hóa phương Đông.
+          Sách chọn lọc về lịch sử, văn học, truyện cổ, Phật giáo, y học cổ truyền và tinh hoa văn hóa phương Đông.
         </p>
         <span className="btn mt-4">Vào thư viện</span>
       </div>

@@ -45,6 +45,12 @@ export default function BookPage() {
             <p className="mt-2 font-semibold">{book.author}</p>
             <p className="mt-1 text-sm text-ayoya-brown/70">{[book.printing, book.language].filter(Boolean).join(' · ')}</p>
             <p className="mt-4">{book.intro}</p>
+            {book.group === 'y-hoc' && (
+              <p className="mt-4 rounded-xl border border-ayoya-amber bg-ayoya-white p-3 text-sm">
+                Sách y học xưa chỉ để tham khảo, tìm hiểu. Đừng tự dùng bài thuốc hay cách chữa trong sách thay cho
+                việc khám bệnh; hãy hỏi thầy thuốc trước khi áp dụng.
+              </p>
+            )}
 
             <h2 className="mt-8 mb-3 text-xl font-bold">Tải sách miễn phí</h2>
             <ul className="space-y-3">
