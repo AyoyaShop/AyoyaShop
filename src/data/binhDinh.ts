@@ -3844,6 +3844,315 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Công thức và hạn dùng khác nhau tùy gia đình và cơ sở làm bánh."
   ]
+},
+{
+  "slug": "trong-tran-tay-son",
+  "topic": "di-san-van-hoa",
+  "title": "Trống trận Tây Sơn – Bản hùng ca vang vọng từ miền đất võ",
+  "seoTitle": "Trống trận Tây Sơn – Bản hùng ca của đất võ Bình Định",
+  "description": "Khám phá Trống trận Tây Sơn, nghệ thuật nhạc võ gắn với hào khí Quang Trung: dàn 12 trống, ba hồi diễn tấu và nơi thưởng thức.",
+  "excerpt": "Dàn 12 trống, ba hồi xuất quân, xung trận, khải hoàn và người giữ tiếng trống ở đất võ.",
+  "published": "2026-11-30",
+  "lead": "Có những vùng đất được nhớ đến bởi cảnh sắc thiên nhiên. Có những vùng đất được nhắc tên bởi những trang sử hào hùng. Còn Bình Định xưa, vùng đất được mệnh danh là miền đất võ, có một âm thanh mà chỉ cần cất lên cũng đủ gợi nhớ đến khí phách của một thời dựng nghiệp: tiếng trống trận Tây Sơn.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/trong-tran-trung-bay-bao-tang-quang-trung.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Chiếc trống trận trưng bày trong bảo tàng",
+    "caption": "Trống trận Tây Sơn trưng bày tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Tr%E1%BB%91ng_tr%E1%BA%ADn_th%E1%BB%9Di_T%C3%A2y_S%C6%A1n.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã cắt và thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Giữa không gian trầm mặc của Bảo tàng Quang Trung, tiếng trống vang lên từng hồi, lúc khoan thai, lúc dồn dập, khi mạnh mẽ như thúc quân ra trận, khi rộn ràng như khúc khải hoàn. Đứng trước dàn trống, người xem không chỉ thưởng thức một tiết mục nghệ thuật mà còn cảm nhận được phần nào tinh thần thượng võ, lòng tự hào và ký ức lịch sử của vùng đất từng sinh ra phong trào Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Trống trận Tây Sơn, còn được biết đến với tên gọi trống trận Quang Trung hay bài 12 trống, là một hình thức diễn tấu đặc sắc thuộc nghệ thuật nhạc võ Tây Sơn. Giá trị của nó không chỉ nằm ở âm thanh mạnh mẽ, kỹ thuật biểu diễn điêu luyện mà còn ở hành trình lưu truyền, bồi đắp qua nhiều thế hệ nghệ nhân."
+    },
+    {
+      "type": "h2",
+      "text": "1. Trống trận Tây Sơn bắt nguồn từ đâu?"
+    },
+    {
+      "type": "p",
+      "text": "Muốn hiểu ý nghĩa của trống trận Tây Sơn, trước hết cần trở về với vùng đất đã sản sinh ra phong trào khởi nghĩa Tây Sơn vào nửa cuối thế kỷ XVIII."
+    },
+    {
+      "type": "p",
+      "text": "Từ vùng đất Tây Sơn, ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ đã lãnh đạo một phong trào khởi nghĩa làm thay đổi cục diện lịch sử dân tộc. Trong đó, Hoàng đế Quang Trung – Nguyễn Huệ trở thành một trong những vị anh hùng tiêu biểu nhất, gắn liền với chiến thắng Ngọc Hồi – Đống Đa mùa xuân năm Kỷ Dậu 1789."
+    },
+    {
+      "type": "p",
+      "text": "Trong ký ức của người dân địa phương, tiếng trống Tây Sơn từ lâu đã gắn với hình ảnh nghĩa quân, khí thế xuất quân và tinh thần chiến đấu kiên cường. Bởi vậy, khi tiếng trống trận vang lên ngày nay, người nghe dễ liên tưởng đến bước chân hành quân, khí thế xung trận và niềm vui chiến thắng của đoàn quân áo vải năm xưa."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, cần phân biệt giữa truyền thuyết, ký ức dân gian và những tư liệu có thể xác nhận về lịch sử hình thành bài diễn tấu hiện nay. Chưa có căn cứ cho thấy toàn bộ dàn nhạc 12 trống cùng cách trình diễn đang được thưởng thức tại bảo tàng đã được sử dụng nguyên vẹn trong các trận đánh thời Quang Trung."
+    },
+    {
+      "type": "p",
+      "text": "[Theo tư liệu được Báo Nhân Dân giới thiệu](https://nhandan.vn/ban-hung-ca-trong-tran-quang-trung-post252496.html), bài nhạc lễ cổ truyền “Tam luân cửu chuyển” từng được sử dụng trong các kỳ tế lễ tưởng niệm nhà Tây Sơn tại đình làng Kiên Mỹ. Qua nhiều giai đoạn, số lượng trống trong dàn nhạc được bổ sung từ một chiếc lên ba, sáu, chín rồi mười hai chiếc. Bài diễn tấu dần bước ra khỏi không gian thờ tự để đến với công chúng trong các dịp lễ hội, hội hè, với tên gọi “Đả thập nhị cổ”."
+    },
+    {
+      "type": "p",
+      "text": "Đặc biệt, các nghệ nhân và nhạc sĩ ở những thế hệ sau tiếp tục ký âm, chỉnh lý và phát triển bài nhạc. Vì thế, Trống trận Tây Sơn ngày nay không chỉ là sự tiếp nối một truyền thống cũ mà còn là kết quả của quá trình gìn giữ và sáng tạo nghệ thuật qua thời gian."
+    },
+    {
+      "type": "p",
+      "text": "Chính hành trình ấy làm nên giá trị đáng quý của tiếng trống: một di sản sống, được trao truyền và bồi đắp bởi những con người luôn trân trọng ký ức quê hương."
+    },
+    {
+      "type": "h2",
+      "text": "2. Dàn 12 trống – Điểm độc đáo của nghệ thuật nhạc võ Tây Sơn"
+    },
+    {
+      "type": "p",
+      "text": "Điểm gây ấn tượng đầu tiên với du khách khi xem biểu diễn Trống trận Tây Sơn là dàn trống gồm 12 chiếc có kích thước lớn nhỏ khác nhau, được bố trí thành một đội hình biểu diễn."
+    },
+    {
+      "type": "p",
+      "text": "Mỗi chiếc trống mang một âm sắc và cao độ riêng. Khi được phối hợp nhịp nhàng, chúng tạo nên những lớp âm thanh phong phú: có tiếng trầm sâu, uy lực; có tiếng vang sáng, dồn dập; có tiếng nhấn mạnh như thúc giục bước chân người ra trận."
+    },
+    {
+      "type": "p",
+      "text": "Con số 12 là đặc điểm nổi bật của hình thức diễn tấu hiện nay. [Theo nghệ nhân Nguyễn Thị Thuận](https://tuoitre.vn/nld/van-hoa-van-nghe/giu-hon-trong-tran-111009.htm), con số này ứng với thập nhị chi (12 con giáp) hay 12 tháng trong năm; đó là cách giải thích của người trong nghề, chưa phải sử liệu về thời Tây Sơn. Điều làm nên sự đặc sắc của dàn trống trước hết nằm ở cấu trúc âm thanh và khả năng phối hợp giữa các nhịp trống."
+    },
+    {
+      "type": "p",
+      "text": "Một bài diễn tấu 12 trống đòi hỏi người nghệ nhân phải có khả năng cảm nhịp, điều khiển lực đánh và ghi nhớ trình tự tiết tấu rất tốt. Hai tay liên tục chuyển động giữa các mặt trống, lúc đánh mạnh, lúc nhấn nhẹ, lúc dồn dập, lúc ngắt nhịp để tạo nên những đoạn nhạc có cao trào và chiều sâu."
+    },
+    {
+      "type": "p",
+      "text": "Không chỉ dùng sức mạnh của cánh tay, người biểu diễn còn vận dụng sự linh hoạt của thân người, tư thế đứng, cách chuyển trọng tâm và nhịp di chuyển. Những động tác ấy tạo nên sự kết hợp giữa kỹ thuật âm nhạc và tinh thần võ thuật, khiến màn diễn tấu trở thành một hình thức nghệ thuật trình diễn đặc biệt của đất võ."
+    },
+    {
+      "type": "h3",
+      "text": "Khi tiếng trống hòa cùng kèn, chiêng và chập chõa"
+    },
+    {
+      "type": "p",
+      "text": "Trống không phải là nhạc cụ duy nhất tạo nên âm hưởng của nhạc võ Tây Sơn. Trong màn trình diễn, tiếng trống thường được phối hợp với các nhạc cụ phụ họa như kèn, chiêng và chập chõa."
+    },
+    {
+      "type": "p",
+      "text": "Nếu tiếng trống tạo nên nhịp điệu mạnh mẽ, thôi thúc thì tiếng kèn góp thêm sắc thái ngân vang, tiếng chiêng và chập chõa làm cho không gian âm thanh trở nên dày, rộng và giàu sức biểu cảm."
+    },
+    {
+      "type": "p",
+      "text": "Tất cả hòa quyện thành một bản hòa tấu có tiết tấu biến đổi liên tục. Có lúc âm thanh dồn lên như sóng, có lúc lắng xuống để chuẩn bị cho một cao trào mới. Người xem có thể cảm nhận được không khí của một cuộc hành quân, một trận đánh và niềm hân hoan khi chiến thắng trở về."
+    },
+    {
+      "type": "h2",
+      "text": "3. Ba hồi trống – Từ xuất quân đến khải hoàn"
+    },
+    {
+      "type": "p",
+      "text": "Trong chương trình biểu diễn tại Bảo tàng Quang Trung, Trống trận Quang Trung được giới thiệu với [ba hồi chính](https://danviet.vn/doc-dao-tieng-trong-tran-tay-son-mien-dat-vo-7777635033-d399775.html): xuất quân, xung trận hãm thành và ca khúc khải hoàn."
+    },
+    {
+      "type": "p",
+      "text": "Đây là cách cấu trúc giúp người xem hình dung diễn biến của một cuộc ra quân, đồng thời cảm nhận sự thay đổi về tiết tấu, cường độ và cảm xúc trong từng phần biểu diễn."
+    },
+    {
+      "type": "h3",
+      "text": "Hồi thứ nhất – Xuất quân"
+    },
+    {
+      "type": "p",
+      "text": "Tiếng trống mở đầu thường có nhịp điệu khoan thai, trang nghiêm rồi dần trở nên mạnh mẽ hơn. Âm thanh ấy gợi lên hình ảnh nghĩa quân tập hợp, chỉnh đốn đội ngũ, chuẩn bị binh khí trước giờ lên đường."
+    },
+    {
+      "type": "p",
+      "text": "Từng nhịp trống như lời hiệu triệu, khơi dậy tinh thần đoàn kết và quyết tâm. Không khí ban đầu có phần trầm lắng, nhưng bên trong đã ẩn chứa sức mạnh đang được tích tụ."
+    },
+    {
+      "type": "h3",
+      "text": "Hồi thứ hai – Xung trận, hãm thành"
+    },
+    {
+      "type": "p",
+      "text": "Đây là phần cao trào của màn trình diễn."
+    },
+    {
+      "type": "p",
+      "text": "Nhịp trống trở nên dồn dập, mạnh mẽ và liên tiếp. Người nghệ nhân di chuyển linh hoạt giữa các mặt trống, kết hợp những cú đánh có lực với những nhịp chuyển nhanh, tạo nên cảm giác gấp gáp và quyết liệt."
+    },
+    {
+      "type": "p",
+      "text": "Âm thanh lúc này gợi liên tưởng đến khí thế tiến công, tiếng quân reo và sự quyết tâm của đoàn quân trên chiến trường. Người xem dễ bị cuốn theo nhịp điệu, như đang chứng kiến một cuộc giao tranh được tái hiện bằng ngôn ngữ âm nhạc."
+    },
+    {
+      "type": "h3",
+      "text": "Hồi thứ ba – Khải hoàn"
+    },
+    {
+      "type": "p",
+      "text": "Sau những nhịp trống căng thẳng và dồn dập, tiết tấu chuyển sang sắc thái rộn ràng, phấn chấn hơn."
+    },
+    {
+      "type": "p",
+      "text": "Đây là phần kết thúc mang âm hưởng chiến thắng, gợi hình ảnh đoàn quân trở về trong niềm vui của nhân dân. Tiếng trống không còn chỉ là lời thúc giục ra trận mà trở thành âm thanh của niềm tự hào, của sự đoàn tụ và niềm tin vào ngày mai."
+    },
+    {
+      "type": "p",
+      "text": "Ba hồi trống, với ba sắc thái khác nhau, tạo thành một câu chuyện bằng âm thanh: có khởi đầu, có cao trào và có kết thúc. Đó cũng là lý do khiến màn trình diễn Trống trận Tây Sơn không đơn thuần là một tiết mục đánh trống mà mang dáng dấp của một bản anh hùng ca."
+    },
+    {
+      "type": "p",
+      "text": "Lưu ý: Tùy phiên bản và hình thức biểu diễn, bài nhạc 12 trống còn có thể được chia thành nhiều khúc thức nhỏ hơn. Ba hồi xuất quân – xung trận – khải hoàn là cách giới thiệu phổ biến tại Bảo tàng Quang Trung."
+    },
+    {
+      "type": "h2",
+      "text": "4. Người nghệ nhân – Linh hồn của tiếng trống trận"
+    },
+    {
+      "type": "p",
+      "text": "Đằng sau những nhịp trống mạnh mẽ là công sức luyện tập và sự tận tâm của các nghệ nhân."
+    },
+    {
+      "type": "p",
+      "text": "Đánh một chiếc trống đã cần sự chính xác về nhịp điệu và lực tay. Với dàn 12 trống, người biểu diễn phải ghi nhớ trình tự diễn tấu, điều khiển đôi tay liên tục chuyển đổi giữa các vị trí, đồng thời phối hợp với các nhạc cụ phụ họa."
+    },
+    {
+      "type": "p",
+      "text": "Đặc biệt, màn biểu diễn đòi hỏi sự kết hợp giữa kỹ thuật âm nhạc và những chuyển động mang tinh thần võ thuật. Tư thế, bước chân, cách xoay người và điều khiển dùi trống đều góp phần tạo nên vẻ mạnh mẽ, dứt khoát của nhạc võ Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Một hình ảnh từng để lại dấu ấn sâu sắc trong lòng công chúng là nghệ nhân Nguyễn Thị Thuận, người có nhiều năm gắn bó với bài diễn tấu 12 trống tại Bảo tàng Quang Trung. [Theo tư liệu Báo Nhân Dân](https://nhandan.vn/ban-hung-ca-trong-tran-quang-trung-post252496.html), bà được cha truyền nghề từ khi còn nhỏ và đã góp phần gìn giữ, lan tỏa bài nhạc trống đặc sắc này."
+    },
+    {
+      "type": "p",
+      "text": "Câu chuyện của bà cũng cho thấy một điều đáng trân trọng: di sản không chỉ được gìn giữ bằng những hiện vật nằm trong bảo tàng, mà còn được truyền tiếp qua đôi tay, trí nhớ và sự kiên trì của những con người bình dị."
+    },
+    {
+      "type": "p",
+      "text": "Hình ảnh người phụ nữ biểu diễn trống trận cũng gợi nhắc đến truyền thống thượng võ của phụ nữ Bình Định, nơi những câu chuyện về nữ tướng Bùi Thị Xuân và các nữ tướng Tây Sơn vẫn được người dân nhắc nhớ với niềm tự hào."
+    },
+    {
+      "type": "p",
+      "text": "Tiếng trống vì thế không chỉ vang lên từ mặt trống. Nó còn vang lên từ lòng yêu nghề, từ ý thức gìn giữ truyền thống và từ trách nhiệm trao truyền di sản cho thế hệ sau."
+    },
+    {
+      "type": "h2",
+      "text": "5. Thưởng thức Trống trận Tây Sơn ở đâu?"
+    },
+    {
+      "type": "p",
+      "text": "Nếu có dịp đến vùng đất Bình Định xưa, nay thuộc tỉnh Gia Lai, du khách có thể tìm hiểu và thưởng thức nghệ thuật nhạc võ Tây Sơn tại một số không gian văn hóa – lịch sử tiêu biểu."
+    },
+    {
+      "type": "h3",
+      "text": "Bảo tàng Quang Trung – Nơi lưu giữ ký ức về phong trào Tây Sơn"
+    },
+    {
+      "type": "p",
+      "text": "Địa chỉ: Bảo tàng Quang Trung, xã Tây Sơn, tỉnh Gia Lai."
+    },
+    {
+      "type": "p",
+      "text": "Đây là điểm đến tiêu biểu dành cho những ai muốn tìm hiểu về cuộc khởi nghĩa Tây Sơn, thân thế và sự nghiệp của ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ, cũng như những dấu ấn lịch sử gắn với Hoàng đế Quang Trung."
+    },
+    {
+      "type": "p",
+      "text": "Bên cạnh hệ thống hiện vật, tư liệu và không gian tưởng niệm, Bảo tàng Quang Trung còn giới thiệu các tiết mục nhạc võ Tây Sơn và biểu diễn võ cổ truyền. Trong đó, Trống trận Quang Trung là một trong những tiết mục tạo ấn tượng mạnh với khách tham quan."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/tuong-quang-trung-truoc-bao-tang.webp",
+      "width": 1000,
+      "height": 751,
+      "alt": "Tượng Quang Trung trước Bảo tàng Quang Trung",
+      "caption": "Tượng Hoàng đế Quang Trung trước Bảo tàng Quang Trung. Ảnh: [Tonbi ko](https://commons.wikimedia.org/wiki/File:Quang_Trung_museum.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Nếu muốn xem biểu diễn, du khách nên liên hệ bảo tàng trước chuyến đi để hỏi lịch diễn, thời gian phục vụ và điều kiện tổ chức tại thời điểm đến thăm. Không nên mặc định ngày nào cũng có suất biểu diễn cố định nếu chưa được xác nhận."
+    },
+    {
+      "type": "h3",
+      "text": "Lễ kỷ niệm Chiến thắng Ngọc Hồi – Đống Đa"
+    },
+    {
+      "type": "p",
+      "text": "Hằng năm, vào dịp đầu xuân, khu vực Tây Sơn tổ chức các hoạt động kỷ niệm phong trào khởi nghĩa Tây Sơn và chiến thắng Ngọc Hồi – Đống Đa."
+    },
+    {
+      "type": "p",
+      "text": "Đây là dịp để người dân và du khách tưởng nhớ công lao của Hoàng đế Quang Trung – Nguyễn Huệ cùng nghĩa quân Tây Sơn, đồng thời tham gia nhiều hoạt động văn hóa, nghệ thuật và thể thao truyền thống."
+    },
+    {
+      "type": "p",
+      "text": "Trong chương trình lễ hội có thể có các tiết mục biểu diễn nghệ thuật truyền thống, võ thuật cổ truyền và những hoạt động tái hiện hào khí Tây Sơn. Nội dung cụ thể được ban tổ chức công bố theo từng năm."
+    },
+    {
+      "type": "p",
+      "text": "Đến đây vào dịp lễ hội, du khách không chỉ được hòa mình vào không khí mùa xuân mà còn có cơ hội cảm nhận sâu sắc hơn mối liên hệ giữa lịch sử, văn hóa và đời sống tinh thần của người dân địa phương."
+    },
+    {
+      "type": "h2",
+      "text": "6. Trống trận Tây Sơn – Khi di sản trở thành ký ức sống"
+    },
+    {
+      "type": "p",
+      "text": "Có lẽ điều đáng quý nhất của Trống trận Tây Sơn không chỉ nằm ở âm thanh mạnh mẽ hay kỹ thuật biểu diễn độc đáo, mà còn ở khả năng kết nối quá khứ với hiện tại."
+    },
+    {
+      "type": "p",
+      "text": "Một bài nhạc lễ từng được sử dụng trong không gian tưởng niệm đã trải qua nhiều thế hệ bồi đắp để trở thành một tiết mục nghệ thuật được công chúng đón nhận. Những chiếc trống ngày nay không chỉ tạo nên âm thanh cho sân khấu mà còn mang theo ký ức về một vùng đất, một phong trào lịch sử và những con người đã dành tâm huyết để gìn giữ truyền thống."
+    },
+    {
+      "type": "p",
+      "text": "Trong nhịp sống hiện đại, khi nhiều giá trị văn hóa đứng trước nguy cơ bị lãng quên, việc bảo tồn những loại hình nghệ thuật như nhạc võ Tây Sơn càng trở nên có ý nghĩa. Bởi một di sản chỉ thực sự sống khi vẫn có người thực hành, có người học hỏi, có người thưởng thức và có thế hệ tiếp nối."
+    },
+    {
+      "type": "p",
+      "text": "Với người Bình Định, tiếng trống trận là một phần ký ức của quê hương. Với du khách, đó là một trải nghiệm văn hóa đáng nhớ. Còn với những người trẻ hôm nay, mỗi hồi trống có thể là một lời nhắc nhở về lịch sử, về lòng tự hào dân tộc và về trách nhiệm gìn giữ những giá trị mà cha ông để lại."
+    },
+    {
+      "type": "p",
+      "text": "Tiếng trống có thể dứt sau màn biểu diễn, nhưng âm hưởng của nó vẫn còn đọng lại. Đó là âm hưởng của một thời dựng nghiệp, của tinh thần thượng võ và của một vùng đất luôn trân trọng lịch sử quê hương mình."
+    },
+    {
+      "type": "p",
+      "text": "Trống trận Tây Sơn – không chỉ là tiếng trống của chiến trận, mà còn là tiếng vọng của ký ức và bản sắc đất võ."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: [Vương triều Tây Sơn](/dat-vo-binh-dinh/vuong-trieu-tay-son-tu-dat-vo-binh-dinh), [Những võ đường nổi tiếng ở Bình Định](/dat-vo-binh-dinh/nhung-vo-duong-noi-tieng-o-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Bản hùng ca Trống trận Quang Trung](https://nhandan.vn/ban-hung-ca-trong-tran-quang-trung-post252496.html), Báo Nhân Dân."
+    },
+    {
+      "type": "li",
+      "text": "[Giữ hồn trống trận](https://tuoitre.vn/nld/van-hoa-van-nghe/giu-hon-trong-tran-111009.htm), Người Lao Động."
+    },
+    {
+      "type": "li",
+      "text": "[Độc đáo tiếng trống trận Tây Sơn miền đất võ](https://danviet.vn/doc-dao-tieng-trong-tran-tay-son-mien-dat-vo-7777635033-d399775.html), Dân Việt."
+    },
+    {
+      "type": "li",
+      "text": "[Tiếng trống trận Tây Sơn tại Bảo tàng Quang Trung](https://tayson.gialai.gov.vn/du-lich/diem-den-du-lich/tieng-trong-tran-tay-son-hon-thieng-dat-vo-tai-bao-tang-quang-trung.html), Trang thông tin xã Tây Sơn."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
+    "Lịch biểu diễn thay đổi theo thời điểm, bạn nên hỏi bảo tàng trước khi đi."
+  ],
+  "places": [
+    {
+      "name": "Bảo tàng Quang Trung",
+      "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
+    }
+  ]
 }
 ];
 
