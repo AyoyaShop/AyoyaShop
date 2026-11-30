@@ -1160,7 +1160,7 @@ export const STORIES: Story[] = [
   "description": "Khám phá Vương triều Tây Sơn (1778–1802), từ cuộc khởi nghĩa ở Bình Định đến chiến thắng Rạch Gầm – Xoài Mút, Ngọc Hồi – Đống Đa và di sản còn lại.",
   "excerpt": "Từ ngày dấy binh năm 1771 đến Ngọc Hồi – Đống Đa và những dấu tích còn lại trên đất Bình Định xưa.",
   "published": "2026-11-30",
-  "lead": "Có những triều đại được nhớ vì tồn tại lâu dài, cũng có triều đại chỉ hơn hai mươi năm mà để lại dấu ấn rất sâu. Vương triều Tây Sơn (1778–1802) là một trường hợp như thế.",
+  "lead": "Trong lịch sử Việt Nam, có những triều đại được nhớ đến bởi thời gian tồn tại lâu dài, có những triều đại được nhắc tên bởi những công trình đồ sộ hay những thành tựu văn hóa rực rỡ. Nhưng cũng có một triều đại, dù chỉ tồn tại trong một khoảng thời gian ngắn, vẫn để lại dấu ấn sâu đậm bởi những biến động lớn lao mà nó tạo nên.",
   "hero": {
     "src": "/dat-vo-binh-dinh/tuong-quang-trung-bao-tang-tay-son.webp",
     "width": 1280,
@@ -1171,19 +1171,35 @@ export const STORIES: Story[] = [
   "blocks": [
     {
       "type": "p",
-      "text": "Khởi đầu từ cuộc nổi dậy ở vùng Tây Sơn, phủ Quy Nhơn, gắn với ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ, phong trào đã lớn thành một lực lượng có ảnh hưởng trên cả nước. Bài này kể lại những mốc chính và vài địa chỉ còn lưu dấu trên đất Bình Định xưa, nay thuộc tỉnh Gia Lai."
+      "text": "Đó là Vương triều Tây Sơn (1778–1802) – triều đại khởi nguồn từ phong trào khởi nghĩa ở vùng đất Tây Sơn, phủ Quy Nhơn, gắn với tên tuổi ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ."
+    },
+    {
+      "type": "p",
+      "text": "Từ một cuộc nổi dậy ở miền đất võ Bình Định, phong trào Tây Sơn đã phát triển thành một lực lượng chính trị và quân sự có ảnh hưởng trên phạm vi cả nước. Những chiến thắng trước quân Xiêm, quân Thanh, cùng những chủ trương cải cách dưới thời Hoàng đế Quang Trung đã trở thành những dấu mốc quan trọng trong lịch sử dân tộc."
+    },
+    {
+      "type": "p",
+      "text": "Hơn hai thế kỷ đã trôi qua, câu chuyện Tây Sơn vẫn còn được nhắc lại qua sử sách, những di tích trên quê hương Bình Định xưa và ký ức văn hóa của người dân đất võ."
     },
     {
       "type": "h2",
-      "text": "1. Bối cảnh và buổi đầu khởi nghĩa năm 1771"
+      "text": "1. Bối cảnh lịch sử và sự ra đời của phong trào Tây Sơn năm 1771"
     },
     {
       "type": "p",
-      "text": "Nửa sau thế kỷ 18, Đại Việt khủng hoảng: đất nước chia hai Đàng Trong – Đàng Ngoài, thuế khóa và sưu dịch nặng nề. Ở Đàng Trong, chính quyền chúa Nguyễn Phúc Thuần rối ren, quyền thần Trương Phúc Loan thao túng triều chính, mâu thuẫn xã hội ngày càng gay gắt."
+      "text": "Nửa sau thế kỷ XVIII, Đại Việt rơi vào một giai đoạn khủng hoảng sâu sắc. Đất nước bị chia cắt bởi cục diện Đàng Trong – Đàng Ngoài, quyền lực của các tập đoàn phong kiến suy yếu, trong khi đời sống người dân ngày càng khó khăn bởi thuế khóa, sưu dịch và những cuộc tranh giành quyền lực kéo dài."
     },
     {
       "type": "p",
-      "text": "Mùa xuân năm 1771, ba anh em Tây Sơn dựng cờ khởi nghĩa. Căn cứ buổi đầu đặt ở Tây Sơn thượng đạo, vùng gắn với An Khê ngày nay, thuận lợi để gây dựng lực lượng, liên kết với cư dân miền núi rồi phát triển xuống đồng bằng."
+      "text": "Ở Đàng Trong, chính quyền chúa Nguyễn dưới thời chúa Nguyễn Phúc Thuần gặp nhiều bất ổn. Việc Trương Phúc Loan thao túng triều chính, cùng những chính sách cai trị gây bất bình, khiến mâu thuẫn xã hội ngày càng tích tụ."
+    },
+    {
+      "type": "p",
+      "text": "Trong bối cảnh ấy, mùa xuân năm 1771, ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ dựng cờ khởi nghĩa tại vùng Tây Sơn, thuộc phủ Quy Nhơn, nay nằm trong địa bàn tỉnh Gia Lai mới, phần Bình Định trước đây."
+    },
+    {
+      "type": "p",
+      "text": "Ban đầu, nghĩa quân xây dựng căn cứ ở Tây Sơn thượng đạo, khu vực gắn với vùng An Khê ngày nay. Đây là địa bàn có vị trí chiến lược, thuận lợi cho việc xây dựng lực lượng, liên kết với cư dân miền núi và phát triển phong trào xuống vùng đồng bằng."
     },
     {
       "type": "img",
@@ -1195,47 +1211,95 @@ export const STORIES: Story[] = [
     },
     {
       "type": "p",
-      "text": "Năm 1773, nghĩa quân chiếm được thành Quy Nhơn, một bước ngoặt của phong trào. Tây Sơn thu hút nhiều tầng lớp tham gia, trong đó có những người về sau nổi tiếng như Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng, Ngô Văn Sở."
+      "text": "Từ một lực lượng khởi nghĩa địa phương, nghĩa quân Tây Sơn nhanh chóng mở rộng ảnh hưởng. Năm 1773, quân Tây Sơn chiếm được thành Quy Nhơn, tạo nên bước ngoặt quan trọng trong quá trình phát triển của phong trào."
+    },
+    {
+      "type": "p",
+      "text": "Điều đáng chú ý là Tây Sơn không chỉ là một cuộc nổi dậy đơn lẻ. Trong hoàn cảnh xã hội nhiều biến động, phong trào đã thu hút sự tham gia của nhiều tầng lớp nhân dân và những nhân vật có tài năng quân sự, chính trị. Những cái tên như Bùi Thị Xuân, Trần Quang Diệu, Võ Văn Dũng, Ngô Văn Sở về sau đã trở thành những nhân vật tiêu biểu trong lịch sử Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Từ vùng đất Bình Định, một phong trào khởi nghĩa đã từng bước bước ra khỏi phạm vi địa phương, làm thay đổi cục diện chính trị của cả nước."
     },
     {
       "type": "h2",
       "text": "2. Ba anh em Tây Sơn và sự hình thành một triều đại"
     },
     {
-      "type": "li",
-      "text": "Nguyễn Nhạc là anh cả, giữ vai trò lớn trong việc khởi dựng và tổ chức lực lượng. Năm 1778, ông lên ngôi hoàng đế, niên hiệu Thái Đức, mở đầu vương triều Tây Sơn."
-    },
-    {
-      "type": "li",
-      "text": "Nguyễn Huệ nổi bật về tài cầm quân, chỉ huy nhiều chiến dịch lớn. Năm 1788, ông lên ngôi, lấy niên hiệu Quang Trung."
-    },
-    {
-      "type": "li",
-      "text": "Nguyễn Lữ cũng tham gia chính quyền và hoạt động quân sự, đặc biệt ở vùng Gia Định."
+      "type": "p",
+      "text": "Ba anh em Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Lữ là những nhân vật trung tâm trong buổi đầu của phong trào Tây Sơn. Tuy cùng chung một sự nghiệp khởi nghĩa, mỗi người lại đảm nhận những vai trò khác nhau trong quá trình xây dựng và mở rộng thế lực."
     },
     {
       "type": "p",
-      "text": "[Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/en/Articles/4204/tay-son-dynasty-1778-1802-ad) ghi triều Tây Sơn trải qua ba đời vua: Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Quang Toản. Chính quyền ấy hình thành giữa chiến tranh và biến động, nội bộ có lúc phân chia quyền lực giữa các thủ lĩnh."
+      "text": "Nguyễn Nhạc là người anh cả, giữ vai trò quan trọng trong việc khởi dựng và tổ chức lực lượng ban đầu. Năm 1778, ông lên ngôi Hoàng đế, lấy niên hiệu Thái Đức, đánh dấu sự hình thành chính thức của vương triều Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Nguyễn Huệ, người em nổi bật về tài năng quân sự, trở thành vị tướng chủ chốt trong nhiều chiến dịch lớn. Tên tuổi của ông gắn liền với chiến thắng Rạch Gầm – Xoài Mút năm 1785 và đại thắng quân Thanh mùa xuân năm 1789. Sau khi lên ngôi Hoàng đế năm 1788, ông lấy niên hiệu Quang Trung."
+    },
+    {
+      "type": "p",
+      "text": "Nguyễn Lữ cũng giữ vai trò trong bộ máy chính quyền và hoạt động quân sự của Tây Sơn, đặc biệt tại khu vực Gia Định."
+    },
+    {
+      "type": "p",
+      "text": "Trong quá trình phát triển, phong trào Tây Sơn từng bước hình thành một chính quyền có phạm vi ảnh hưởng rộng lớn. Tuy nhiên, không nên hình dung vương triều này như một bộ máy thống nhất, ổn định ngay từ đầu. Nội bộ Tây Sơn có những biến động và phân chia quyền lực giữa các thủ lĩnh, nhất là sau khi phong trào giành được những thắng lợi lớn."
+    },
+    {
+      "type": "p",
+      "text": "[Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/en/Articles/4204/tay-son-dynasty-1778-1802-ad) ghi triều Tây Sơn trải qua ba đời vua: Nguyễn Nhạc, Nguyễn Huệ và Nguyễn Quang Toản."
+    },
+    {
+      "type": "p",
+      "text": "Đó cũng là một trong những đặc điểm đáng chú ý khi nghiên cứu lịch sử triều đại này: Tây Sơn vừa là một phong trào khởi nghĩa có sức lan tỏa mạnh mẽ, vừa là một chính quyền quân chủ được hình thành trong bối cảnh chiến tranh và biến động liên tục."
     },
     {
       "type": "h2",
       "text": "3. Những chiến công làm nên tên tuổi Tây Sơn"
     },
     {
-      "type": "h3",
-      "text": "Thay đổi cục diện Đàng Trong – Đàng Ngoài"
-    },
-    {
       "type": "p",
-      "text": "Năm 1777, quân Tây Sơn đánh đổ chính quyền chúa Nguyễn ở Đàng Trong, dù lực lượng của Nguyễn Ánh vẫn còn và về sau là đối thủ lâu dài. Năm 1786, Nguyễn Huệ tiến quân ra Bắc, lật đổ chính quyền chúa Trịnh, trả quyền cho vua Lê trên danh nghĩa. Cục diện chia cắt kéo dài bị phá vỡ, mở ra bước ngoặt lớn trong tiến trình thống nhất đất nước."
+      "text": "Từ một phong trào khởi nghĩa ở miền Trung, quân Tây Sơn đã tạo nên những bước ngoặt quân sự quan trọng. Trong đó, ba sự kiện nổi bật nhất là quá trình lật đổ các chính quyền phong kiến cũ, chiến thắng Rạch Gầm – Xoài Mút và đại thắng Ngọc Hồi – Đống Đa."
     },
     {
       "type": "h3",
-      "text": "Rạch Gầm – Xoài Mút, đầu năm 1785"
+      "text": "Lật đổ các tập đoàn phong kiến, làm thay đổi cục diện đất nước"
     },
     {
       "type": "p",
-      "text": "Cuối năm 1784, quân Xiêm vào Gia Định, phối hợp với lực lượng của Nguyễn Ánh; con số thường được ghi là khoảng 5 vạn quân. Tháng 1/1785, Nguyễn Huệ chọn đoạn sông Tiền từ Rạch Gầm đến Xoài Mút làm trận địa, tận dụng địa hình sông nước để phục kích. Quân Xiêm thua nặng và phải rút khỏi Gia Định."
+      "text": "Năm 1777, quân Tây Sơn đánh đổ chính quyền chúa Nguyễn ở Đàng Trong. Đây là một bước ngoặt lớn, dù lực lượng Nguyễn Ánh vẫn tiếp tục tồn tại và về sau trở thành đối thủ lâu dài của Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1786, dưới sự chỉ huy của Nguyễn Huệ, quân Tây Sơn tiến ra Bắc, lật đổ chính quyền chúa Trịnh và đưa vua Lê trở lại nắm quyền trên danh nghĩa."
+    },
+    {
+      "type": "p",
+      "text": "Cục diện phân chia Đàng Trong – Đàng Ngoài từng tồn tại trong thời gian dài bị phá vỡ, mở ra một bước ngoặt lớn trong tiến trình thống nhất đất nước."
+    },
+    {
+      "type": "h3",
+      "text": "Chiến thắng Rạch Gầm – Xoài Mút năm 1785"
+    },
+    {
+      "type": "p",
+      "text": "Một trong những chiến công tiêu biểu nhất của Nguyễn Huệ là trận Rạch Gầm – Xoài Mút, diễn ra vào tháng 1 năm 1785 trên sông Tiền, thuộc vùng Mỹ Tho ngày nay."
+    },
+    {
+      "type": "p",
+      "text": "Cuối năm 1784, quân Xiêm tiến vào Gia Định với lực lượng được sử liệu thường ghi khoảng 5 vạn quân, phối hợp với lực lượng của Nguyễn Ánh. Trước tình thế đó, Nguyễn Huệ đưa quân vào miền Nam, lựa chọn khu vực Rạch Gầm – Xoài Mút để bố trí trận địa."
+    },
+    {
+      "type": "p",
+      "text": "Ông tận dụng địa hình sông nước, bố trí lực lượng phục kích và tổ chức tiến công khi đối phương lọt vào khu vực đã chuẩn bị."
+    },
+    {
+      "type": "p",
+      "text": "Trận đánh diễn ra quyết liệt, quân Xiêm chịu tổn thất nặng nề và phải rút khỏi Gia Định."
+    },
+    {
+      "type": "p",
+      "text": "Chiến thắng Rạch Gầm – Xoài Mút không chỉ bảo vệ vùng đất phía Nam mà còn cho thấy khả năng tổ chức chiến dịch, lựa chọn địa hình và điều khiển lực lượng rất linh hoạt của Nguyễn Huệ."
     },
     {
       "type": "img",
@@ -1247,15 +1311,31 @@ export const STORIES: Story[] = [
     },
     {
       "type": "h3",
-      "text": "Ngọc Hồi – Đống Đa, xuân Kỷ Dậu 1789"
+      "text": "Đại thắng Ngọc Hồi – Đống Đa mùa xuân Kỷ Dậu 1789"
     },
     {
       "type": "p",
-      "text": "Cuối năm 1788, quân Thanh tiến vào nước ta với danh nghĩa giúp Lê Chiêu Thống. Nguyễn Huệ lên ngôi hoàng đế tại Phú Xuân rồi nhanh chóng tiến quân ra Bắc. Từ đêm giao thừa đến mùng 5 Tết, quân Tây Sơn liên tiếp đánh Hà Hồi, Ngọc Hồi và khu vực Đống Đa. Quân Thanh tan rã, Tôn Sĩ Nghị phải rút chạy khỏi Thăng Long."
+      "text": "Nếu Rạch Gầm – Xoài Mút là dấu son trên chiến trường phương Nam, thì chiến thắng Ngọc Hồi – Đống Đa năm 1789 là một trong những trang sử rực rỡ nhất của phong trào Tây Sơn."
     },
     {
       "type": "p",
-      "text": "Giá trị của chiến thắng không chỉ ở tốc độ hành quân, mà còn ở khả năng nắm thời cơ, tổ chức lực lượng và quyết đoán trong chỉ huy."
+      "text": "Cuối năm 1788, quân Thanh tiến vào nước ta với danh nghĩa giúp Lê Chiêu Thống khôi phục quyền lực. Trước tình thế nguy cấp, Nguyễn Huệ lên ngôi Hoàng đế tại Phú Xuân, lấy niên hiệu Quang Trung, rồi nhanh chóng tổ chức cuộc tiến quân ra Bắc."
+    },
+    {
+      "type": "p",
+      "text": "Cuộc hành quân thần tốc của nghĩa quân Tây Sơn đã trở thành một dấu ấn đặc biệt trong lịch sử quân sự Việt Nam. Quang Trung tổ chức lực lượng, động viên quân sĩ và triển khai kế hoạch tiến công trong thời gian rất ngắn."
+    },
+    {
+      "type": "p",
+      "text": "Từ đêm giao thừa đến mùng 5 Tết Kỷ Dậu, quân Tây Sơn liên tiếp tiến công các vị trí quan trọng của quân Thanh. Những trận đánh tại Hà Hồi, Ngọc Hồi và khu vực Đống Đa khiến đội quân xâm lược nhanh chóng tan rã, tướng Tôn Sĩ Nghị phải bỏ chạy khỏi Thăng Long."
+    },
+    {
+      "type": "p",
+      "text": "Chiến thắng này đã bảo vệ nền độc lập của đất nước và đưa tên tuổi Hoàng đế Quang Trung trở thành một trong những biểu tượng lớn của lịch sử chống ngoại xâm Việt Nam."
+    },
+    {
+      "type": "p",
+      "text": "Điều làm nên giá trị của chiến thắng không chỉ là tốc độ hành quân hay sức mạnh tiến công, mà còn là khả năng nắm bắt thời cơ, tổ chức lực lượng và quyết đoán trong chỉ huy quân sự."
     },
     {
       "type": "img",
@@ -1267,23 +1347,47 @@ export const STORIES: Story[] = [
     },
     {
       "type": "h2",
-      "text": "4. Hoàng đế Quang Trung và việc xây dựng đất nước"
+      "text": "4. Hoàng đế Quang Trung và những chủ trương xây dựng đất nước"
     },
     {
       "type": "p",
-      "text": "Sau chiến thắng là nhiệm vụ khó không kém: ổn định một đất nước vừa qua nhiều thập kỷ chiến tranh. Quang Trung trị vì từ năm 1788 đến năm 1792 và đề ra nhiều chủ trương."
+      "text": "Sau những chiến thắng quân sự, Quang Trung đứng trước một nhiệm vụ không kém phần khó khăn: ổn định đất nước sau nhiều thập kỷ chiến tranh và xây dựng một chính quyền đủ sức duy trì nền độc lập vừa giành được."
     },
     {
-      "type": "li",
-      "text": "Khuyến nông: đưa dân lưu tán về quê, khôi phục ruộng đồng. Bảo tàng Lịch sử Quốc gia hiện lưu giữ [văn bản lệnh thi hành chiếu khuyến nông](https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html) đề ngày 15/5 năm Quang Trung thứ 3 (1790)."
+      "type": "p",
+      "text": "Trong thời gian trị vì từ năm 1788 đến năm 1792, ông đã đề ra nhiều chủ trương trên các lĩnh vực kinh tế, văn hóa, giáo dục và tổ chức nhà nước."
     },
     {
-      "type": "li",
-      "text": "Chữ Nôm và việc học: triều đình đề cao chữ Nôm; La Sơn Phu tử Nguyễn Thiếp được giao trông coi Sùng Chính viện, lo việc dịch kinh sách và giáo dục."
+      "type": "h3",
+      "text": "Khôi phục sản xuất, phát triển nông nghiệp"
     },
     {
-      "type": "li",
-      "text": "Trọng dụng người tài: Nguyễn Thiếp, Ngô Thì Nhậm, Phan Huy Ích là những tên tuổi tiêu biểu, trong đó có người từng làm quan triều Lê."
+      "type": "p",
+      "text": "Sau nhiều năm chiến tranh, ruộng đất bị bỏ hoang, dân cư ly tán, sản xuất nông nghiệp suy giảm. Chính sách khuyến nông của triều đình hướng đến việc đưa dân lưu tán trở về quê cũ, khôi phục sản xuất và ổn định đời sống."
+    },
+    {
+      "type": "p",
+      "text": "Chiếu khuyến nông là một trong những văn bản thể hiện rõ chủ trương này. Hiện Bảo tàng Lịch sử Quốc gia còn lưu giữ [văn bản lệnh thi hành chiếu khuyến nông](https://baotanglichsu.vn/vi/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html), ban hành năm 1790 dưới niên hiệu Quang Trung."
+    },
+    {
+      "type": "p",
+      "text": "Đây là một tư liệu có giá trị, cho thấy những chủ trương khôi phục kinh tế không chỉ dừng lại ở lời kêu gọi mà đã được cụ thể hóa bằng văn bản hành chính."
+    },
+    {
+      "type": "h3",
+      "text": "Đề cao chữ Nôm và phát triển giáo dục"
+    },
+    {
+      "type": "p",
+      "text": "Một dấu ấn đáng chú ý trong chính sách văn hóa của Quang Trung là chủ trương đề cao chữ Nôm, thể hiện nỗ lực khẳng định bản sắc văn hóa dân tộc trong hoạt động của triều đình."
+    },
+    {
+      "type": "p",
+      "text": "Ông trọng dụng La Sơn Phu tử Nguyễn Thiếp, giao cho ông tham gia những công việc liên quan đến giáo dục và học thuật. Sùng Chính thư viện được thành lập với mục tiêu góp phần phát triển việc học và dịch thuật kinh sách."
+    },
+    {
+      "type": "p",
+      "text": "Những chủ trương này cho thấy triều đình Tây Sơn đã quan tâm đến việc xây dựng nền tảng văn hóa, giáo dục bên cạnh nhiệm vụ quân sự."
     },
     {
       "type": "img",
@@ -1295,39 +1399,95 @@ export const STORIES: Story[] = [
     },
     {
       "type": "p",
-      "text": "Thời gian trị vì ngắn nên nhiều dự định chưa kịp triển khai rộng và đánh giá hết kết quả lâu dài."
-    },
-    {
-      "type": "h2",
-      "text": "5. Vì sao vương triều Tây Sơn suy yếu?"
-    },
-    {
-      "type": "p",
-      "text": "Năm 1792, Quang Trung đột ngột qua đời. Con ông là Nguyễn Quang Toản nối ngôi khi còn nhỏ tuổi, niên hiệu Cảnh Thịnh. Triều đình có nhiều mâu thuẫn, trong khi ở phía Nam, Nguyễn Ánh củng cố lực lượng và mở nhiều chiến dịch."
-    },
-    {
-      "type": "p",
-      "text": "Năm 1801, quân Nguyễn Ánh chiếm Phú Xuân. Năm 1802, họ tiến ra Bắc, Nguyễn Quang Toản bị bắt và triều Tây Sơn kết thúc."
-    },
-    {
-      "type": "p",
-      "text": "Tài năng của một cá nhân có thể tạo nên bước ngoặt, nhưng để giữ được một triều đại còn cần bộ máy ổn định, người kế tục vững vàng và khả năng hóa giải mâu thuẫn bên trong."
-    },
-    {
-      "type": "h2",
-      "text": "6. Di sản Tây Sơn trên đất Bình Định xưa"
+      "text": "Tuy nhiên, do thời gian trị vì của Quang Trung ngắn, nhiều kế hoạch cải cách chưa có đủ điều kiện để triển khai sâu rộng và đánh giá đầy đủ kết quả lâu dài."
     },
     {
       "type": "h3",
-      "text": "Bảo tàng Quang Trung, cây me và giếng nước"
+      "text": "Trọng dụng nhân tài"
     },
     {
       "type": "p",
-      "text": "Bảo tàng Quang Trung là nơi trưng bày tư liệu, hiện vật về phong trào Tây Sơn. Năm 2014, khu di tích Đền thờ Tây Sơn Tam Kiệt, gồm Điện thờ Tây Sơn và bến Trường Trầu, được [xếp hạng di tích quốc gia đặc biệt](https://nhandan.vn/post-796965.html)."
+      "text": "Trong quá trình xây dựng chính quyền, Quang Trung tìm cách thu hút và sử dụng những người có tài năng, kể cả các sĩ phu từng phục vụ triều Lê."
     },
     {
       "type": "p",
-      "text": "Trong khuôn viên còn cây me và giếng nước, [tương truyền do cụ Hồ Phi Phúc](https://baovanhoa.vn/di-san/ve-bao-tang-quang-trung-tham-cay-me-gieng-co-cua-nha-tay-son-13686.html), thân sinh ba anh em Tây Sơn, trồng và đào trong vườn nhà."
+      "text": "Nguyễn Thiếp, Ngô Thì Nhậm, Phan Huy Ích là những nhân vật tiêu biểu được trọng dụng trong thời kỳ này."
+    },
+    {
+      "type": "p",
+      "text": "Việc tìm kiếm người tài từ nhiều nguồn khác nhau phản ánh nhu cầu cấp thiết của một chính quyền mới: không chỉ cần những vị tướng giỏi trên chiến trường, mà còn cần những người có kiến thức và năng lực để tổ chức, điều hành đất nước."
+    },
+    {
+      "type": "p",
+      "text": "Nhìn lại, những chủ trương của Quang Trung cho thấy ông không chỉ là một nhà quân sự xuất sắc. Ông còn nhận thức được rằng chiến thắng trên chiến trường mới chỉ là bước đầu; muốn giữ vững nền độc lập, đất nước cần được phục hồi về kinh tế, ổn định về chính trị và phát triển về văn hóa, giáo dục."
+    },
+    {
+      "type": "h2",
+      "text": "5. Vì sao vương triều Tây Sơn nhanh chóng suy yếu?"
+    },
+    {
+      "type": "p",
+      "text": "Năm 1792, Hoàng đế Quang Trung đột ngột qua đời. Sự ra đi của ông là tổn thất lớn đối với triều đình Tây Sơn, bởi ông là nhân vật có uy tín và vai trò đặc biệt trong việc điều hành chính quyền cũng như tổ chức quân sự."
+    },
+    {
+      "type": "p",
+      "text": "Người kế vị là Nguyễn Quang Toản, lên ngôi với niên hiệu Cảnh Thịnh khi tuổi đời còn trẻ. Trong bối cảnh nội bộ triều đình tồn tại những mâu thuẫn, các thế lực chống đối vẫn tiếp tục hoạt động, chính quyền Tây Sơn ngày càng gặp nhiều khó khăn."
+    },
+    {
+      "type": "p",
+      "text": "Ở phía Nam, Nguyễn Ánh từng bước củng cố lực lượng, mở rộng địa bàn kiểm soát và tiến hành nhiều chiến dịch nhằm đánh bại Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Những bất ổn trong nội bộ, khó khăn về tổ chức và sức ép quân sự kéo dài khiến triều đình Tây Sơn ngày càng suy yếu."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1801, Nguyễn Ánh chiếm được Phú Xuân. Năm 1802, ông tiến ra Bắc và đánh bại chính quyền Tây Sơn. Nguyễn Quang Toản bị bắt, triều đại Tây Sơn kết thúc."
+    },
+    {
+      "type": "p",
+      "text": "Một triều đại từng làm thay đổi cục diện đất nước, lập nên những chiến công vang dội và nuôi dưỡng nhiều khát vọng cải cách đã khép lại sau hơn hai thập kỷ tồn tại."
+    },
+    {
+      "type": "p",
+      "text": "Sự sụp đổ ấy cũng để lại một bài học lịch sử: tài năng của một cá nhân có thể tạo nên bước ngoặt lớn, nhưng để duy trì một triều đại, cần có một hệ thống chính quyền ổn định, sự kế tục vững vàng và khả năng giải quyết những mâu thuẫn bên trong."
+    },
+    {
+      "type": "h2",
+      "text": "6. Di sản Tây Sơn còn lưu dấu trên quê hương Bình Định xưa"
+    },
+    {
+      "type": "p",
+      "text": "Dù triều đại Tây Sơn đã kết thúc từ năm 1802, những dấu tích lịch sử và ký ức văn hóa gắn với phong trào này vẫn được lưu giữ trên vùng đất Bình Định trước đây."
+    },
+    {
+      "type": "p",
+      "text": "Đây không chỉ là những địa điểm tham quan, mà còn là những không gian giúp người hôm nay hiểu thêm về nguồn gốc, con người và một giai đoạn đặc biệt trong lịch sử dân tộc."
+    },
+    {
+      "type": "h3",
+      "text": "Bảo tàng Quang Trung – Nơi lưu giữ ký ức về người anh hùng áo vải"
+    },
+    {
+      "type": "p",
+      "text": "Tọa lạc tại vùng đất Tây Sơn, Bảo tàng Quang Trung là địa chỉ quan trọng để tìm hiểu về phong trào khởi nghĩa và triều đại Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Nơi đây trưng bày nhiều tư liệu, hiện vật liên quan đến ba anh em Tây Sơn, Hoàng đế Quang Trung và những chiến công của nghĩa quân."
+    },
+    {
+      "type": "p",
+      "text": "Năm 2014, khu di tích Đền thờ Tây Sơn Tam Kiệt, gồm Điện thờ Tây Sơn và bến Trường Trầu, được [xếp hạng di tích quốc gia đặc biệt](https://nhandan.vn/post-796965.html)."
+    },
+    {
+      "type": "p",
+      "text": "Khu di tích còn có những hình ảnh quen thuộc như [cây me cổ thụ và giếng nước](https://baovanhoa.vn/di-san/ve-bao-tang-quang-trung-tham-cay-me-gieng-co-cua-nha-tay-son-13686.html) được người dân địa phương gắn với ký ức về quê nhà của gia đình Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Tương truyền, cây me và giếng nước do cụ Hồ Phi Phúc, thân sinh ba anh em Tây Sơn, trồng và đào trong vườn nhà."
     },
     {
       "type": "img",
@@ -1338,12 +1498,28 @@ export const STORIES: Story[] = [
       "caption": "Cây me trong khu vườn nhà Tây Sơn xưa, tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:C%C3%A2y_me.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã cắt và thu nhỏ)."
     },
     {
+      "type": "p",
+      "text": "Đối với những người muốn tìm hiểu sâu hơn về lịch sử vùng đất này, Bảo tàng Quang Trung là một điểm đến không nên bỏ qua."
+    },
+    {
       "type": "h3",
-      "text": "Đàn tế Trời Đất trên núi Ấn"
+      "text": "Đàn tế Trời Đất – Dấu ấn tâm linh trong ký ức Tây Sơn"
     },
     {
       "type": "p",
-      "text": "[Tương truyền](https://thanhnien.vn/tham-dan-te-troi-dat-noi-troi-trao-xa-tac-cho-nha-tay-son-185251016163752311.htm), Nguyễn Nhạc có được quả ấn khắc bốn chữ \"Sơn hà xã tắc\" tại ngọn núi này, từ đó núi mang tên Ấn Sơn. Đây là truyền thuyết dân gian. Công trình Đàn tế Trời Đất (còn gọi là Đài Kính Thiên) mà du khách thấy ngày nay được xây từ năm 2011 và hoàn thành năm 2012."
+      "text": "Đàn tế Trời Đất tại khu vực núi Ấn Sơn là một địa điểm gắn với truyền thuyết và ký ức lịch sử về phong trào Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "[Theo truyền thuyết địa phương](https://thanhnien.vn/tham-dan-te-troi-dat-noi-troi-trao-xa-tac-cho-nha-tay-son-185251016163752311.htm), nơi đây gắn với nghi lễ tế cáo trời đất của nghĩa quân trước khi tiến hành sự nghiệp lớn."
+    },
+    {
+      "type": "p",
+      "text": "Cũng theo truyền thuyết, Nguyễn Nhạc có được quả ấn khắc bốn chữ \"Sơn hà xã tắc\" tại ngọn núi này, từ đó núi mang tên Ấn Sơn. Công trình Đàn tế Trời Đất (còn gọi là Đài Kính Thiên) mà du khách thấy ngày nay được xây từ năm 2011 và hoàn thành năm 2012."
+    },
+    {
+      "type": "p",
+      "text": "Khi giới thiệu địa điểm này, cần phân biệt rõ giá trị di tích, tư liệu lịch sử và những câu chuyện được lưu truyền trong dân gian. Chính sự phân biệt ấy giúp người đọc vừa cảm nhận được chiều sâu văn hóa, vừa có cái nhìn thận trọng về lịch sử."
     },
     {
       "type": "img",
@@ -1355,19 +1531,47 @@ export const STORIES: Story[] = [
     },
     {
       "type": "h3",
-      "text": "Mạch nối với võ cổ truyền"
+      "text": "Võ cổ truyền Bình Định – Mạch nối từ truyền thống đến hiện tại"
     },
     {
       "type": "p",
-      "text": "Nhắc đến Tây Sơn, người ta nhớ đến đất võ. Ngày nay, quyền, roi và binh khí vẫn được truyền dạy ở các võ đường, câu lạc bộ và lò võ gia truyền. Mời bạn đọc [Những võ đường nổi tiếng ở Bình Định](/dat-vo-binh-dinh/nhung-vo-duong-noi-tieng-o-binh-dinh)."
+      "text": "Nhắc đến Tây Sơn, không thể không nhắc đến truyền thống võ học của vùng đất Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Phong trào Tây Sơn gắn với hình ảnh những người anh hùng xuất thân từ miền đất võ, những cuộc hành quân thần tốc và các chiến công quân sự vang dội. Những câu chuyện ấy đã góp phần bồi đắp niềm tự hào về truyền thống thượng võ của người dân địa phương."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, võ cổ truyền Bình Định vẫn được truyền dạy qua các võ đường, câu lạc bộ và những lò võ gia truyền. Các bài quyền, bài roi, kỹ thuật sử dụng binh khí cùng tinh thần kỷ luật, kiên trì tiếp tục được gìn giữ và phát triển."
+    },
+    {
+      "type": "p",
+      "text": "Bạn có thể tìm hiểu sâu hơn qua bài viết [Những võ đường nổi tiếng ở Bình Định: Nơi lưu giữ tinh hoa võ học](/dat-vo-binh-dinh/nhung-vo-duong-noi-tieng-o-binh-dinh) để khám phá những địa chỉ đang góp phần duy trì truyền thống võ thuật của vùng đất này."
     },
     {
       "type": "h2",
-      "text": "7. Từ hào khí Tây Sơn đến đất võ hôm nay"
+      "text": "7. Từ hào khí Tây Sơn đến bản sắc đất võ hôm nay"
     },
     {
       "type": "p",
-      "text": "Từ Tây Sơn thượng đạo đến phủ thành Quy Nhơn, từ những ngày dấy binh đến chiến thắng Ngọc Hồi – Đống Đa, hành trình ấy để lại dấu ấn sâu đậm trong lịch sử Việt Nam. Trở lại đất Bình Định xưa, ta vẫn gặp dấu tích của một thời qua bảo tàng, di tích, lễ hội và những câu chuyện truyền từ đời này sang đời khác."
+      "text": "Lịch sử Tây Sơn không chỉ được ghi nhớ bằng những chiến thắng trên chiến trường. Giá trị của phong trào còn nằm ở sức mạnh của một vùng đất đã sản sinh ra những con người có ý chí, bản lĩnh và khát vọng làm nên việc lớn."
+    },
+    {
+      "type": "p",
+      "text": "Từ vùng Tây Sơn thượng đạo đến phủ thành Quy Nhơn, từ những bước chân khởi nghĩa đầu tiên đến chiến thắng Ngọc Hồi – Đống Đa, hành trình của phong trào Tây Sơn đã để lại dấu ấn sâu sắc trong lịch sử Việt Nam."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, khi trở về vùng đất Bình Định xưa, người ta vẫn có thể tìm thấy những dấu tích của một thời đại qua bảo tàng, di tích, lễ hội, võ đường và những câu chuyện được truyền từ thế hệ này sang thế hệ khác."
+    },
+    {
+      "type": "p",
+      "text": "Có lẽ điều đáng quý nhất mà lịch sử Tây Sơn để lại không chỉ là niềm tự hào về những chiến công, mà còn là lời nhắc nhở về ý chí vượt lên hoàn cảnh, tinh thần đoàn kết và trách nhiệm đối với vận mệnh đất nước."
+    },
+    {
+      "type": "p",
+      "text": "Đất võ Bình Định không chỉ có những đường quyền, thế võ. Nơi đây còn lưu giữ ký ức về một phong trào đã làm nên một triều đại và góp phần viết nên những trang sử quan trọng của dân tộc."
     },
     {
       "type": "p",
@@ -1415,7 +1619,7 @@ export const STORIES: Story[] = [
   "description": "Khám phá bài chòi Bình Định: nguồn gốc, cách chơi, vai trò anh Hiệu, câu hô thai và di sản được UNESCO ghi danh năm 2017.",
   "excerpt": "Chòi tre ngày xuân, tiếng hô thai của anh Hiệu và câu chuyện một di sản miền Trung.",
   "published": "2026-11-30",
-  "lead": "Nếu võ cổ truyền làm nên khí phách đất Bình Định, thì bài chòi mang đến một sắc thái khác: mộc mạc, dí dỏm mà sâu lắng. Đó là tiếng hô ngân nga giữa sân làng, những câu thơ khiến người nghe bật cười, tiếng mõ vang lên từ chiếc chòi tre ngày đầu xuân.",
+  "lead": "Nếu võ cổ truyền làm nên khí phách của đất Bình Định, thì Bài chòi lại mang đến một sắc thái khác: mộc mạc, dí dỏm mà sâu lắng. Đó là tiếng hô ngân nga giữa sân làng, là những câu thơ khiến người nghe bật cười, là tiếng mõ vang lên từ những chiếc chòi tre trong ngày hội đầu xuân.",
   "hero": {
     "src": "/dat-vo-binh-dinh/hat-bai-choi-dem-hoi.webp",
     "width": 1280,
@@ -1426,31 +1630,59 @@ export const STORIES: Story[] = [
   "blocks": [
     {
       "type": "p",
-      "text": "Bài chòi không chỉ là trò chơi dân gian. Từ sinh hoạt cộng đồng, nó đã thành một nghệ thuật diễn xướng kết hợp thơ ca, âm nhạc, ứng tác và diễn xuất, và Bình Định là một trong những vùng đất tiêu biểu gìn giữ loại hình này."
+      "text": "Bài chòi không chỉ là một trò chơi dân gian. Qua thời gian, từ sinh hoạt cộng đồng, loại hình này đã phát triển thành một nghệ thuật diễn xướng độc đáo, kết hợp thơ ca, âm nhạc, ứng tác và diễn xuất. Trong đó, Bình Định là một trong những vùng đất tiêu biểu đã góp phần gìn giữ và phát triển nghệ thuật Bài chòi ở miền Trung."
+    },
+    {
+      "type": "p",
+      "text": "Năm 2014, Nghệ thuật Bài chòi Bình Định [được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194). Đến ngày 7/12/2017, Nghệ thuật Bài chòi Trung Bộ Việt Nam [được UNESCO ghi danh](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222) vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại."
+    },
+    {
+      "type": "p",
+      "text": "Đằng sau danh hiệu ấy không chỉ là những giá trị nghệ thuật, mà còn là câu chuyện về một cộng đồng đã biết gửi tiếng nói, tâm tư và nếp sống của mình vào những câu hát dân gian."
     },
     {
       "type": "h2",
-      "text": "1. Bài chòi bắt nguồn từ đâu?"
+      "text": "1. Bài chòi bắt nguồn từ đâu? Câu chuyện về những chiếc chòi canh rẫy"
     },
     {
       "type": "p",
-      "text": "Đến nay [chưa tìm thấy văn bản nào ghi lại nguồn gốc](https://baochinhphu.vn/vai-net-ve-nguon-goc-nghe-thuat-bai-choi-102231461.htm) của bài chòi, và vẫn có nhiều cách lý giải. Câu chuyện được lưu truyền rộng rãi kể rằng thuở trước, người dân làm nương rẫy ven rừng dựng những chiếc chòi cao để canh thú dữ phá hoa màu."
+      "text": "Cho đến nay, [nguồn gốc chính xác của Bài chòi](https://baochinhphu.vn/vai-net-ve-nguon-goc-nghe-thuat-bai-choi-102231461.htm) vẫn còn những cách lý giải khác nhau. Một trong những câu chuyện được lưu truyền rộng rãi ở miền Trung kể rằng, thuở trước, khi người dân khai phá đất đai, làm nương rẫy ở những vùng ven rừng, thú dữ thường xuống phá hoại hoa màu."
     },
     {
       "type": "p",
-      "text": "Những đêm dài canh rẫy buồn, người ở chòi này gọi, hát, đối đáp với người ở chòi kia. Dần dà, lối vui ấy thành hô bài chòi rồi thành hội đánh bài chòi."
+      "text": "Để bảo vệ mùa màng, người dân dựng những chiếc chòi cao bằng tre, nứa và tranh lá. Từ các chòi canh nằm gần nhau, họ có thể quan sát, báo hiệu và hỗ trợ nhau khi có thú rừng xuất hiện."
     },
     {
       "type": "p",
-      "text": "Đây là lời kể truyền miệng, chưa phải kết luận lịch sử. Điều thấy rõ hơn là bài chòi đã gắn bó lâu đời với đời sống nhiều làng quê miền Trung."
+      "text": "Những đêm dài canh rẫy, con người không chỉ cần sự cảnh giác mà còn cần một cách để xua đi nỗi buồn tẻ. Tiếng gọi, tiếng hát, những câu đối đáp giữa các chòi dần trở thành một hình thức sinh hoạt vui chơi. Từ đó, theo cách lý giải dân gian, trò chơi đánh Bài chòi được hình thành và phát triển."
+    },
+    {
+      "type": "p",
+      "text": "Cần hiểu rằng đây là câu chuyện truyền miệng về nguồn gốc, chưa phải một kết luận lịch sử đã được xác định chắc chắn. Điều có thể thấy rõ hơn là Bài chòi đã gắn bó lâu đời với đời sống cộng đồng các tỉnh miền Trung, đặc biệt phát triển mạnh ở vùng Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Từ những sinh hoạt ban đầu, Bài chòi dần vượt khỏi phạm vi một trò chơi. Người dẫn cuộc chơi không chỉ gọi tên quân bài mà còn biết hát, biết kể chuyện, biết ứng tác và tạo tiếng cười. Những câu hô ngắn được mở rộng thành những câu thai có vần điệu, có nội dung và giàu tính biểu cảm."
+    },
+    {
+      "type": "p",
+      "text": "Chính quá trình sáng tạo ấy đã làm nên một loại hình nghệ thuật dân gian mang bản sắc riêng."
     },
     {
       "type": "h2",
-      "text": "2. Hội đánh bài chòi diễn ra thế nào?"
+      "text": "2. Hội đánh Bài chòi diễn ra như thế nào?"
     },
     {
       "type": "p",
-      "text": "Theo [Cục Di sản văn hóa](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194), ở Bình Định, hội thường mở dịp đầu xuân tại sân đình hoặc khoảng đất rộng gần khu dân cư. Người ta dựng 9 hoặc 11 chòi bằng tre, nứa, lợp tranh, xếp theo hình chữ U. Chòi ở đáy chữ U gọi là chòi Cái, nơi anh Hiệu hoặc chị Hiệu điều khiển cuộc chơi. Mỗi nơi có thể tổ chức khác đi đôi chút."
+      "text": "Hình dung một hội Bài chòi ngày Tết, ta sẽ thấy một khoảng sân rộng, những chiếc chòi tre lợp tranh được dựng thành hình chữ U. Ở giữa là không gian dành cho người điều khiển cuộc chơi và phần nhạc đệm. Xung quanh là người dân, người xem và những chòi dành cho người tham gia."
+    },
+    {
+      "type": "p",
+      "text": "Tùy từng địa phương và cách tổ chức, [hội chơi thường có 9 hoặc 11 chòi](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194). Chiếc chòi ở đáy chữ U được gọi là chòi Cái, nơi anh Hiệu hoặc chị Hiệu điều hành cuộc chơi."
+    },
+    {
+      "type": "p",
+      "text": "Theo [Cục Di sản văn hóa](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194), ở Bình Định, hội thường mở dịp đầu xuân tại sân đình hoặc khoảng đất rộng gần khu dân cư. Anh Hiệu rút thẻ bài trong ống rồi hô."
     },
     {
       "type": "img",
@@ -1466,15 +1698,19 @@ export const STORIES: Story[] = [
     },
     {
       "type": "p",
-      "text": "Bài chòi dùng bộ bài dân gian chia ba pho Văn, Vạn và Sách, mỗi quân có tên và hình vẽ riêng, như Nhứt Nọc, Nhì Nghèo, Ba Gà, Tứ Tượng, Bạch Huê."
+      "text": "Bài chòi sử dụng bộ bài dân gian với những quân bài mang tên gọi, hình vẽ và ý nghĩa riêng. Các quân bài thường được chia thành ba pho: Văn, Vạn và Sách. Một số tên quân bài quen thuộc có thể kể đến như Nhứt Nọc, Nhì Nghèo, Ba Gà, Tứ Tượng, Bạch Huê..."
     },
     {
       "type": "p",
-      "text": "Mỗi người chơi có ba quân bài rồi ngồi trên chòi đợi. Anh Hiệu rút thẻ trong ống và không đọc thẳng tên quân bài, mà hát một câu gợi ý để mọi người đoán. Đó là hô thai."
+      "text": "Khi bắt đầu cuộc chơi, mỗi chòi nhận những quân bài theo thể lệ của hội. Trong cách chơi phổ biến, người tham gia có ba quân bài và chờ xem những quân bài nào được anh hoặc chị Hiệu xướng lên."
     },
     {
       "type": "p",
-      "text": "Nghe trúng quân bài mình có, người chơi gõ mõ báo hiệu. Chòi nào đủ ba quân trước được nhận phần thưởng lấy hên đầu năm, rồi lượt mới lại bắt đầu."
+      "text": "Điều thú vị là người dẫn cuộc chơi thường không đơn giản đọc thẳng tên quân bài. Thay vào đó, họ dùng những câu hát, câu thơ có tính gợi ý, ẩn dụ hoặc chơi chữ để người nghe suy đoán. Đó chính là phần hô thai làm nên sức hấp dẫn đặc biệt của Bài chòi."
+    },
+    {
+      "type": "p",
+      "text": "Khi nghe thấy quân bài mình có, người chơi báo hiệu theo quy ước của hội. Chòi nào có đủ các quân bài cần thiết trước sẽ được nhận phần thưởng mang tính vui xuân."
     },
     {
       "type": "img",
@@ -1486,15 +1722,27 @@ export const STORIES: Story[] = [
     },
     {
       "type": "h3",
-      "text": "Anh Hiệu, linh hồn của hội bài chòi"
+      "text": "Anh Hiệu – linh hồn của hội Bài chòi"
     },
     {
       "type": "p",
-      "text": "Anh Hiệu vừa điều khiển cuộc chơi vừa biểu diễn. Một người hô giỏi thuộc nhiều thơ, ca dao, rành các điệu hát, biết pha trò và ứng đối nhanh trước tình huống bất ngờ."
+      "text": "Nếu phải chọn một nhân vật tiêu biểu nhất của hội Bài chòi, đó chính là anh Hiệu hoặc chị Hiệu."
     },
     {
       "type": "p",
-      "text": "Giọng hát thôi chưa đủ. Nghệ nhân còn phải nhấn nhá, ngắt nhịp, diễn bằng ánh mắt, cử chỉ và kéo được cả sân hội cùng vui. Nhiều người đến hội chủ yếu để nghe hô."
+      "text": "Họ vừa là người điều khiển cuộc chơi, vừa là người biểu diễn. Một anh Hiệu giỏi phải thuộc nhiều câu ca dao, tục ngữ, thơ vè, nắm vững các làn điệu dân gian và có khả năng ứng biến nhanh nhạy trước những tình huống bất ngờ."
+    },
+    {
+      "type": "p",
+      "text": "Có lúc, câu hô mang đến tiếng cười bởi một lối nói dí dỏm. Có lúc, nó khiến người nghe suy ngẫm bởi một lời nhắc nhở về đạo nghĩa, tình thân hay cách đối nhân xử thế."
+    },
+    {
+      "type": "p",
+      "text": "Anh Hiệu không chỉ cần giọng hát tốt. Người nghệ nhân còn phải biết nhấn nhá, ngắt nhịp, diễn xuất bằng ánh mắt, cử chỉ và tạo sự kết nối với người chơi bên dưới."
+    },
+    {
+      "type": "p",
+      "text": "Có thể nói, nếu những chiếc chòi tạo nên không gian của hội chơi, thì anh Hiệu chính là người thổi hồn vào không gian ấy."
     },
     {
       "type": "img",
@@ -1506,83 +1754,151 @@ export const STORIES: Story[] = [
     },
     {
       "type": "h2",
-      "text": "3. Câu hô thai: trí tuệ dân gian gặp tiếng cười"
+      "text": "3. Câu hô thai – nơi trí tuệ dân gian gặp gỡ tiếng cười"
     },
     {
       "type": "p",
-      "text": "Một quân bài rút ra có thể mở đầu cho một câu lục bát, một lời đối đáp hay một đoạn hát đầy ẩn dụ. Người nghe phải để ý từng chữ, từng hình ảnh mà người hô gửi gắm."
+      "text": "Điều khiến Bài chòi khác biệt với nhiều trò chơi dân gian khác nằm ở những câu hô thai."
     },
     {
       "type": "p",
-      "text": "Có câu làm cả sân bật cười vì hóm hỉnh. Có câu gợi cảnh làng quê, ruộng đồng, nghĩa vợ chồng, công ơn cha mẹ. Cũng có câu châm biếm thói tham lam, lười biếng, ăn ở thiếu tình nghĩa."
+      "text": "Một quân bài được rút ra có thể trở thành điểm khởi đầu cho một câu chuyện ngắn, một câu thơ lục bát, một lời đối đáp hoặc một đoạn hát đầy tính ẩn dụ. Người nghe phải chú ý đến từng chữ, từng hình ảnh và những liên tưởng mà người hô gửi gắm."
     },
     {
       "type": "p",
-      "text": "Vì thế bài chòi không chỉ để giải trí. Đó còn là cách cộng đồng kể chuyện về mình, truyền lại kinh nghiệm sống và phép ứng xử qua nhiều thế hệ."
+      "text": "Có những câu hô khiến cả sân hội bật cười vì sự hóm hỉnh. Có câu lại gợi lên hình ảnh quen thuộc của làng quê, ruộng đồng, tình nghĩa vợ chồng hay công ơn cha mẹ."
+    },
+    {
+      "type": "p",
+      "text": "Nội dung Bài chòi thường gần gũi với đời sống người dân. Đó có thể là lời ca ngợi tình yêu quê hương, lòng hiếu thảo, sự thủy chung; cũng có thể là những câu châm biếm thói tham lam, ích kỷ, lười biếng hay cách sống thiếu tình nghĩa."
+    },
+    {
+      "type": "p",
+      "text": "Cái hay của câu hô thai không chỉ nằm ở vần điệu. Đó còn là khả năng dùng những hình ảnh bình dị để nói những điều sâu xa."
+    },
+    {
+      "type": "p",
+      "text": "Một câu ca dao có thể trở thành lời nhắc nhở. Một câu nói đùa có thể chứa đựng bài học về cách sống. Một hình ảnh tưởng như rất đời thường lại có thể khiến người nghe liên tưởng đến cả một câu chuyện."
+    },
+    {
+      "type": "p",
+      "text": "Bởi vậy, Bài chòi không đơn thuần giúp người ta giải trí. Nó còn là một cách để cộng đồng kể chuyện về chính mình, truyền lại những kinh nghiệm sống và những chuẩn mực ứng xử qua nhiều thế hệ."
     },
     {
       "type": "h2",
-      "text": "4. Âm nhạc làm nên bản sắc"
+      "text": "4. Âm nhạc và những làn điệu làm nên bản sắc Bài chòi"
     },
     {
       "type": "p",
-      "text": "Nhạc đệm trong hội bài chòi [thường gồm](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194) đàn nhị, song loan, kèn bóp và trống chiến. Anh Hiệu hô theo nhịp, có tiếng đàn, tiếng kèn đỡ giọng."
+      "text": "Bài chòi không chỉ có lời ca mà còn có một không gian âm nhạc riêng."
     },
     {
       "type": "p",
-      "text": "Trong quá trình phát triển, bài chòi hình thành nhiều làn điệu, quen thuộc là Xuân nữ, Xàng xê, Cổ bản và Hò Quảng. Người hát đổi điệu theo nội dung và không khí cuộc chơi, nên hội kéo dài mà không đơn điệu."
+      "text": "Trong hội chơi truyền thống, tiếng đàn nhị, kèn bóp, trống chiến và song loan thường được sử dụng để đệm cho phần hô hát. Nhịp trống, tiếng đàn và giọng người nghệ nhân hòa quyện, tạo nên không khí vừa rộn ràng, vừa có lúc sâu lắng."
+    },
+    {
+      "type": "p",
+      "text": "Qua quá trình phát triển, nghệ thuật Bài chòi hình thành nhiều làn điệu và cách thể hiện khác nhau. Trong số đó có thể kể đến Xuân nữ, Xàng xê, Cổ bản và Hò Quảng."
+    },
+    {
+      "type": "p",
+      "text": "Mỗi làn điệu có sắc thái riêng. Có điệu ngân nga, mềm mại; có điệu mang tiết tấu nhanh, rộn ràng; có điệu phù hợp với những đoạn kể chuyện hoặc thể hiện tâm trạng nhân vật."
+    },
+    {
+      "type": "p",
+      "text": "Sự phong phú ấy giúp Bài chòi không bị giới hạn trong một kiểu hô hát duy nhất. Người nghệ nhân có thể thay đổi cách thể hiện tùy theo nội dung, không khí cuộc chơi và sự tương tác với người nghe."
+    },
+    {
+      "type": "p",
+      "text": "Đó cũng là lý do một hội Bài chòi có thể kéo dài mà không trở nên đơn điệu. Mỗi lần rút bài, mỗi câu hô lại mở ra một tình huống mới."
     },
     {
       "type": "h2",
-      "text": "5. Không chỉ là trò chơi ngày Tết"
+      "text": "5. Bài chòi không chỉ là trò chơi ngày Tết"
     },
     {
       "type": "p",
-      "text": "[UNESCO](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222) nêu hai hình thức chính của bài chòi:"
-    },
-    {
-      "type": "li",
-      "text": "Trò chơi bài chòi: người chơi ngồi trong chòi tre, nghe anh Hiệu hô thai, thường vào dịp Tết."
-    },
-    {
-      "type": "li",
-      "text": "Trình diễn bài chòi: nghệ nhân hát và diễn trên chiếu, có thể đi nhiều nơi hoặc phục vụ tại gia đình."
+      "text": "Trong đời sống văn hóa miền Trung, Bài chòi tồn tại với [hai hình thức chính](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222): trò chơi Bài chòi và trình diễn Bài chòi."
     },
     {
       "type": "p",
-      "text": "Từ nền ấy, bài chòi còn phát triển lên sân khấu với ca kịch bài chòi, và tiếp tục được truyền dạy ở câu lạc bộ, trường học và cộng đồng."
+      "text": "Ở hình thức thứ nhất, người dân tham gia hội chơi, ngồi trong những chiếc chòi và chờ nghe anh Hiệu hô thai. Đây là không gian sinh hoạt cộng đồng thường được tổ chức vào dịp Tết hoặc những ngày hội làng."
+    },
+    {
+      "type": "p",
+      "text": "Ở hình thức thứ hai, nghệ nhân trình diễn Bài chòi bằng lời ca, điệu hát, diễn xuất và âm nhạc. Người biểu diễn có thể đứng trên chiếu, di chuyển giữa các địa điểm hoặc tham gia những buổi trình diễn phục vụ cộng đồng."
+    },
+    {
+      "type": "p",
+      "text": "Từ nền tảng nghệ thuật dân gian ấy, Bài chòi còn phát triển thành những hình thức biểu diễn sân khấu, trong đó có ca kịch Bài chòi."
+    },
+    {
+      "type": "p",
+      "text": "Như vậy, Bài chòi không đứng yên trong một không gian hay một thời điểm. Nó có thể hiện diện giữa sân đình ngày Tết, trong một buổi biểu diễn nghệ thuật hoặc trong hoạt động truyền dạy tại trường học, câu lạc bộ và cộng đồng."
+    },
+    {
+      "type": "p",
+      "text": "Sự chuyển biến ấy cho thấy sức sống của một di sản không chỉ nằm ở việc bảo tồn nguyên trạng những gì thuộc về quá khứ, mà còn ở khả năng tiếp tục được thực hành và sáng tạo trong đời sống hôm nay."
     },
     {
       "type": "h2",
-      "text": "6. Từ Bình Định đến di sản của nhân loại"
-    },
-    {
-      "type": "li",
-      "text": "Ngày 25/8/2014, [Nghệ thuật Bài chòi Bình Định được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194)."
-    },
-    {
-      "type": "li",
-      "text": "Ngày 7/12/2017, [Nghệ thuật Bài chòi Trung Bộ Việt Nam được UNESCO ghi danh](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222) vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại."
+      "text": "6. Từ Bình Định đến di sản văn hóa của nhân loại"
     },
     {
       "type": "p",
-      "text": "Danh hiệu UNESCO dành cho bài chòi Trung Bộ, [di sản chung của nhiều tỉnh miền Trung](https://baochinhphu.vn/vai-net-ve-nguon-goc-nghe-thuat-bai-choi-102231461.htm), không riêng Bình Định. Nghệ nhân, câu lạc bộ và người dân địa phương đã góp phần giữ tiếng hô ấy qua nhiều thế hệ."
+      "text": "Ngày 25/8/2014, Nghệ thuật Bài chòi Bình Định được Bộ Văn hóa, Thể thao và Du lịch đưa vào Danh mục di sản văn hóa phi vật thể quốc gia."
     },
     {
       "type": "p",
-      "text": "Một di sản chỉ thật sự sống khi còn có người hát, người nghe, người hiểu và người muốn trao truyền."
+      "text": "Ba năm sau, ngày 7/12/2017, Nghệ thuật Bài chòi Trung Bộ Việt Nam được UNESCO ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại."
+    },
+    {
+      "type": "p",
+      "text": "Điều cần nhấn mạnh là danh hiệu UNESCO dành cho nghệ thuật Bài chòi Trung Bộ Việt Nam, một di sản có phạm vi thực hành rộng ở nhiều tỉnh miền Trung, chứ không phải chỉ riêng Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, Bình Định là một trong những địa phương có vai trò quan trọng trong việc lưu giữ, thực hành và phát huy loại hình nghệ thuật này. Những nghệ nhân, câu lạc bộ, người làm công tác văn hóa và cộng đồng địa phương đã góp phần duy trì tiếng hô Bài chòi qua nhiều thế hệ."
+    },
+    {
+      "type": "p",
+      "text": "Danh hiệu di sản không phải là điểm kết thúc của một hành trình. Trái lại, đó là lời nhắc nhở về trách nhiệm tiếp tục bảo vệ, truyền dạy và tạo điều kiện để di sản hiện diện trong đời sống thường ngày."
+    },
+    {
+      "type": "p",
+      "text": "Bởi một di sản chỉ thực sự sống khi vẫn có người hát, người nghe, người hiểu và người muốn trao truyền nó."
     },
     {
       "type": "h2",
-      "text": "7. Giữ tiếng hô, giữ một phần ký ức quê hương"
+      "text": "7. Giữ tiếng hô Bài chòi – giữ một phần ký ức quê hương"
     },
     {
       "type": "p",
-      "text": "Có những giá trị không nằm trong công trình đồ sộ hay hiện vật quý hiếm, mà ở giọng nói, câu hát và những sinh hoạt rất bình thường. Bài chòi là một giá trị như thế: tiếng hô giữa sân hội, tiếng mõ từ chiếc chòi tre, câu thai khiến người già nhớ lại một thời và trẻ nhỏ tò mò vì sao mọi người cười vui đến vậy."
+      "text": "Có những giá trị văn hóa không nằm trong những công trình đồ sộ hay những hiện vật quý hiếm. Chúng tồn tại trong giọng nói, câu hát, cách ứng xử và những sinh hoạt tưởng như rất bình thường của người dân."
     },
     {
       "type": "p",
-      "text": "Mai này những câu hô có thể vang trên sân khấu hiện đại, nhưng điều đáng giữ vẫn là sự gần gũi, trí tuệ, hóm hỉnh và tình làng nghĩa xóm."
+      "text": "Bài chòi là một giá trị như thế."
+    },
+    {
+      "type": "p",
+      "text": "Đó là tiếng hô của anh Hiệu giữa sân hội, là tiếng mõ báo hiệu từ một chiếc chòi tre, là những câu thai khiến người lớn tuổi nhớ lại một thời đã qua và trẻ nhỏ tò mò muốn biết vì sao mọi người lại cười vui đến vậy."
+    },
+    {
+      "type": "p",
+      "text": "Trong mỗi câu hát có bóng dáng của làng quê. Trong mỗi cách chơi có tinh thần cộng đồng. Và trong những lời ca tưởng như giản dị ấy là cả một kho tàng kinh nghiệm sống, cách nhìn người, nhìn đời của cha ông."
+    },
+    {
+      "type": "p",
+      "text": "Với người Bình Định, Bài chòi không chỉ là một di sản được ghi danh. Đó còn là một phần ký ức quê hương, một tiếng nói văn hóa được gìn giữ qua nhiều thế hệ."
+    },
+    {
+      "type": "p",
+      "text": "Mai này, những chiếc chòi tre có thể được dựng lên ở những không gian khác, những câu hô có thể được trình diễn trên những sân khấu hiện đại. Nhưng điều quan trọng nhất vẫn là giữ được tinh thần của Bài chòi: sự gần gũi, trí tuệ, hóm hỉnh và tình cảm cộng đồng."
+    },
+    {
+      "type": "p",
+      "text": "Bởi khi tiếng hô Bài chòi còn vang lên, một phần hồn cốt văn hóa miền Trung vẫn còn được tiếp nối."
     },
     {
       "type": "p",
