@@ -63,6 +63,7 @@ export interface Story {
   hero: ArticlePhoto;
   blocks: ArticleBlock[];
   notes: string[];
+  places?: { name: string; url: string }[]; // "Xem trên Google Maps" links
 }
 
 // The first one is featured on the section page; the rest are listed under it.
@@ -248,8 +249,14 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Phần lịch sử viết theo các nguồn đã dẫn; phần võ đường là ký ức của người viết."
+  ],
+  "places": [
+    {
+      "name": "Bảo tàng Quang Trung",
+      "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
+    }
   ]
 },
 {
@@ -500,8 +507,30 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Phần lịch sử viết theo các nguồn đã dẫn, một số mốc năm giữa các tài liệu có thể chênh nhau; phần võ đường là câu chuyện của người viết."
+  ],
+  "places": [
+    {
+      "name": "Tháp Bánh Ít",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A1p%20B%C3%A1nh%20%C3%8Dt%2C%20Tuy%20Ph%C6%B0%E1%BB%9Bc"
+    },
+    {
+      "name": "Thành Hoàng Đế",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A0nh%20Ho%C3%A0ng%20%C4%90%E1%BA%BF%2C%20An%20Nh%C6%A1n"
+    },
+    {
+      "name": "Tháp Cánh Tiên",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A1p%20C%C3%A1nh%20Ti%C3%AAn%2C%20An%20Nh%C6%A1n"
+    },
+    {
+      "name": "Tháp Đôi",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A1p%20%C4%90%C3%B4i%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Bảo tàng Quang Trung",
+      "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
+    }
   ]
 },
 {
@@ -731,8 +760,18 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Phần di sản viết theo các nguồn đã dẫn; phần Cổ Nhơn là ký ức của người viết. \"Bình Định\" và tên huyện được dùng theo cách gọi trước khi sắp xếp thành tỉnh Gia Lai mới ngày 1/7/2025."
+  ],
+  "places": [
+    {
+      "name": "Bảo tàng Quang Trung",
+      "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
+    },
+    {
+      "name": "Tháp Bánh Ít",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A1p%20B%C3%A1nh%20%C3%8Dt%2C%20Tuy%20Ph%C6%B0%E1%BB%9Bc"
+    }
   ]
 },
 {
@@ -945,8 +984,30 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Bài dùng tên địa phương quen thuộc trước khi sắp xếp. Nay Bình Định thuộc tỉnh Gia Lai; Nhơn Lý thuộc phường Quy Nhơn Đông, Ghềnh Ráng thuộc phường Quy Nhơn Nam."
+  ],
+  "places": [
+    {
+      "name": "Eo Gió",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eo%20Gi%C3%B3%2C%20Nh%C6%A1n%20L%C3%BD%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Bãi Kỳ Co",
+      "url": "https://www.google.com/maps/search/?api=1&query=K%E1%BB%B3%20Co%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Mộ Hàn Mặc Tử, Ghềnh Ráng",
+      "url": "https://www.google.com/maps/search/?api=1&query=M%E1%BB%99%20H%C3%A0n%20M%E1%BA%B7c%20T%E1%BB%AD%2C%20Gh%E1%BB%81nh%20R%C3%A1ng%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Đầm Thị Nại",
+      "url": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%A7m%20Th%E1%BB%8B%20N%E1%BA%A1i"
+    },
+    {
+      "name": "Hầm Hô",
+      "url": "https://www.google.com/maps/search/?api=1&query=Khu%20du%20l%E1%BB%8Bch%20H%E1%BA%A7m%20H%C3%B4%2C%20T%C3%A2y%20S%C6%A1n"
+    }
   ]
 },
 {
@@ -1148,8 +1209,14 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Thông tin về các võ đường lấy từ những bài báo đã dẫn, đúng tại thời điểm bài báo đăng; hoạt động hiện nay có thể đã thay đổi."
+  ],
+  "places": [
+    {
+      "name": "Chùa Long Phước",
+      "url": "https://maps.google.com/?cid=2199379125228075480"
+    }
   ]
 },
 {
@@ -1607,8 +1674,34 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Những chi tiết ghi \"tương truyền\" là truyền thuyết, không phải sử liệu đã kiểm chứng."
+  ],
+  "places": [
+    {
+      "name": "Bảo tàng Quang Trung",
+      "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
+    },
+    {
+      "name": "Đàn tế Trời Đất",
+      "url": "https://www.google.com/maps/search/?api=1&query=%C4%90%C3%A0n%20t%E1%BA%BF%20Tr%E1%BB%9Di%20%C4%90%E1%BA%A5t%20T%C3%A2y%20S%C6%A1n"
+    },
+    {
+      "name": "An Khê Đình",
+      "url": "https://www.google.com/maps/search/?api=1&query=An%20Kh%C3%AA%20%C4%90%C3%ACnh%2C%20An%20Kh%C3%AA%2C%20Gia%20Lai"
+    },
+    {
+      "name": "Thành Hoàng Đế",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A0nh%20Ho%C3%A0ng%20%C4%90%E1%BA%BF%2C%20An%20Nh%C6%A1n"
+    },
+    {
+      "name": "Di tích Rạch Gầm – Xoài Mút",
+      "url": "https://www.google.com/maps/search/?api=1&query=Di%20t%C3%ADch%20chi%E1%BA%BFn%20th%E1%BA%AFng%20R%E1%BA%A1ch%20G%E1%BA%A7m%20Xo%C3%A0i%20M%C3%BAt"
+    },
+    {
+      "name": "Gò Đống Đa (Hà Nội)",
+      "url": "https://www.google.com/maps/search/?api=1&query=G%C3%B2%20%C4%90%E1%BB%91ng%20%C4%90a%2C%20H%C3%A0%20N%E1%BB%99i"
+    }
   ]
 },
 {
@@ -1922,7 +2015,7 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Chuyện chòi canh rẫy là lời kể dân gian về nguồn gốc, chưa phải sử liệu đã kiểm chứng."
   ]
 },
@@ -2377,8 +2470,26 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Giá vé, giờ mở cửa và lịch ca nô thay đổi theo thời điểm, bạn nên hỏi lại trước khi đi."
+  ],
+  "places": [
+    {
+      "name": "Bãi Kỳ Co",
+      "url": "https://www.google.com/maps/search/?api=1&query=K%E1%BB%B3%20Co%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Eo Gió",
+      "url": "https://www.google.com/maps/search/?api=1&query=Eo%20Gi%C3%B3%2C%20Nh%C6%A1n%20L%C3%BD%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Làng chài Nhơn Lý",
+      "url": "https://www.google.com/maps/search/?api=1&query=L%C3%A0ng%20ch%C3%A0i%20Nh%C6%A1n%20L%C3%BD%2C%20Quy%20Nh%C6%A1n"
+    },
+    {
+      "name": "Cầu Thị Nại",
+      "url": "https://www.google.com/maps/search/?api=1&query=C%E1%BA%A7u%20Th%E1%BB%8B%20N%E1%BA%A1i%2C%20Quy%20Nh%C6%A1n"
+    }
   ]
 },
 {
@@ -2740,8 +2851,18 @@ export const STORIES: Story[] = [
     }
   ],
   "notes": [
-    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
     "Địa danh hành chính trong bài ghi theo thời điểm tháng 11/2026."
+  ],
+  "places": [
+    {
+      "name": "Đền thờ Đào Tấn",
+      "url": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BB%81n%20th%E1%BB%9D%20%C4%90%C3%A0o%20T%E1%BA%A5n%2C%20Tuy%20Ph%C6%B0%E1%BB%9Bc"
+    },
+    {
+      "name": "Mộ Đào Tấn",
+      "url": "https://www.google.com/maps/search/?api=1&query=M%E1%BB%99%20%C4%90%C3%A0o%20T%E1%BA%A5n%2C%20Tuy%20Ph%C6%B0%E1%BB%9Bc"
+    }
   ]
 }
 ];

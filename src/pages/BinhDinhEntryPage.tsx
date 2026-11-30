@@ -1,8 +1,9 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, MapPin } from 'lucide-react';
 import { STORIES, activeTopics, storiesOf, type Story, type Topic } from '../data/binhDinh';
 import { applySeo } from '../lib/seo';
+import { CONTACT_INFO } from '../data';
 import { storyMeta, topicMeta } from '../lib/pageMeta';
 import { articleDate } from '../lib/article';
 import { Photo, renderBlocks, rich } from '../components/ArticleBody';
@@ -28,6 +29,25 @@ function BackButton({ className = '' }: { className?: string }) {
         <ArrowLeft size={18} /> Quay lại Đất Võ Bình Định
       </Link>
     </div>
+  );
+}
+
+// The places a story talks about, each opening in Google Maps (a plain link, so nothing heavy loads).
+function Places({ places }: { places: NonNullable<Story['places']> }) {
+  return (
+    <section>
+      <h2 className="mt-8 mb-3 text-2xl font-bold">Xem trên bản đồ</h2>
+      <ul className="flex flex-wrap gap-3">
+        {places.map(place => (
+          <li key={place.name}>
+            <a href={place.url} target="_blank" rel="noopener noreferrer" className="btn btn-ghost gap-2"
+              aria-label={`${place.name}: xem trên Google Maps`}>
+              <MapPin size={18} /> {place.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 
@@ -58,6 +78,10 @@ function StoryView({ story }: { story: Story }) {
     window.scrollTo(0, 0);
   }, [story]);
 
+  // The map links sit just before the list of sources.
+  const sources = story.blocks.findIndex(block => block.type === 'h2' && block.text === 'Nguồn tham khảo');
+  const cut = sources < 0 ? story.blocks.length : sources;
+
   return (
     <article className="px-5 pt-32 pb-20 lg:pt-28">
       <div className="mx-auto max-w-3xl leading-relaxed">
@@ -67,7 +91,15 @@ function StoryView({ story }: { story: Story }) {
         <p className="mt-2 text-sm text-ayoya-brown/70">Đăng ngày {articleDate(story.published)}</p>
         {story.lead && <p className="mt-4 text-lg">{rich(story.lead)}</p>}
         <Photo image={story.hero} eager />
-        {renderBlocks(story.blocks)}
+        {renderBlocks(story.blocks.slice(0, cut))}
+        {story.places && <Places places={story.places} />}
+        <p className="mt-6 rounded-2xl bg-ayoya-sand/40 p-4">
+          Bạn có thêm ảnh hoặc câu chuyện về vùng đất này?{' '}
+          <a href={CONTACT_INFO.zaloHref} target="_blank" rel="noopener noreferrer" className="font-bold underline underline-offset-4">
+            Gửi cho Ayoya qua Zalo
+          </a>.
+        </p>
+        {renderBlocks(story.blocks.slice(cut))}
         <div className="mt-10 border-t border-ayoya-sand pt-4 text-sm text-ayoya-brown/70">
           {story.notes.map(note => (
             <p key={note} className="mb-2">{note}</p>
