@@ -3361,6 +3361,489 @@ export const STORIES: Story[] = [
       "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
     }
   ]
+},
+{
+  "slug": "banh-it-la-gai-binh-dinh",
+  "topic": "danh-thang-am-thuc",
+  "title": "Bánh ít lá gai Bình Định – Món quà quê gói trọn hương vị xứ Nẫu",
+  "seoTitle": "Bánh ít lá gai Bình Định – Đặc sản quê hương đậm tình xứ Nẫu",
+  "description": "Khám phá bánh ít lá gai Bình Định: vỏ nếp lá gai dẻo thơm, nhân đậu xanh dừa, câu ca dao quê hương, cách làm, thưởng thức và bảo quản.",
+  "excerpt": "Chiếc bánh nhỏ hình tháp, câu ca dao quê nhà, cách làm, chọn mua và bảo quản.",
+  "published": "2026-11-30",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/banh-it-la-gai-goi-hinh-thap.webp",
+    "width": 1280,
+    "height": 1024,
+    "alt": "Bánh ít lá gai gói lá chuối hình tháp và một chiếc đã bóc vỏ"
+  },
+  "blocks": [
+    {
+      "type": "quote",
+      "text": "“Muốn ăn bánh ít lá gai,\nLấy chồng Bình Định sợ dài đường đi.”"
+    },
+    {
+      "type": "p",
+      "text": "Chỉ bằng hai câu ca dao mộc mạc, người xưa đã đưa chiếc bánh ít lá gai vượt khỏi gian bếp quê nhà để trở thành một hình ảnh thân thuộc trong ký ức văn hóa Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Không cầu kỳ, không phô trương, bánh ít lá gai chỉ là chiếc bánh nhỏ gói trong lá chuối, có dáng chóp nhọn như một ngọn tháp thu nhỏ. Thế nhưng, ẩn bên trong lớp lá giản dị ấy là sự hòa quyện của nếp dẻo, lá gai thơm, vị ngọt của đường, cái bùi của đậu xanh, chút béo của dừa và đôi khi là vị cay ấm của gừng."
+    },
+    {
+      "type": "p",
+      "text": "Với người con xa quê, bánh ít lá gai gợi nhớ căn bếp của mẹ, những ngày giỗ chạp, cưới hỏi và những lần cả nhà quây quần bên mâm bánh. Với du khách, đây là món quà mang về sau chuyến đi qua vùng đất võ, một hương vị có thể giúp người ta nhớ lâu hơn về quê hương xứ Nẫu."
+    },
+    {
+      "type": "p",
+      "text": "Bởi vậy, nói đến đặc sản Bình Định, bên cạnh bánh tráng, nem chợ Huyện hay rượu Bàu Đá, bánh ít lá gai luôn có một vị trí riêng trong lòng người thưởng thức."
+    },
+    {
+      "type": "h2",
+      "text": "1. Bánh ít lá gai Bình Định – Chiếc bánh nhỏ mang hồn quê xứ Nẫu"
+    },
+    {
+      "type": "p",
+      "text": "Bánh ít lá gai là một loại bánh truyền thống phổ biến ở miền Trung, trong đó bánh ít lá gai Bình Định đã trở thành một đặc sản gắn bó sâu sắc với đời sống văn hóa địa phương."
+    },
+    {
+      "type": "p",
+      "text": "Điều thú vị là chiếc bánh này không cần một hình thức cầu kỳ để tạo ấn tượng. Lớp lá chuối xanh ôm lấy phần bánh đen bóng, dáng bánh nhỏ gọn, phần chóp nhọn được tạo hình bằng đôi tay khéo léo của người thợ. Khi bóc lớp lá bên ngoài, chiếc bánh hiện ra mềm dẻo, thơm nhẹ mùi lá gai và nếp mới."
+    },
+    {
+      "type": "p",
+      "text": "[Câu ca dao](https://vnexpress.net/thuong-tham-banh-it-la-gai-2952924.html) “Muốn ăn bánh ít lá gai, lấy chồng Bình Định sợ dài đường đi” cũng góp phần làm nên danh tiếng của món bánh. Câu hát mang sắc thái dí dỏm, vừa nhắc đến một món ngon, vừa gợi ra hình ảnh vùng đất Bình Định xa xôi trong câu chuyện tình cảm đôi lứa."
+    },
+    {
+      "type": "p",
+      "text": "Trong dân gian có nhiều dị bản của câu ca dao này, nhưng dù được hát theo cách nào, bánh ít lá gai vẫn là hình ảnh gắn liền với quê hương và con người xứ Nẫu."
+    },
+    {
+      "type": "p",
+      "text": "Không chỉ xuất hiện trong những bữa ăn thường ngày, bánh còn có mặt trong nhiều dịp quan trọng của gia đình. Từ lễ cưới hỏi, ngày giỗ, ngày Tết đến những lần thăm hỏi họ hàng, chiếc bánh nhỏ thường được chuẩn bị như một món quà thể hiện sự chu đáo và tình cảm của người trao."
+    },
+    {
+      "type": "p",
+      "text": "Có lẽ vì thế mà bánh ít lá gai không đơn thuần là một món ăn. Nó còn là một phần của nếp sống, nơi hương vị và tình cảm gia đình được gìn giữ qua nhiều thế hệ."
+    },
+    {
+      "type": "h2",
+      "text": "2. Điều gì làm nên hương vị đặc trưng của bánh ít lá gai Bình Định?"
+    },
+    {
+      "type": "p",
+      "text": "Sức hấp dẫn của bánh ít lá gai đến từ sự kết hợp hài hòa giữa những nguyên liệu quen thuộc. Không có thành phần nào quá xa lạ, nhưng mỗi thứ đều giữ một vai trò riêng để tạo nên hương vị đặc trưng."
+    },
+    {
+      "type": "h3",
+      "text": "Lá gai – Nguyên liệu tạo nên màu sắc và hương thơm riêng"
+    },
+    {
+      "type": "p",
+      "text": "Lá gai là thành phần quan trọng tạo nên dấu ấn của bánh."
+    },
+    {
+      "type": "p",
+      "text": "Lá thường được chọn loại bánh tẻ, không quá già, sau đó rửa sạch, bỏ cuống và phần gân cứng. Tiếp đến, lá được luộc chín, để ráo rồi giã hoặc xay thật nhuyễn."
+    },
+    {
+      "type": "p",
+      "text": "Khi kết hợp với bột nếp, lá gai tạo nên màu đen sẫm đặc trưng cho lớp vỏ bánh. Màu sắc ấy không chỉ làm chiếc bánh khác biệt về hình thức mà còn đi cùng hương thơm thảo mộc nhẹ nhàng, rất riêng."
+    },
+    {
+      "type": "p",
+      "text": "Một chiếc bánh ít ngon cần có phần lá gai được xử lý kỹ. Nếu lá còn xơ hoặc chưa được nghiền nhuyễn, vỏ bánh có thể không đạt được độ mịn cần thiết."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/la-cay-gai-lam-banh.webp",
+      "width": 1280,
+      "height": 857,
+      "alt": "Lá gai mặt trên xanh, mặt dưới trắng bạc",
+      "caption": "Lá gai, mặt dưới màu trắng bạc. Ảnh: [Shih-Shiuan Kao](https://commons.wikimedia.org/wiki/File:Boehmeria_nivea_leaves.jpg), Wikimedia Commons, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Nếp – Bí quyết tạo nên độ dẻo mềm"
+    },
+    {
+      "type": "p",
+      "text": "Nếu lá gai tạo nên màu sắc và hương thơm thì nếp quyết định phần lớn kết cấu của chiếc bánh."
+    },
+    {
+      "type": "p",
+      "text": "Người làm bánh thường chọn loại nếp mới, hạt đều, thơm và có độ dẻo tốt. Nếp được vo sạch, ngâm nước rồi xay thành bột và ép ráo, hoặc sử dụng bột nếp tươi tùy phương pháp chế biến của từng cơ sở."
+    },
+    {
+      "type": "p",
+      "text": "Bột nếp sau khi trộn với lá gai và đường cần được nhào, quết kỹ để các nguyên liệu hòa quyện. Công đoạn này đòi hỏi kinh nghiệm bởi độ dẻo của bột ảnh hưởng trực tiếp đến chất lượng vỏ bánh."
+    },
+    {
+      "type": "p",
+      "text": "Vỏ bánh đạt yêu cầu thường mềm, mịn, có độ đàn hồi vừa phải, không quá khô cũng không nhão. Khi thưởng thức, bánh dẻo nhưng không tạo cảm giác bết dính khó chịu."
+    },
+    {
+      "type": "h3",
+      "text": "Nhân đậu xanh và dừa – Sự hòa quyện của vị bùi, béo, ngọt"
+    },
+    {
+      "type": "p",
+      "text": "Phần nhân là nơi tạo nên sự phong phú trong hương vị của bánh ít lá gai Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Nhân đậu xanh dừa là một trong những loại nhân quen thuộc. Đậu xanh được ngâm, đãi sạch vỏ rồi hấp hoặc nấu chín, sau đó nghiền nhuyễn và sên cùng đường. Dừa nạo được thêm vào để tạo vị béo, giúp phần nhân thơm và có độ mềm vừa phải."
+    },
+    {
+      "type": "p",
+      "text": "Nhân dừa lại mang một sắc thái khác. Dừa nạo được sên với đường cho đến khi dẻo quánh, có thể thêm một chút gừng thái sợi để tạo vị cay ấm nhẹ nhàng. Khi ăn, vị ngọt của dừa hòa cùng hương gừng khiến phần nhân trở nên đậm đà hơn."
+    },
+    {
+      "type": "p",
+      "text": "Tùy từng gia đình và cơ sở sản xuất, nhân bánh còn có thể được biến tấu theo cách riêng. Chính sự khác biệt nhỏ ấy góp phần tạo nên nét phong phú của món bánh truyền thống."
+    },
+    {
+      "type": "h3",
+      "text": "Lá chuối và dầu phụng – Những chi tiết làm nên chiếc bánh hoàn chỉnh"
+    },
+    {
+      "type": "p",
+      "text": "Sau khi tạo hình, bánh thường được gói bằng lá chuối đã làm mềm. Lớp lá này vừa giúp định hình chiếc bánh, vừa góp phần tạo nên hương thơm tự nhiên trong quá trình hấp."
+    },
+    {
+      "type": "p",
+      "text": "Ở một số cách làm truyền thống, người thợ còn thoa một lớp dầu phụng mỏng lên bề mặt bánh để hạn chế dính lá và tạo độ bóng đẹp. Tuy nhiên, cách sử dụng dầu có thể khác nhau tùy công thức của từng nơi."
+    },
+    {
+      "type": "p",
+      "text": "Chính những chi tiết tưởng chừng nhỏ bé ấy lại cho thấy sự tỉ mỉ của người làm bánh. Từ việc chọn nguyên liệu đến cách gói, mỗi công đoạn đều góp phần tạo nên một chiếc bánh đẹp mắt và tròn vị."
+    },
+    {
+      "type": "h2",
+      "text": "3. Quy trình làm bánh ít lá gai – Sự khéo léo trong từng công đoạn"
+    },
+    {
+      "type": "p",
+      "text": "Đằng sau chiếc bánh nhỏ là nhiều công đoạn thủ công đòi hỏi sự kiên nhẫn và kinh nghiệm. Người làm bánh không chỉ cần nguyên liệu tốt mà còn phải hiểu được độ dẻo của bột, độ sánh của nhân và thời gian hấp phù hợp."
+    },
+    {
+      "type": "h3",
+      "text": "Bước 1: Sơ chế và nghiền nhuyễn lá gai"
+    },
+    {
+      "type": "p",
+      "text": "Lá gai được chọn lọc, rửa sạch, bỏ cuống và phần gân cứng. Sau đó, lá được luộc chín, để ráo nước rồi giã hoặc xay thật nhuyễn."
+    },
+    {
+      "type": "p",
+      "text": "Đây là công đoạn quan trọng để phần lá hòa quyện tốt với bột nếp, giúp vỏ bánh có màu sắc đồng đều và kết cấu mịn."
+    },
+    {
+      "type": "h3",
+      "text": "Bước 2: Chuẩn bị bột nếp và quết bột"
+    },
+    {
+      "type": "p",
+      "text": "Nếp được vo sạch, ngâm đủ thời gian rồi xay thành bột, ép bớt nước. Bột nếp được trộn cùng lá gai và đường, sau đó nhào hoặc quết kỹ cho đến khi tạo thành khối bột dẻo, mịn và đồng nhất."
+    },
+    {
+      "type": "p",
+      "text": "Độ dẻo của bột cần được điều chỉnh phù hợp. Nếu bột quá khô, bánh dễ cứng; nếu quá nhão, bánh khó tạo hình và có thể mất dáng sau khi hấp."
+    },
+    {
+      "type": "h3",
+      "text": "Bước 3: Làm nhân bánh"
+    },
+    {
+      "type": "p",
+      "text": "Đậu xanh được hấp chín, nghiền nhuyễn rồi sên cùng đường và dừa. Với nhân dừa, người thợ sên dừa nạo cùng đường cho đến khi hỗn hợp đạt độ dẻo cần thiết."
+    },
+    {
+      "type": "p",
+      "text": "Tùy khẩu vị, một chút gừng có thể được thêm vào để tạo hương thơm và vị cay nhẹ."
+    },
+    {
+      "type": "p",
+      "text": "Nhân sau khi hoàn thành được để nguội bớt, chia thành từng phần nhỏ rồi vo tròn."
+    },
+    {
+      "type": "h3",
+      "text": "Bước 4: Bắt nhân và gói bánh"
+    },
+    {
+      "type": "p",
+      "text": "Bột được chia thành những phần vừa ăn, cán hoặc ép dẹp, đặt nhân vào giữa rồi khéo léo bọc kín."
+    },
+    {
+      "type": "p",
+      "text": "Người thợ tiếp tục vo tròn, chỉnh dáng và gói bánh bằng lá chuối đã được làm mềm. Hình dáng chóp nhọn quen thuộc được tạo ra từ sự khéo léo của đôi tay, sao cho chiếc bánh có hình thức cân đối và phần lá ôm sát thân bánh."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/tay-goi-banh-it-la-chuoi.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Đôi tay gói bánh ít bằng lá chuối trên bàn gỗ"
+    },
+    {
+      "type": "h3",
+      "text": "Bước 5: Hấp bánh chín"
+    },
+    {
+      "type": "p",
+      "text": "Bánh được xếp vào xửng và hấp cách thủy cho đến khi phần bột chín đều."
+    },
+    {
+      "type": "p",
+      "text": "Thời gian hấp phụ thuộc vào kích thước bánh, lượng bánh trong xửng và cách chế biến của từng cơ sở. Người thợ thường dựa vào kinh nghiệm để nhận biết thời điểm bánh đạt độ chín và độ dẻo mong muốn."
+    },
+    {
+      "type": "p",
+      "text": "Khi hoàn thành, bánh có màu đen bóng, lá chuối chuyển sang màu sẫm hơn và tỏa ra mùi thơm dịu của nếp cùng lá gai."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/xung-banh-it-hap-bep-cui.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Xửng bánh ít đang hấp trên bếp củi"
+    },
+    {
+      "type": "p",
+      "text": "Nhìn lại toàn bộ quy trình, có thể thấy làm bánh ít lá gai không chỉ là việc kết hợp vài nguyên liệu quen thuộc. Đó là sự kết hợp giữa kinh nghiệm, sự khéo léo và một cách làm đã được gìn giữ qua nhiều thế hệ."
+    },
+    {
+      "type": "h2",
+      "text": "4. Bánh ít lá gai trong đời sống và văn hóa người Bình Định"
+    },
+    {
+      "type": "p",
+      "text": "Có những món ăn được nhớ đến vì hương vị. Cũng có những món ăn trở nên đặc biệt bởi chúng gắn với những dịp quan trọng trong đời sống con người. Bánh ít lá gai Bình Định thuộc về cả hai điều ấy."
+    },
+    {
+      "type": "p",
+      "text": "Trong nhiều gia đình, bánh ít lá gai là món bánh quen thuộc mỗi khi có đám giỗ, cưới hỏi, lễ Tết hoặc những dịp sum họp. Người làm bánh có thể chuẩn bị từ sớm, chia nhau từng công đoạn: người sơ chế lá gai, người làm nhân, người quết bột, người gói bánh và người trông xửng hấp."
+    },
+    {
+      "type": "p",
+      "text": "Những công việc ấy không chỉ tạo nên một mẻ bánh, mà còn tạo nên không khí quây quần của gia đình và xóm làng."
+    },
+    {
+      "type": "p",
+      "text": "Đặc biệt, trong những dịp cưới hỏi, bánh ít còn mang ý nghĩa của sự trao gửi và kết nối giữa hai gia đình. Món bánh được chuẩn bị chu đáo, gói ghém cẩn thận như một lời chúc cho cuộc sống mới đủ đầy và êm ấm."
+    },
+    {
+      "type": "p",
+      "text": "Không cần những nguyên liệu đắt tiền, chiếc bánh vẫn có thể trở thành món quà trân trọng. Bởi giá trị của nó không chỉ nằm ở thứ được trao đi, mà còn ở công sức và tình cảm của người làm ra."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, khi đời sống thay đổi, bánh ít lá gai đã vượt khỏi phạm vi những bữa cỗ gia đình để trở thành một đặc sản được nhiều du khách tìm mua khi đến Bình Định. Tuy vậy, trong ký ức của nhiều người dân địa phương, chiếc bánh vẫn giữ nguyên hình ảnh thân thuộc của một món quà quê."
+    },
+    {
+      "type": "h2",
+      "text": "5. Thưởng thức bánh ít lá gai Bình Định sao cho trọn vị?"
+    },
+    {
+      "type": "p",
+      "text": "Bánh ít lá gai ngon nhất khi được thưởng thức ở độ mềm dẻo vừa phải, khi hương thơm của nếp và lá gai vẫn còn rõ nét."
+    },
+    {
+      "type": "p",
+      "text": "Trước tiên, hãy nhẹ nhàng bóc từng lớp lá chuối bên ngoài. Lớp vỏ bánh đen bóng hiện ra, mềm và có độ đàn hồi. Khi cắn một miếng nhỏ, bạn sẽ cảm nhận được vị dẻo của nếp, hương thơm đặc trưng của lá gai và vị ngọt hòa quyện với phần nhân bên trong."
+    },
+    {
+      "type": "p",
+      "text": "Nếu là nhân đậu xanh dừa, vị bùi của đậu và độ béo của dừa tạo nên cảm giác đầy đặn. Nếu là nhân dừa gừng, vị ngọt của dừa xen chút cay ấm của gừng mang đến một trải nghiệm khác biệt."
+    },
+    {
+      "type": "p",
+      "text": "Một tách trà nóng dùng cùng bánh cũng là cách thưởng thức được nhiều người yêu thích. Vị trà hơi chát giúp cân bằng vị ngọt, khiến hương vị của chiếc bánh trở nên hài hòa hơn."
+    },
+    {
+      "type": "p",
+      "text": "Không cần ăn vội. Hãy thưởng thức từng miếng nhỏ để cảm nhận sự hòa quyện của những nguyên liệu giản dị đã làm nên một đặc sản lâu đời."
+    },
+    {
+      "type": "h2",
+      "text": "6. Cách chọn mua bánh ít lá gai Bình Định làm quà"
+    },
+    {
+      "type": "p",
+      "text": "Nếu có dịp đến Bình Định, đặc biệt sau chuyến tham quan Kỳ Co – Eo Gió, bạn có thể chọn bánh ít lá gai làm quà cho người thân, bạn bè."
+    },
+    {
+      "type": "p",
+      "text": "Đây là món quà nhỏ gọn, mang đậm dấu ấn địa phương. Tuy nhiên, vì bánh được làm từ nếp, đường, đậu xanh và dừa, việc chọn mua và vận chuyển cần được chú ý để giữ được chất lượng."
+    },
+    {
+      "type": "h3",
+      "text": "Ưu tiên bánh mới làm"
+    },
+    {
+      "type": "p",
+      "text": "Nên chọn bánh có ngày sản xuất rõ ràng, được làm trong thời gian gần nhất và có thông tin về hạn sử dụng."
+    },
+    {
+      "type": "p",
+      "text": "Bánh mới thường giữ được độ mềm dẻo tốt, mùi thơm tự nhiên của lá gai và nếp. Nếu mua tại cơ sở làm bánh trực tiếp, bạn có thể hỏi thời điểm hấp bánh và cách bảo quản phù hợp."
+    },
+    {
+      "type": "h3",
+      "text": "Quan sát hình thức và mùi bánh"
+    },
+    {
+      "type": "p",
+      "text": "Một chiếc bánh đạt chất lượng thường có hình dáng tương đối cân đối, lớp lá gói còn nguyên vẹn, không có dấu hiệu ẩm mốc hay nhớt bất thường."
+    },
+    {
+      "type": "p",
+      "text": "Khi bóc bánh, phần vỏ nên có kết cấu dẻo mịn, màu sắc tương đối đồng đều và mùi thơm đặc trưng. Không nên sử dụng bánh có mùi chua lạ, mùi lên men bất thường hoặc xuất hiện dấu hiệu nấm mốc."
+    },
+    {
+      "type": "h3",
+      "text": "Chọn loại nhân phù hợp"
+    },
+    {
+      "type": "p",
+      "text": "Nếu mua bánh cho gia đình hoặc làm quà, nên hỏi rõ loại nhân bên trong. Nhân đậu xanh dừa thường có vị bùi béo, trong khi nhân dừa có vị ngọt và hương dừa rõ hơn."
+    },
+    {
+      "type": "p",
+      "text": "Nếu người nhận không thích ăn quá ngọt, bạn có thể hỏi cơ sở sản xuất về mức độ ngọt của từng loại bánh trước khi chọn mua."
+    },
+    {
+      "type": "h3",
+      "text": "Hỏi rõ thời hạn sử dụng và cách vận chuyển"
+    },
+    {
+      "type": "p",
+      "text": "Đây là điều đặc biệt quan trọng khi mua bánh mang đi xa."
+    },
+    {
+      "type": "p",
+      "text": "Không nên mặc định bánh ít lá gai nào cũng để được số ngày như nhau. Thời gian sử dụng thực tế phụ thuộc vào nguyên liệu, độ ẩm của bánh, cách chế biến, bao gói và điều kiện bảo quản."
+    },
+    {
+      "type": "p",
+      "text": "Hãy ưu tiên sản phẩm có ngày sản xuất, hạn sử dụng và hướng dẫn bảo quản rõ ràng. Nếu phải di chuyển nhiều giờ, nên hỏi người bán cách đóng gói và vận chuyển phù hợp."
+    },
+    {
+      "type": "h2",
+      "text": "7. Cách bảo quản bánh ít lá gai để giữ hương vị và chất lượng"
+    },
+    {
+      "type": "p",
+      "text": "Bánh ít lá gai có thành phần chủ yếu từ nếp, lá gai, đường, đậu xanh và dừa. Đây là loại bánh có độ ẩm nhất định, vì vậy chất lượng có thể thay đổi theo thời gian và điều kiện bảo quản."
+    },
+    {
+      "type": "p",
+      "text": "Để giữ bánh ngon và an toàn khi sử dụng, bạn nên lưu ý:"
+    },
+    {
+      "type": "h3",
+      "text": "Khi bảo quản ở nhiệt độ thường:"
+    },
+    {
+      "type": "li",
+      "text": "Để bánh tại nơi sạch sẽ, khô ráo, thoáng mát và tránh ánh nắng trực tiếp."
+    },
+    {
+      "type": "li",
+      "text": "Không đặt bánh gần nguồn nhiệt hoặc nơi có độ ẩm cao."
+    },
+    {
+      "type": "li",
+      "text": "Chỉ sử dụng trong thời hạn được cơ sở sản xuất công bố."
+    },
+    {
+      "type": "li",
+      "text": "Nếu thời tiết nóng ẩm, nên ưu tiên sử dụng sớm và không để bánh quá lâu bên ngoài."
+    },
+    {
+      "type": "h3",
+      "text": "Khi bảo quản trong ngăn mát tủ lạnh:"
+    },
+    {
+      "type": "li",
+      "text": "Cho bánh vào hộp sạch có nắp kín hoặc túi đựng thực phẩm phù hợp."
+    },
+    {
+      "type": "li",
+      "text": "Bảo quản riêng với thực phẩm sống và những thực phẩm có mùi mạnh."
+    },
+    {
+      "type": "li",
+      "text": "Thực hiện theo hướng dẫn của nhà sản xuất về thời gian sử dụng."
+    },
+    {
+      "type": "p",
+      "text": "Bánh có thể trở nên cứng hơn khi để lạnh do đặc tính của tinh bột nếp."
+    },
+    {
+      "type": "h3",
+      "text": "Khi muốn ăn lại:"
+    },
+    {
+      "type": "p",
+      "text": "Bạn có thể hấp cách thủy bánh trong thời gian vừa đủ để bánh nóng và mềm trở lại. Tuy nhiên, việc hấp lại không thể làm cho bánh đã hư hỏng hoặc bị nhiễm nấm mốc trở nên an toàn."
+    },
+    {
+      "type": "p",
+      "text": "Nếu bánh có mùi chua lạ, bề mặt nhớt, xuất hiện đốm mốc hoặc có dấu hiệu biến chất, hãy bỏ đi, không nên cố tận dụng bằng cách hấp nóng."
+    },
+    {
+      "type": "p",
+      "text": "Một lưu ý quan trọng: hạn sử dụng của từng loại bánh không giống nhau. Vì vậy, hướng dẫn trên chỉ mang tính tham khảo; thông tin trên bao bì hoặc xác nhận của cơ sở sản xuất vẫn là căn cứ cần ưu tiên."
+    },
+    {
+      "type": "h2",
+      "text": "8. Bánh ít lá gai – Món quà nhỏ mang theo tình quê Bình Định"
+    },
+    {
+      "type": "p",
+      "text": "Một vùng đất có thể được nhớ đến bởi núi non, biển cả, những di tích lịch sử hay những con người tài hoa. Nhưng đôi khi, điều lưu lại lâu nhất trong ký ức lại là một món ăn rất đỗi bình dị."
+    },
+    {
+      "type": "p",
+      "text": "Với Bình Định, bánh ít lá gai là một món quà như thế."
+    },
+    {
+      "type": "p",
+      "text": "Chiếc bánh nhỏ, gói trong lớp lá chuối mộc mạc, mang theo vị dẻo thơm của nếp, hương lá gai, vị bùi của đậu xanh và chút béo ngọt của dừa. Đằng sau hương vị ấy là bàn tay khéo léo của người làm bánh, là những nếp sinh hoạt gia đình và là cách người dân quê nhà gìn giữ những điều thân thuộc qua nhiều thế hệ."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, dù có nhiều loại bánh hiện đại xuất hiện, bánh ít lá gai vẫn giữ được chỗ đứng riêng trong đời sống ẩm thực Bình Định. Bởi chiếc bánh không chỉ ngon ở nguyên liệu, mà còn có giá trị từ câu chuyện văn hóa và tình cảm mà nó mang theo."
+    },
+    {
+      "type": "p",
+      "text": "Nếu có dịp về thăm vùng đất này, hãy thử một lần thưởng thức bánh ít lá gai, nhấp thêm chén trà nóng và lắng nghe những câu chuyện về quê hương xứ Nẫu."
+    },
+    {
+      "type": "p",
+      "text": "Biết đâu, sau chuyến đi, điều bạn nhớ nhất không chỉ là cảnh đẹp hay những con đường đã qua, mà còn là hương vị mộc mạc của một chiếc bánh nhỏ – món quà quê đã đi vào ca dao và ở lại trong lòng người."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: [Danh thắng và món ngon Bình Định](/dat-vo-binh-dinh/danh-thang-dac-san-binh-dinh), [Kỳ Co – Eo Gió](/dat-vo-binh-dinh/ky-co-eo-gio-quy-nhon)."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Thương thầm bánh ít lá gai](https://vnexpress.net/thuong-tham-banh-it-la-gai-2952924.html), VnExpress."
+    },
+    {
+      "type": "li",
+      "text": "[Bánh ít lá gai Bình Định](https://baocaobang.vn/banh-it-la-gai-binh-dinh-3176422.html), Báo Cao Bằng."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
+    "Công thức và hạn dùng khác nhau tùy gia đình và cơ sở làm bánh."
+  ]
 }
 ];
 
