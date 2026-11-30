@@ -948,6 +948,208 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Bài dùng tên địa phương quen thuộc trước khi sắp xếp. Nay Bình Định thuộc tỉnh Gia Lai; Nhơn Lý thuộc phường Quy Nhơn Đông, Ghềnh Ráng thuộc phường Quy Nhơn Nam."
   ]
+},
+{
+  "slug": "nhung-vo-duong-noi-tieng-o-binh-dinh",
+  "topic": "dat-vo",
+  "title": "Những võ đường nổi tiếng ở Bình Định: Nơi lưu giữ tinh hoa võ học",
+  "seoTitle": "Những võ đường nổi tiếng ở Bình Định: Hồn cốt đất võ",
+  "description": "Khám phá những làng võ, võ đường nổi tiếng ở Bình Định như An Thái, Thuận Truyền, Chùa Long Phước, Phan Thọ và Phi Long Vịnh.",
+  "excerpt": "Làng võ bên sông Côn, vài võ đường được báo chí nhắc đến và đôi điều khi ghé thăm.",
+  "published": "2026-11-30",
+  "lead": "Ca dao có câu: \"Ai về Bình Định mà coi, con gái Bình Định bỏ roi đi quyền\". Nhắc đến đất võ, người ta nhớ tới những khoảng sân tập, những làng quê bên sông Côn và những thầy võ bền bỉ truyền nghề qua nhiều thế hệ.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/bieu-dien-vo-co-truyen-bao-tang-quang-trung.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Biểu diễn võ cổ truyền tại Bảo tàng Quang Trung",
+    "caption": "Biểu diễn võ cổ truyền tại Bảo tàng Quang Trung. Ảnh: [Bùi Thụy Đào Nguyên](https://commons.wikimedia.org/wiki/File:Bi%E1%BB%83u_di%E1%BB%85n_v%C3%B5_thu%E1%BA%ADt.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Bài này giới thiệu vài làng võ và võ đường đã được báo chí nhắc đến, rồi gợi ý đôi điều khi bạn muốn ghé thăm. Thứ tự trong bài không phải thứ hạng, và còn rất nhiều lò võ đáng quý mà một bài viết không kể hết."
+    },
+    {
+      "type": "h2",
+      "text": "1. Làng võ An Vinh, An Thái, Thuận Truyền bên sông Côn"
+    },
+    {
+      "type": "p",
+      "text": "Làng võ và võ đường không phải là một. Làng võ là một vùng quê có truyền thống luyện võ lâu đời; võ đường là nơi truyền dạy của một thầy, một gia đình hay một dòng võ cụ thể, có thể nằm trong làng võ ấy hoặc ở nơi khác."
+    },
+    {
+      "type": "p",
+      "text": "[VietnamPlus](https://www.vietnamplus.vn/bao-ton-phat-huy-gia-tri-vo-co-truyen-binh-dinh-lang-vo-ben-song-con-post752931.vnp) cho biết Bình Định có hàng chục làng võ, trong đó có An Vinh, Thuận Truyền, Phú Lạc, Xuân Hòa (Tây Sơn), An Thái, Thắng Công (An Nhơn), An Hòa, Kỳ Sơn (Tuy Phước)."
+    },
+    {
+      "type": "li",
+      "text": "An Thái: được nhắc nhiều với quyền, đường nét sắc sảo, bay bướm, tiến thoái linh hoạt."
+    },
+    {
+      "type": "li",
+      "text": "An Vinh: quyền nghiêng về lối đánh móc."
+    },
+    {
+      "type": "li",
+      "text": "Thuận Truyền: nổi tiếng về roi (côn), với những phép roi riêng của vùng."
+    },
+    {
+      "type": "p",
+      "text": "Người Bình Định truyền nhau câu \"Roi Thuận Truyền, quyền An Thái\". Đó là cách dân gian ghi nhớ sở trường của mỗi nơi, không phải phép so hơn kém."
+    },
+    {
+      "type": "h2",
+      "text": "2. Võ đường chùa Long Phước (Tuy Phước)"
+    },
+    {
+      "type": "p",
+      "text": "Chùa Long Phước ở thôn Tân Thuận, xã Phước Thuận, huyện Tuy Phước. Theo [Báo Giác Ngộ](https://giacngo.vn/vo-nha-chua-giup-thanh-thieu-nien-huong-thien-post4978.html), câu lạc bộ võ của chùa do thầy trụ trì Thích Hạnh Hòa lập từ đầu thập niên 1980, để thanh thiếu niên địa phương và tăng ni sinh rèn sức khỏe, tu dưỡng đạo đức."
+    },
+    {
+      "type": "p",
+      "text": "Sân võ nhà chùa dạy cả quyền, binh khí như roi, thương, kiếm, đao và các bài đấu tập. Đến năm 2008, [Tuổi Trẻ](https://tuoitre.vn/vo-binh-dinh---gin-giu-cua-bau-ky-2-nhung-ngoi-chua-thieu-lam-tu-278812.htm) ghi nhận nơi đây đã dạy cho hàng ngàn võ sinh, trong đó có người trở thành võ sư, huấn luyện viên."
+    },
+    {
+      "type": "h2",
+      "text": "3. Võ đường Phan Thọ (Tây Sơn)"
+    },
+    {
+      "type": "p",
+      "text": "Đại võ sư Phan Thọ (1926 – 2014) là một tên tuổi quen thuộc của võ Tây Sơn. Ông học nhiều thầy, [tinh thông thập bát ban binh khí](https://dantri.com.vn/xa-hoi/vinh-biet-cay-dai-thu-cua-dat-vo-binh-dinh-1399422674.htm) (mười tám loại binh khí), sở trường là quyền An Vinh, và nhiều năm truyền dạy cho học trò."
+    },
+    {
+      "type": "p",
+      "text": "Võ đường mang tên ông ở thôn Thủ Thiện Thượng, xã Bình Nghi, huyện Tây Sơn. Năm 2019, [Báo Gia Lai](https://baogialai.com.vn/vo-duong-phan-tho-tiep-noi-va-phat-trien-post445558.html) cho biết võ đường đã có lịch sử gần 70 năm; từ năm 2018, huấn luyện viên Phan Minh Hải, cháu ngoại của đại võ sư, làm chưởng môn đời thứ ba. Học trò từ nhiều tỉnh, thành tìm về đây tập luyện."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/tuong-vo-si-bo-bien-quy-nhon.webp",
+      "width": 1280,
+      "height": 853,
+      "alt": "Tượng võ sĩ với thế roi trên bờ biển Quy Nhơn",
+      "caption": "Tượng võ sĩ với thế roi bên bờ biển Quy Nhơn. Ảnh: [Lê Hồ Bắc](https://commons.wikimedia.org/wiki/File:Martial-arts-statue,-Quy-Nhon-beach,-1500px.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "4. Võ đường Phi Long Vịnh (Tuy Phước)"
+    },
+    {
+      "type": "p",
+      "text": "Võ đường Phi Long Vịnh gắn với võ sư Trương Văn Vịnh ở làng Kỳ Sơn, xã Phước Sơn, huyện Tuy Phước. Theo [Báo ảnh Việt Nam](https://vietnam.vnanet.vn/vietnamese/tin-tuc/vo-duong-phi-long-vinh-18821.html) năm 2010, nghề võ của dòng họ có từ đời ông cố của ông; bản thân ông được ông nội và cha dạy võ từ năm 9 tuổi."
+    },
+    {
+      "type": "p",
+      "text": "Bài báo nhắc đến Ngọc trản, bài quyền gắn nhiều với tên tuổi ông, cùng việc ông truyền lại võ nghệ cho các con và nhiều thế hệ học trò. Theo bài báo, võ đường cũng chính là ngôi nhà của ông."
+    },
+    {
+      "type": "h2",
+      "text": "5. Những lò võ gia truyền"
+    },
+    {
+      "type": "p",
+      "text": "Bên cạnh những địa chỉ được biết đến rộng rãi, ở nhiều làng quê Bình Định còn có những lò võ nhỏ, truyền trong gia đình, dòng họ hay xóm giềng. Không bảng hiệu lớn, không giải thưởng để kể, nhưng đó là nơi nếp rèn thân được giữ qua từng buổi tập."
+    },
+    {
+      "type": "p",
+      "text": "Gia đình tôi cũng có một sân tập như vậy. Võ đường Hồng Khanh do bác tôi lập năm 1983 để dạy con cháu và anh em trong xóm; nay gia đình giữ nếp tập và truyền lại trong nhà. Chuyện ấy tôi kể trong bài [võ cổ truyền Bình Định](/dat-vo-binh-dinh/vo-co-truyen-binh-dinh)."
+    },
+    {
+      "type": "p",
+      "text": "Năm 2012, võ cổ truyền Bình Định được [đưa vào Danh mục di sản văn hóa phi vật thể quốc gia](https://dantri.com.vn/doi-song/trinh-unesco-dua-vo-co-truyen-binh-dinh-thanh-di-san-van-hoa-the-gioi-20250329154226299.htm). Di sản ấy được nuôi dưỡng từ cả những võ đường có tiếng lẫn những khoảng sân lặng lẽ."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/san-tap-vo-luc-sang-som.webp",
+      "width": 1280,
+      "height": 720,
+      "alt": "Roi tre và đao dựng bên sân tập lúc sáng sớm"
+    },
+    {
+      "type": "h2",
+      "text": "6. Võ đường dạy điều gì ngoài đòn thế?"
+    },
+    {
+      "type": "li",
+      "text": "Kỷ luật: đến đúng giờ, tập đều, kiên nhẫn từ thế tấn đầu tiên."
+    },
+    {
+      "type": "li",
+      "text": "Lễ nghĩa: kính thầy, quý bạn tập, giữ lời."
+    },
+    {
+      "type": "li",
+      "text": "Biết kiểm soát sức mạnh: học võ để rèn thân và tự vệ, không phải để gây sự."
+    },
+    {
+      "type": "h2",
+      "text": "7. Muốn ghé thăm võ đường, nên lưu ý gì?"
+    },
+    {
+      "type": "li",
+      "text": "Liên hệ trước để hỏi giờ tập và xin phép. Nhiều võ đường cũng là nhà ở của thầy."
+    },
+    {
+      "type": "li",
+      "text": "Ăn mặc gọn gàng, lịch sự; ở chùa thì mặc trang phục kín đáo, giữ yên tĩnh."
+    },
+    {
+      "type": "li",
+      "text": "Hỏi ý trước khi quay phim, chụp ảnh, nhất là khi trong khung hình có trẻ em."
+    },
+    {
+      "type": "li",
+      "text": "Không tự ý cầm hoặc thử binh khí."
+    },
+    {
+      "type": "li",
+      "text": "Từ ngày 1/7/2025, Bình Định thuộc tỉnh Gia Lai mới. Địa danh trong bài ghi theo tên trước khi sắp xếp, khi tìm đường bạn nên hỏi lại địa chỉ hiện nay."
+    },
+    {
+      "type": "h2",
+      "text": "Lời kết"
+    },
+    {
+      "type": "p",
+      "text": "Mỗi võ đường một cách dạy, một câu chuyện. Điều chung là sự truyền thừa: người đi trước cầm tay chỉ từng thế, người đi sau giữ lấy và dạy tiếp. Nếu bạn quen dùng dầu xoa bóp sau buổi tập, có thể xem thêm [Dầu Xoa Bóp Võ Thuật Cổ Truyền Bình Định](/san-pham/dau-vo) của AYOYA, chỉ xoa ngoài da trên vùng da lành."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Làng võ bên sông Côn](https://www.vietnamplus.vn/bao-ton-phat-huy-gia-tri-vo-co-truyen-binh-dinh-lang-vo-ben-song-con-post752931.vnp), VietnamPlus, 2021."
+    },
+    {
+      "type": "li",
+      "text": "[Võ nhà chùa giúp thanh thiếu niên hướng thiện](https://giacngo.vn/vo-nha-chua-giup-thanh-thieu-nien-huong-thien-post4978.html), Báo Giác Ngộ, 2009."
+    },
+    {
+      "type": "li",
+      "text": "[Những ngôi chùa \"Thiếu Lâm tự\"](https://tuoitre.vn/vo-binh-dinh---gin-giu-cua-bau-ky-2-nhung-ngoi-chua-thieu-lam-tu-278812.htm), Tuổi Trẻ, 2008."
+    },
+    {
+      "type": "li",
+      "text": "[Võ đường Phan Thọ: Tiếp nối và phát triển](https://baogialai.com.vn/vo-duong-phan-tho-tiep-noi-va-phat-trien-post445558.html), Báo Gia Lai, 2019."
+    },
+    {
+      "type": "li",
+      "text": "[Vĩnh biệt \"cây đại thụ\" của đất võ Bình Định](https://dantri.com.vn/xa-hoi/vinh-biet-cay-dai-thu-cua-dat-vo-binh-dinh-1399422674.htm), Dân trí, 2014."
+    },
+    {
+      "type": "li",
+      "text": "[Võ đường Phi Long Vịnh](https://vietnam.vnanet.vn/vietnamese/tin-tuc/vo-duong-phi-long-vinh-18821.html), Báo ảnh Việt Nam, 2010."
+    },
+    {
+      "type": "li",
+      "text": "[Trình UNESCO đưa võ cổ truyền Bình Định thành di sản văn hóa thế giới](https://dantri.com.vn/doi-song/trinh-unesco-dua-vo-co-truyen-binh-dinh-thanh-di-san-van-hoa-the-gioi-20250329154226299.htm), Dân trí, 2025."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Thông tin về các võ đường lấy từ những bài báo đã dẫn, đúng tại thời điểm bài báo đăng; hoạt động hiện nay có thể đã thay đổi."
+  ]
 }
 ];
 
