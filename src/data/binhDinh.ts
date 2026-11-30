@@ -1406,6 +1406,209 @@ export const STORIES: Story[] = [
     "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
     "Những chi tiết ghi \"tương truyền\" là truyền thuyết, không phải sử liệu đã kiểm chứng."
   ]
+},
+{
+  "slug": "nghe-thuat-bai-choi-binh-dinh",
+  "topic": "di-san-van-hoa",
+  "title": "Nghệ thuật Bài chòi Bình Định: Tiếng hô dân gian và hồn cốt văn hóa xứ Nẫu",
+  "seoTitle": "Nghệ thuật Bài chòi Bình Định: Di sản văn hóa miền Trung",
+  "description": "Khám phá bài chòi Bình Định: nguồn gốc, cách chơi, vai trò anh Hiệu, câu hô thai và di sản được UNESCO ghi danh năm 2017.",
+  "excerpt": "Chòi tre ngày xuân, tiếng hô thai của anh Hiệu và câu chuyện một di sản miền Trung.",
+  "published": "2026-11-30",
+  "lead": "Nếu võ cổ truyền làm nên khí phách đất Bình Định, thì bài chòi mang đến một sắc thái khác: mộc mạc, dí dỏm mà sâu lắng. Đó là tiếng hô ngân nga giữa sân làng, những câu thơ khiến người nghe bật cười, tiếng mõ vang lên từ chiếc chòi tre ngày đầu xuân.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/hat-bai-choi-dem-hoi.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Nghệ nhân hô hát bài chòi giữa sân hội ban đêm",
+    "caption": "Hô hát bài chòi trong một đêm hội ở miền Trung. Ảnh: [Liftold](https://commons.wikimedia.org/wiki/File:H%C3%A1t_b%C3%A0i_ch%C3%B2i.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Bài chòi không chỉ là trò chơi dân gian. Từ sinh hoạt cộng đồng, nó đã thành một nghệ thuật diễn xướng kết hợp thơ ca, âm nhạc, ứng tác và diễn xuất, và Bình Định là một trong những vùng đất tiêu biểu gìn giữ loại hình này."
+    },
+    {
+      "type": "h2",
+      "text": "1. Bài chòi bắt nguồn từ đâu?"
+    },
+    {
+      "type": "p",
+      "text": "Đến nay [chưa tìm thấy văn bản nào ghi lại nguồn gốc](https://baochinhphu.vn/vai-net-ve-nguon-goc-nghe-thuat-bai-choi-102231461.htm) của bài chòi, và vẫn có nhiều cách lý giải. Câu chuyện được lưu truyền rộng rãi kể rằng thuở trước, người dân làm nương rẫy ven rừng dựng những chiếc chòi cao để canh thú dữ phá hoa màu."
+    },
+    {
+      "type": "p",
+      "text": "Những đêm dài canh rẫy buồn, người ở chòi này gọi, hát, đối đáp với người ở chòi kia. Dần dà, lối vui ấy thành hô bài chòi rồi thành hội đánh bài chòi."
+    },
+    {
+      "type": "p",
+      "text": "Đây là lời kể truyền miệng, chưa phải kết luận lịch sử. Điều thấy rõ hơn là bài chòi đã gắn bó lâu đời với đời sống nhiều làng quê miền Trung."
+    },
+    {
+      "type": "h2",
+      "text": "2. Hội đánh bài chòi diễn ra thế nào?"
+    },
+    {
+      "type": "p",
+      "text": "Theo [Cục Di sản văn hóa](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194), ở Bình Định, hội thường mở dịp đầu xuân tại sân đình hoặc khoảng đất rộng gần khu dân cư. Người ta dựng 9 hoặc 11 chòi bằng tre, nứa, lợp tranh, xếp theo hình chữ U. Chòi ở đáy chữ U gọi là chòi Cái, nơi anh Hiệu hoặc chị Hiệu điều khiển cuộc chơi. Mỗi nơi có thể tổ chức khác đi đôi chút."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/choi-bai-choi-lop-tranh.webp",
+      "width": 1280,
+      "height": 852,
+      "alt": "Những chiếc chòi tre lợp tranh dựng quanh sân hội",
+      "caption": "Chòi bài lợp tranh trong một ngày hội. Ảnh: [Lưu Ly](https://commons.wikimedia.org/wiki/File:Choi_Bai.jpg), Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Bộ bài và cách chơi"
+    },
+    {
+      "type": "p",
+      "text": "Bài chòi dùng bộ bài dân gian chia ba pho Văn, Vạn và Sách, mỗi quân có tên và hình vẽ riêng, như Nhứt Nọc, Nhì Nghèo, Ba Gà, Tứ Tượng, Bạch Huê."
+    },
+    {
+      "type": "p",
+      "text": "Mỗi người chơi có ba quân bài rồi ngồi trên chòi đợi. Anh Hiệu rút thẻ trong ống và không đọc thẳng tên quân bài, mà hát một câu gợi ý để mọi người đoán. Đó là hô thai."
+    },
+    {
+      "type": "p",
+      "text": "Nghe trúng quân bài mình có, người chơi gõ mõ báo hiệu. Chòi nào đủ ba quân trước được nhận phần thưởng lấy hên đầu năm, rồi lượt mới lại bắt đầu."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/cu-ba-cam-bai-trong-choi.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Các cụ bà ngồi trong chòi, tay cầm quân bài",
+      "caption": "Người chơi cầm bài ngồi đợi trong chòi, hội bài chòi làng Thanh Toàn, Huế. Ảnh: [Lưu Ly](https://commons.wikimedia.org/wiki/File:B%C3%A0i_Ch%C3%B2i.jpg), Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Anh Hiệu, linh hồn của hội bài chòi"
+    },
+    {
+      "type": "p",
+      "text": "Anh Hiệu vừa điều khiển cuộc chơi vừa biểu diễn. Một người hô giỏi thuộc nhiều thơ, ca dao, rành các điệu hát, biết pha trò và ứng đối nhanh trước tình huống bất ngờ."
+    },
+    {
+      "type": "p",
+      "text": "Giọng hát thôi chưa đủ. Nghệ nhân còn phải nhấn nhá, ngắt nhịp, diễn bằng ánh mắt, cử chỉ và kéo được cả sân hội cùng vui. Nhiều người đến hội chủ yếu để nghe hô."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/hoi-bai-choi-dem-hoi-an.webp",
+      "width": 1024,
+      "height": 768,
+      "alt": "Không khí hội bài chòi đêm ở Hội An",
+      "caption": "Một hội bài chòi đêm ở Hội An. Ảnh: [LÊ TẤN LỘC](https://commons.wikimedia.org/wiki/File:B%C3%A0i_ch%C3%B2i_H%E1%BB%99i_An_2.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h2",
+      "text": "3. Câu hô thai: trí tuệ dân gian gặp tiếng cười"
+    },
+    {
+      "type": "p",
+      "text": "Một quân bài rút ra có thể mở đầu cho một câu lục bát, một lời đối đáp hay một đoạn hát đầy ẩn dụ. Người nghe phải để ý từng chữ, từng hình ảnh mà người hô gửi gắm."
+    },
+    {
+      "type": "p",
+      "text": "Có câu làm cả sân bật cười vì hóm hỉnh. Có câu gợi cảnh làng quê, ruộng đồng, nghĩa vợ chồng, công ơn cha mẹ. Cũng có câu châm biếm thói tham lam, lười biếng, ăn ở thiếu tình nghĩa."
+    },
+    {
+      "type": "p",
+      "text": "Vì thế bài chòi không chỉ để giải trí. Đó còn là cách cộng đồng kể chuyện về mình, truyền lại kinh nghiệm sống và phép ứng xử qua nhiều thế hệ."
+    },
+    {
+      "type": "h2",
+      "text": "4. Âm nhạc làm nên bản sắc"
+    },
+    {
+      "type": "p",
+      "text": "Nhạc đệm trong hội bài chòi [thường gồm](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194) đàn nhị, song loan, kèn bóp và trống chiến. Anh Hiệu hô theo nhịp, có tiếng đàn, tiếng kèn đỡ giọng."
+    },
+    {
+      "type": "p",
+      "text": "Trong quá trình phát triển, bài chòi hình thành nhiều làn điệu, quen thuộc là Xuân nữ, Xàng xê, Cổ bản và Hò Quảng. Người hát đổi điệu theo nội dung và không khí cuộc chơi, nên hội kéo dài mà không đơn điệu."
+    },
+    {
+      "type": "h2",
+      "text": "5. Không chỉ là trò chơi ngày Tết"
+    },
+    {
+      "type": "p",
+      "text": "[UNESCO](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222) nêu hai hình thức chính của bài chòi:"
+    },
+    {
+      "type": "li",
+      "text": "Trò chơi bài chòi: người chơi ngồi trong chòi tre, nghe anh Hiệu hô thai, thường vào dịp Tết."
+    },
+    {
+      "type": "li",
+      "text": "Trình diễn bài chòi: nghệ nhân hát và diễn trên chiếu, có thể đi nhiều nơi hoặc phục vụ tại gia đình."
+    },
+    {
+      "type": "p",
+      "text": "Từ nền ấy, bài chòi còn phát triển lên sân khấu với ca kịch bài chòi, và tiếp tục được truyền dạy ở câu lạc bộ, trường học và cộng đồng."
+    },
+    {
+      "type": "h2",
+      "text": "6. Từ Bình Định đến di sản của nhân loại"
+    },
+    {
+      "type": "li",
+      "text": "Ngày 25/8/2014, [Nghệ thuật Bài chòi Bình Định được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194)."
+    },
+    {
+      "type": "li",
+      "text": "Ngày 7/12/2017, [Nghệ thuật Bài chòi Trung Bộ Việt Nam được UNESCO ghi danh](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222) vào Danh sách Di sản văn hóa phi vật thể đại diện của nhân loại."
+    },
+    {
+      "type": "p",
+      "text": "Danh hiệu UNESCO dành cho bài chòi Trung Bộ, [di sản chung của nhiều tỉnh miền Trung](https://baochinhphu.vn/vai-net-ve-nguon-goc-nghe-thuat-bai-choi-102231461.htm), không riêng Bình Định. Nghệ nhân, câu lạc bộ và người dân địa phương đã góp phần giữ tiếng hô ấy qua nhiều thế hệ."
+    },
+    {
+      "type": "p",
+      "text": "Một di sản chỉ thật sự sống khi còn có người hát, người nghe, người hiểu và người muốn trao truyền."
+    },
+    {
+      "type": "h2",
+      "text": "7. Giữ tiếng hô, giữ một phần ký ức quê hương"
+    },
+    {
+      "type": "p",
+      "text": "Có những giá trị không nằm trong công trình đồ sộ hay hiện vật quý hiếm, mà ở giọng nói, câu hát và những sinh hoạt rất bình thường. Bài chòi là một giá trị như thế: tiếng hô giữa sân hội, tiếng mõ từ chiếc chòi tre, câu thai khiến người già nhớ lại một thời và trẻ nhỏ tò mò vì sao mọi người cười vui đến vậy."
+    },
+    {
+      "type": "p",
+      "text": "Mai này những câu hô có thể vang trên sân khấu hiện đại, nhưng điều đáng giữ vẫn là sự gần gũi, trí tuệ, hóm hỉnh và tình làng nghĩa xóm."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: [Di sản văn hóa Bình Định](/dat-vo-binh-dinh/di-san-van-hoa-binh-dinh), [Võ cổ truyền Bình Định](/dat-vo-binh-dinh/vo-co-truyen-binh-dinh), [Vương triều Tây Sơn](/dat-vo-binh-dinh/vuong-trieu-tay-son-tu-dat-vo-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Nghệ thuật Bài chòi Bình Định](https://dsvh.gov.vn/nghe-thuat-bai-choi-binh-dinh-1194), Cục Di sản văn hóa."
+    },
+    {
+      "type": "li",
+      "text": "[Nghệ thuật Bài chòi Trung Bộ Việt Nam](https://ich.unesco.org/en/RL/the-art-of-bai-choi-in-central-viet-nam-01222), UNESCO (tiếng Anh)."
+    },
+    {
+      "type": "li",
+      "text": "[Vài nét về nguồn gốc nghệ thuật bài chòi](https://baochinhphu.vn/vai-net-ve-nguon-goc-nghe-thuat-bai-choi-102231461.htm), Báo Điện tử Chính phủ."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485. Địa chỉ: 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM.",
+    "Chuyện chòi canh rẫy là lời kể dân gian về nguồn gốc, chưa phải sử liệu đã kiểm chứng."
+  ]
 }
 ];
 
