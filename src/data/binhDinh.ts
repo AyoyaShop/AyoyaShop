@@ -3847,7 +3847,7 @@ export const STORIES: Story[] = [
 },
 {
   "slug": "trong-tran-tay-son",
-  "topic": "di-san-van-hoa",
+  "topic": "dat-vo",
   "title": "Trống trận Tây Sơn – Bản hùng ca vang vọng từ miền đất võ",
   "seoTitle": "Trống trận Tây Sơn – Bản hùng ca của đất võ Bình Định",
   "description": "Khám phá Trống trận Tây Sơn, nghệ thuật nhạc võ gắn với hào khí Quang Trung: dàn 12 trống, ba hồi diễn tấu và nơi thưởng thức.",
