@@ -2864,6 +2864,511 @@ export const STORIES: Story[] = [
       "url": "https://www.google.com/maps/search/?api=1&query=M%E1%BB%99%20%C4%90%C3%A0o%20T%E1%BA%A5n%2C%20Tuy%20Ph%C6%B0%E1%BB%9Bc"
     }
   ]
+},
+{
+  "slug": "thanh-hoang-de-dau-tich-kinh-do-tay-son",
+  "topic": "lich-su",
+  "title": "Thành Hoàng Đế – Dấu tích kinh đô Tây Sơn trên đất Bình Định xưa",
+  "seoTitle": "Thành Hoàng Đế – Dấu tích kinh đô Tây Sơn trên đất Bình Định xưa",
+  "description": "Khám phá Thành Hoàng Đế – kinh đô của Nguyễn Nhạc trên nền thành Đồ Bàn xưa, nơi lưu giữ dấu tích Champa, Tây Sơn và lịch sử An Nhơn.",
+  "excerpt": "Từ kinh đô Vijaya của Champa đến kinh đô Tây Sơn: một vùng đất, nhiều lớp lịch sử.",
+  "published": "2026-11-30",
+  "lead": "Có những vùng đất mà mỗi lớp đất đá đều lưu giữ dấu vết của một thời đại. Có những công trình dù đã trải qua hàng trăm năm biến động, vẫn đủ sức gợi lên hình dung về một quá khứ từng rất huy hoàng.",
+  "hero": {
+    "src": "/dat-vo-binh-dinh/chinh-dien-trong-thanh-hoang-de.webp",
+    "width": 1280,
+    "height": 960,
+    "alt": "Khuôn viên khu chính điện trong di tích Thành Hoàng Đế",
+    "caption": "Khu chính điện trong di tích Thành Hoàng Đế. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:Ch%C3%ADnh_%C4%91i%E1%BB%87n_trong_th%C3%A0nh_Ho%C3%A0ng_%C4%91%E1%BA%BF.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Thành Hoàng Đế ở An Nhơn, thuộc vùng đất Bình Định xưa, là một nơi như thế."
+    },
+    {
+      "type": "p",
+      "text": "Nơi đây từng là trung tâm quyền lực của vương quốc Champa với tên gọi Vijaya, được biết đến trong sử liệu Việt Nam qua tên thành Đồ Bàn. Đến cuối thế kỷ XVIII, trên nền tòa thành cổ ấy, phong trào Tây Sơn đã xây dựng một kinh đô mới dưới thời Thái Đức Hoàng đế Nguyễn Nhạc."
+    },
+    {
+      "type": "p",
+      "text": "Từ một kinh thành của vương quốc Champa đến trung tâm chính trị của vương triều Tây Sơn, rồi trở thành chiến địa trong cuộc tranh chấp quyền lực cuối thế kỷ XVIII – đầu thế kỷ XIX, Thành Hoàng Đế đã chứng kiến nhiều bước ngoặt quan trọng của lịch sử miền Trung."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, những đoạn tường thành, nền móng kiến trúc, hồ bán nguyệt, tháp Chăm và các công trình tưởng niệm còn lại không chỉ là dấu tích của một tòa thành xưa. Chúng còn kể câu chuyện về sự tiếp nối, biến đổi và giao thoa của nhiều nền văn hóa trên cùng một vùng đất."
+    },
+    {
+      "type": "h2",
+      "text": "1. Từ kinh đô Vijaya của Champa đến thành Đồ Bàn"
+    },
+    {
+      "type": "p",
+      "text": "Trước khi mang tên Thành Hoàng Đế, vùng đất này từng là trung tâm của vương quốc Champa với tên gọi Vijaya, thường được sử liệu Việt Nam gọi là thành Đồ Bàn hoặc Chà Bàn."
+    },
+    {
+      "type": "p",
+      "text": "Trong nhiều thế kỷ, Vijaya giữ vai trò quan trọng trong đời sống chính trị, quân sự và văn hóa của Champa. Đây không chỉ là nơi đặt trung tâm quyền lực của một vương quốc cổ, mà còn nằm trong không gian giao thương và giao lưu văn hóa rộng lớn của khu vực miền Trung."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, lịch sử của thành Đồ Bàn không phải là một dòng chảy bình lặng. Kinh thành từng trải qua nhiều cuộc chiến tranh, những lần bị tàn phá và quá trình xây dựng, tu sửa qua các thời kỳ. Bởi vậy, khi nghiên cứu di tích ngày nay, các nhà khảo cổ phải dựa vào thư tịch, dấu tích kiến trúc và hiện vật để từng bước nhận diện những lớp lịch sử khác nhau."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1471, trong cuộc tiến công của vua Lê Thánh Tông, trung tâm Vijaya bị đánh chiếm. Sự kiện này đánh dấu bước ngoặt lớn trong lịch sử Champa và vùng đất Đồ Bàn."
+    },
+    {
+      "type": "p",
+      "text": "Sau biến cố ấy, vai trò kinh đô của Vijaya chấm dứt. Tuy nhiên, vùng đất này vẫn tiếp tục có ý nghĩa trong lịch sử các chính quyền kế tiếp. Những dấu tích thành quách cũ không hoàn toàn biến mất mà trở thành nền tảng cho các công trình và hoạt động chính trị, quân sự về sau."
+    },
+    {
+      "type": "p",
+      "text": "Chính sự tiếp nối ấy đã tạo nên giá trị đặc biệt của Thành Hoàng Đế: đây không phải một tòa thành được dựng lên trên một vùng đất chưa từng có lịch sử, mà là một không gian quyền lực đã trải qua nhiều thế kỷ biến đổi."
+    },
+    {
+      "type": "h2",
+      "text": "2. Nguyễn Nhạc xây dựng Thành Hoàng Đế – Kinh đô của vương triều Tây Sơn"
+    },
+    {
+      "type": "p",
+      "text": "Năm 1776, Nguyễn Nhạc cho tu sửa, xây dựng và mở rộng thành Đồ Bàn, biến nơi đây thành căn cứ đầu não của lực lượng Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Việc lựa chọn nền thành cổ không phải là một quyết định đơn thuần về địa thế. Một trung tâm chính trị và quân sự cần có vị trí thuận lợi để kiểm soát vùng đất, tổ chức lực lượng, điều hành công việc và bảo vệ chính quyền. Thành Đồ Bàn với nền móng thành quách sẵn có cùng vị trí chiến lược đã trở thành địa điểm thích hợp cho mục đích ấy."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1778, sau khi xưng đế với niên hiệu Thái Đức, Nguyễn Nhạc đặt tên tòa thành là Thành Hoàng Đế."
+    },
+    {
+      "type": "p",
+      "text": "Từ đây, nơi này trở thành trung tâm quyền lực của chính quyền Trung ương Hoàng đế Thái Đức – Nguyễn Nhạc. Thành không chỉ là nơi phòng thủ quân sự mà còn là không gian tổ chức triều chính, bố trí cung điện, cơ quan làm việc và các công trình phục vụ hoạt động của triều đình."
+    },
+    {
+      "type": "p",
+      "text": "Việc đổi tên từ Đồ Bàn thành Hoàng Đế mang ý nghĩa vượt ra ngoài một sự thay đổi địa danh. Nó phản ánh bước chuyển của phong trào Tây Sơn từ một cuộc khởi nghĩa phát triển thành một chính quyền quân chủ có thiết chế và trung tâm quyền lực riêng."
+    },
+    {
+      "type": "p",
+      "text": "Đối với vùng đất Bình Định xưa, Thành Hoàng Đế là dấu mốc đặc biệt. Một vùng đất vốn gắn với kinh đô Champa trong lịch sử lại trở thành nơi đặt kinh đô của một vương triều Việt Nam vào cuối thế kỷ XVIII."
+    },
+    {
+      "type": "p",
+      "text": "Hai thời đại, hai nền văn hóa và hai chính thể khác nhau đã nối tiếp nhau trên cùng một không gian lịch sử."
+    },
+    {
+      "type": "h2",
+      "text": "3. Kiến trúc Thành Hoàng Đế – Quy mô của một kinh đô xưa"
+    },
+    {
+      "type": "p",
+      "text": "Một trong những giá trị nổi bật của di tích Thành Hoàng Đế là hệ thống thành lũy có quy mô lớn, được tổ chức thành ba vòng thành lồng vào nhau: Thành Ngoại, Thành Nội và Tử Cấm Thành."
+    },
+    {
+      "type": "p",
+      "text": "Qua nghiên cứu thư tịch và khảo sát khảo cổ, các nhà nghiên cứu đã từng bước nhận diện cấu trúc tổng thể của tòa thành. Tuy nhiên, cần lưu ý rằng thành Hoàng Đế được xây dựng trên nền một trung tâm thành cổ Champa, sau đó tiếp tục được tu sửa và biến đổi qua các thời kỳ. Vì vậy, không phải mọi dấu tích hiện còn đều có thể quy hoàn toàn cho thời Tây Sơn."
+    },
+    {
+      "type": "h3",
+      "text": "3.1. Thành Ngoại – Vòng phòng thủ bao quanh kinh đô"
+    },
+    {
+      "type": "p",
+      "text": "Thành Ngoại là vòng thành lớn nhất, có chu vi được [các tài liệu giới thiệu di tích ghi nhận](https://baogialai.com.vn/thanh-hoang-de-di-tich-lich-su-co-kien-truc-dac-biet-post198361.html) khoảng 7.400–7.740 m."
+    },
+    {
+      "type": "p",
+      "text": "Tường thành chủ yếu được đắp bằng đất, có kết cấu rộng và chắc chắn. Một số đoạn dấu tích còn lại cho thấy quy mô đáng kể của hệ thống phòng thủ xưa."
+    },
+    {
+      "type": "p",
+      "text": "Với phạm vi bao quanh rộng lớn, Thành Ngoại tạo nên lớp bảo vệ bên ngoài cho toàn bộ khu thành. Đây cũng là vòng thành phản ánh rõ quy mô không gian của một trung tâm chính trị và quân sự quan trọng trong thời kỳ Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, nhiều đoạn thành đã bị bào mòn, biến đổi hoặc nằm xen trong khu dân cư và đất canh tác. Tuy vậy, những dấu tích còn lại vẫn giúp người nghiên cứu hình dung phần nào diện mạo của tòa thành từng tồn tại ở đây."
+    },
+    {
+      "type": "h3",
+      "text": "3.2. Thành Nội – Không gian trung tâm của triều đình"
+    },
+    {
+      "type": "p",
+      "text": "Nằm bên trong Thành Ngoại là Thành Nội, còn được gọi là Hoàng Thành."
+    },
+    {
+      "type": "p",
+      "text": "Theo các tài liệu giới thiệu di tích, Thành Nội có mặt bằng hình chữ nhật, chiều dài khoảng 430 m, chiều rộng khoảng 370 m, chu vi khoảng 1.600 m."
+    },
+    {
+      "type": "p",
+      "text": "Đây là khu vực có ý nghĩa quan trọng trong cấu trúc kinh thành, gắn với các hoạt động hành chính, quân sự và sinh hoạt của bộ máy chính quyền."
+    },
+    {
+      "type": "p",
+      "text": "Việc tổ chức các lớp thành từ ngoài vào trong thể hiện tư duy phân chia không gian phòng thủ và không gian quyền lực. Càng tiến vào bên trong, phạm vi càng được kiểm soát chặt chẽ hơn, hướng đến khu vực trung tâm của triều đình."
+    },
+    {
+      "type": "h3",
+      "text": "3.3. Tử Cấm Thành – Không gian sâu nhất của kinh đô"
+    },
+    {
+      "type": "p",
+      "text": "Tử Cấm Thành, còn được gọi là Thành Con trong một số tài liệu địa phương, là vòng thành nằm sâu bên trong hệ thống thành lũy."
+    },
+    {
+      "type": "p",
+      "text": "Theo số liệu thường được công bố, khu vực này có mặt bằng hình chữ nhật, dài khoảng 174 m và rộng khoảng 126 m, chu vi khoảng 600 m."
+    },
+    {
+      "type": "p",
+      "text": "Đây là nơi tập trung những công trình quan trọng gắn với sinh hoạt và hoạt động của hoàng gia, trong đó có dấu tích điện Bát Giác, các công trình cung điện và hệ thống hồ nước trang trí."
+    },
+    {
+      "type": "p",
+      "text": "Những phát hiện khảo cổ tại khu vực này đã góp phần làm sáng tỏ thêm cấu trúc của kinh đô Tây Sơn. Các nền móng kiến trúc, dấu tích hồ nước và hiện vật tìm thấy cho thấy không gian bên trong thành từng được tổ chức với nhiều chức năng khác nhau."
+    },
+    {
+      "type": "p",
+      "text": "Ba vòng thành không chỉ phản ánh quy mô xây dựng mà còn gợi lên hình dung về một trung tâm quyền lực được tổ chức theo nhiều lớp không gian, từ phòng thủ bên ngoài đến khu vực triều chính bên trong."
+    },
+    {
+      "type": "h2",
+      "text": "4. Những dấu tích còn lại – Khi lịch sử hiện diện giữa đời sống hôm nay"
+    },
+    {
+      "type": "p",
+      "text": "Trải qua chiến tranh, sự thay đổi của các chính quyền và tác động của thời gian, nhiều công trình của Thành Hoàng Đế đã không còn nguyên vẹn. Tuy nhiên, những dấu tích còn lại vẫn có giá trị lớn đối với việc nghiên cứu lịch sử và khảo cổ học."
+    },
+    {
+      "type": "h3",
+      "text": "Tường thành và dấu tích kiến trúc đá ong"
+    },
+    {
+      "type": "p",
+      "text": "Một số đoạn tường thành, nền móng và dấu tích kiến trúc vẫn còn hiện diện trong khu di tích."
+    },
+    {
+      "type": "p",
+      "text": "Đá ong là vật liệu dễ nhận ra ở một số công trình, tạo nên màu sắc trầm mặc và vẻ cổ kính cho không gian di tích. Những đoạn tường còn lại, dù không còn giữ được toàn bộ hình dáng ban đầu, vẫn giúp người tham quan hình dung về kết cấu của một kinh thành từng có quy mô lớn."
+    },
+    {
+      "type": "p",
+      "text": "Điều đáng chú ý là các dấu tích này không chỉ mang giá trị thẩm mỹ. Chúng còn là tư liệu vật chất để các nhà nghiên cứu tìm hiểu kỹ thuật xây dựng, quá trình tu sửa và sự biến đổi của thành quách qua nhiều thời đại."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/tuong-da-ong-tu-cam-thanh.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Đoạn tường đá ong của Tử Cấm Thành",
+      "caption": "Tường đá ong của Tử Cấm Thành. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%9Dng_t%E1%BB%AD_c%E1%BA%A5m_th%C3%A0nh,_th%C3%A0nh_Ho%C3%A0ng_%C4%90%E1%BA%BF.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "h3",
+      "text": "Hồ bán nguyệt – Dấu tích của không gian kiến trúc cung đình"
+    },
+    {
+      "type": "p",
+      "text": "Trong khu vực Tử Cấm Thành, các cuộc khai quật khảo cổ đã phát hiện dấu tích những hồ nước có hình bán nguyệt cùng các hạng mục kiến trúc liên quan."
+    },
+    {
+      "type": "p",
+      "text": "Những hồ nước này góp phần cho thấy không gian bên trong thành không chỉ được tổ chức phục vụ mục đích phòng thủ hay hành chính, mà còn có những khu vực mang tính cảnh quan và trang trí."
+    },
+    {
+      "type": "p",
+      "text": "Khi nhìn vào dấu tích hồ bán nguyệt, người xem có thể hình dung một phần diện mạo của khu vực cung điện xưa, nơi kiến trúc, mặt nước và cảnh quan được kết hợp trong cùng một tổng thể."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/ho-ban-nguyet-thanh-hoang-de.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Dấu tích hồ bán nguyệt được khai quật trong thành",
+      "caption": "Hồ bán nguyệt trong Thành Hoàng Đế. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:H%E1%BB%93_B%C3%A1n_nguy%E1%BB%87t_trong_th%C3%A0nh_Ho%C3%A0ng_%C4%90%E1%BA%BF.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Tuy nhiên, việc diễn giải ý nghĩa của từng công trình cần dựa trên kết quả khảo cổ và tư liệu chuyên môn, thay vì mặc định mọi chi tiết đều xuất phát từ một quy tắc phong thủy cố định."
+    },
+    {
+      "type": "h3",
+      "text": "Tháp Cánh Tiên – Dấu ấn kiến trúc Champa giữa lòng thành cổ"
+    },
+    {
+      "type": "p",
+      "text": "Một trong những công trình nổi bật nhất trong không gian di tích là Tháp Cánh Tiên."
+    },
+    {
+      "type": "p",
+      "text": "Đây là ngôi tháp Champa có niên đại khoảng thế kỷ XII, nằm trên gò cao trong khu vực thành Đồ Bàn xưa. Với kiến trúc gạch đặc trưng, dáng tháp vươn cao và những chi tiết trang trí bằng đá sa thạch, Tháp Cánh Tiên là một đại diện tiêu biểu cho nghệ thuật kiến trúc Champa tại vùng Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Tên gọi Cánh Tiên bắt nguồn từ hình dáng những chi tiết đá nhô ra ở các góc tầng mái, gợi liên tưởng đến đôi cánh đang vươn lên."
+    },
+    {
+      "type": "p",
+      "text": "Điều làm nên giá trị đặc biệt của ngôi tháp không chỉ nằm ở vẻ đẹp kiến trúc, mà còn ở vị trí của nó trong tổng thể di tích. Tháp là dấu tích Champa còn hiện diện giữa không gian từng được Tây Sơn sử dụng làm kinh đô."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/thap-canh-tien-tren-go-cao.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": "Tháp Cánh Tiên trên gò cao",
+      "caption": "Tháp Cánh Tiên trên gò cao. Ảnh: [Ms Sarah Welch](https://commons.wikimedia.org/wiki/File:0040423_Thap_Canh_Tien_Cham_Hindu_temple,_Binh_Dinh_Vietnam_002.jpg), Wikimedia Commons, [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (đã cắt và thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Nếu những đoạn thành, nền móng và hồ nước gợi nhắc về thời đại Tây Sơn, thì Tháp Cánh Tiên lại đưa người xem trở về một lớp lịch sử xa hơn, khi Vijaya còn là trung tâm của vương quốc Champa."
+    },
+    {
+      "type": "p",
+      "text": "Hai lớp di sản ấy cùng tồn tại trên một vùng đất, tạo nên chiều sâu hiếm có cho không gian lịch sử nơi đây."
+    },
+    {
+      "type": "h3",
+      "text": "Tượng đá Champa và các hiện vật khảo cổ"
+    },
+    {
+      "type": "p",
+      "text": "Bên cạnh kiến trúc thành quách, khu di tích còn lưu giữ những hiện vật điêu khắc có giá trị, trong đó có các tượng thú bằng đá mang phong cách nghệ thuật Champa."
+    },
+    {
+      "type": "p",
+      "text": "Những tác phẩm điêu khắc này phản ánh trình độ tạo hình, kỹ thuật chế tác đá và quan niệm nghệ thuật của cư dân Champa xưa."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/su-tu-da-champa-thanh-do-ban.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Tượng sư tử đá Champa trong khu di tích",
+      "caption": "Sư tử đá Champa ở thành Đồ Bàn. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:S%C6%B0_t%E1%BB%AD_%C4%91%C3%A1_c%E1%BB%A7a_Ch%C4%83m_Pa_t%E1%BA%A1i_%C4%90%E1%BB%93_B%C3%A0n_%C4%91ang_c%C3%B2n.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Qua các cuộc khai quật, nhiều dấu tích nền móng, vật liệu xây dựng, đồ gốm và hiện vật khác cũng được phát hiện. Mỗi hiện vật là một mảnh ghép giúp các nhà nghiên cứu hiểu rõ hơn về đời sống vật chất, kiến trúc và hoạt động của cư dân trong những giai đoạn lịch sử khác nhau."
+    },
+    {
+      "type": "p",
+      "text": "Đây cũng là lý do Thành Hoàng Đế không chỉ có giá trị đối với người yêu lịch sử Tây Sơn, mà còn là địa chỉ quan trọng đối với những ai quan tâm đến khảo cổ học và văn hóa Champa."
+    },
+    {
+      "type": "h3",
+      "text": "Lầu Bát Giác và khu lăng thờ Võ Tánh – Ngô Tùng Châu"
+    },
+    {
+      "type": "p",
+      "text": "Một lớp lịch sử khác hiện diện trong khu vực Tử Cấm Thành là khu lăng thờ Võ Tánh và Ngô Tùng Châu, hai nhân vật gắn với cuộc chiến thành Bình Định vào những năm 1800–1801."
+    },
+    {
+      "type": "p",
+      "text": "Sau khi Nguyễn Ánh chiếm Thành Hoàng Đế năm 1799, tòa thành được đổi tên thành thành Bình Định. Quân Tây Sơn sau đó bao vây thành trong một cuộc giao tranh kéo dài."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1801, khi tình thế thất bại không thể tránh khỏi, Võ Tánh tự vẫn trong thành, còn Ngô Tùng Châu cũng tuẫn tiết. Sau này, nhà Nguyễn xây dựng công trình tưởng niệm hai người tại khu vực thành cũ."
+    },
+    {
+      "type": "img",
+      "src": "/dat-vo-binh-dinh/lang-vo-tanh-thanh-hoang-de.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Lăng Võ Tánh trong di tích Thành Hoàng Đế",
+      "caption": "Lăng Võ Tánh trong di tích. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:L%C4%83ng_V%C3%B5_T%C3%A1nh_trong_di_t%C3%ADch_th%C3%A0nh_Ho%C3%A0ng_%C4%90%E1%BA%BF.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
+    },
+    {
+      "type": "p",
+      "text": "Khu lăng thờ và lầu Bát Giác vì thế mang dấu ấn của một giai đoạn lịch sử khác, không nên nhầm lẫn với toàn bộ kiến trúc cung điện thời Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Đứng trước những công trình này, người tham quan có thể nhận ra một điều đặc biệt: cùng một không gian từng chứng kiến sự hình thành của một vương triều, rồi lại trở thành nơi ghi dấu một trận chiến quyết liệt ở chặng cuối của cuộc chiến Tây Sơn – Nguyễn Ánh."
+    },
+    {
+      "type": "h2",
+      "text": "5. Thành Hoàng Đế và những biến động cuối thế kỷ XVIII – đầu thế kỷ XIX"
+    },
+    {
+      "type": "p",
+      "text": "Nếu giai đoạn Nguyễn Nhạc xây dựng Thành Hoàng Đế là thời kỳ tòa thành trở thành trung tâm quyền lực của chính quyền Tây Sơn, thì những năm cuối thế kỷ XVIII và đầu thế kỷ XIX lại là thời kỳ nơi đây chứng kiến nhiều biến động dữ dội."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1799, quân Nguyễn Ánh chiếm được thành và đổi tên thành thành Bình Định."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1800, quân Tây Sơn tổ chức vây thành nhằm giành lại vị trí chiến lược này. Cuộc giao tranh kéo dài đến năm 1801, khi Võ Tánh và Ngô Tùng Châu lần lượt qua đời trong thành."
+    },
+    {
+      "type": "p",
+      "text": "Năm 1802, sau khi cục diện chiến tranh thay đổi, quân Tây Sơn rút khỏi thành. Từ đó, tòa thành dần mất vai trò trung tâm quyền lực như trước."
+    },
+    {
+      "type": "p",
+      "text": "Dưới triều Nguyễn, vật liệu từ thành cũ được tận dụng cho các công trình mới, một phần kiến trúc bị phá bỏ hoặc biến đổi. Những công trình tưởng niệm Võ Tánh và Ngô Tùng Châu cũng được xây dựng trên nền không gian từng gắn với triều đình Tây Sơn."
+    },
+    {
+      "type": "p",
+      "text": "Chính quá trình ấy khiến Thành Hoàng Đế ngày nay mang diện mạo của nhiều lớp lịch sử chồng xếp lên nhau."
+    },
+    {
+      "type": "p",
+      "text": "Khi đến đây, chúng ta không chỉ nhìn thấy một kinh đô đã mất, mà còn nhìn thấy dấu tích của những cuộc chuyển giao quyền lực, những biến động chính trị và cách mỗi triều đại để lại dấu ấn riêng trên cùng một vùng đất."
+    },
+    {
+      "type": "h2",
+      "text": "6. Kinh nghiệm tham quan di tích Thành Hoàng Đế"
+    },
+    {
+      "type": "p",
+      "text": "Ngày nay, Thành Hoàng Đế là một trong những địa chỉ lịch sử đáng chú ý khi khám phá vùng đất An Nhơn và di sản Bình Định xưa."
+    },
+    {
+      "type": "p",
+      "text": "Di tích được [xếp hạng cấp quốc gia](https://thanhnien.vn/den-gia-lai-ngam-thap-canh-tien-tham-thanh-hoang-de-185250921151522817.htm) ngày 24/12/1982, có giá trị quan trọng về lịch sử, kiến trúc và khảo cổ học."
+    },
+    {
+      "type": "h3",
+      "text": "Vị trí và cách kết hợp tham quan"
+    },
+    {
+      "type": "p",
+      "text": "Khu di tích Thành Hoàng Đế nằm trên địa bàn phường An Nhơn, tỉnh Gia Lai, thuộc khu vực An Nhơn của Bình Định trước đây."
+    },
+    {
+      "type": "p",
+      "text": "Từ Quy Nhơn, du khách có thể di chuyển theo hướng Tây Bắc đến An Nhơn để tham quan khu di tích. Trước chuyến đi, nên kiểm tra bản đồ và thông tin địa phương để lựa chọn tuyến đường phù hợp."
+    },
+    {
+      "type": "p",
+      "text": "Nếu có thời gian, bạn có thể kết hợp tham quan một số địa điểm văn hóa, lịch sử lân cận như:"
+    },
+    {
+      "type": "li",
+      "text": "Tháp Cánh Tiên: Công trình kiến trúc Champa tiêu biểu nằm trong không gian thành Đồ Bàn xưa."
+    },
+    {
+      "type": "li",
+      "text": "Chùa Thập Tháp: Ngôi cổ tự nổi tiếng của vùng An Nhơn, có giá trị về lịch sử Phật giáo và kiến trúc."
+    },
+    {
+      "type": "li",
+      "text": "Bảo tàng Quang Trung: Địa chỉ quan trọng để tìm hiểu sâu hơn về phong trào khởi nghĩa Tây Sơn và các nhân vật lịch sử gắn với vùng đất Bình Định."
+    },
+    {
+      "type": "h3",
+      "text": "Một vài lưu ý khi tham quan"
+    },
+    {
+      "type": "li",
+      "text": "Nên dành thời gian tìm hiểu lịch sử trước khi đến để có thể nhận diện các lớp di tích Champa, Tây Sơn và Nguyễn."
+    },
+    {
+      "type": "li",
+      "text": "Nên đi vào buổi sáng hoặc chiều mát, mang theo nước uống và vật dụng chống nắng."
+    },
+    {
+      "type": "li",
+      "text": "Không tự ý trèo lên tường thành, nền móng hoặc các công trình cổ."
+    },
+    {
+      "type": "li",
+      "text": "Không di chuyển, lấy đi gạch đá, hiện vật hay các mảnh vật liệu nằm trong khu di tích."
+    },
+    {
+      "type": "li",
+      "text": "Nên kiểm tra giờ mở cửa và tình trạng tham quan với đơn vị quản lý trước chuyến đi, bởi hoạt động bảo tồn, tu bổ có thể ảnh hưởng đến phạm vi được tiếp cận."
+    },
+    {
+      "type": "h2",
+      "text": "7. Thành Hoàng Đế – Một vùng đất, nhiều lớp lịch sử"
+    },
+    {
+      "type": "p",
+      "text": "Có lẽ điều đáng suy ngẫm nhất khi tìm hiểu Thành Hoàng Đế không chỉ là quy mô của một tòa thành hay những trận chiến từng diễn ra nơi đây."
+    },
+    {
+      "type": "p",
+      "text": "Đó là câu chuyện về sự tiếp nối của lịch sử."
+    },
+    {
+      "type": "p",
+      "text": "Trên cùng một vùng đất, người Champa từng xây dựng Vijaya, một trung tâm quyền lực quan trọng của vương quốc mình. Nhiều thế kỷ sau, Nguyễn Nhạc chọn nền thành cổ ấy để xây dựng kinh đô của vương triều Tây Sơn. Rồi khi cuộc chiến tranh giữa Tây Sơn và Nguyễn Ánh đi đến hồi kết, tòa thành lại trở thành dấu tích của một thời đại đã qua."
+    },
+    {
+      "type": "p",
+      "text": "Mỗi lớp kiến trúc còn lại đều mang trong mình một câu chuyện. Tháp Cánh Tiên nhắc nhớ về nghệ thuật Champa. Tường thành và dấu tích cung điện gợi lại kinh đô Tây Sơn. Khu lăng thờ Võ Tánh – Ngô Tùng Châu ghi dấu một giai đoạn khác trong lịch sử."
+    },
+    {
+      "type": "p",
+      "text": "Không có lớp lịch sử nào có thể thay thế hoàn toàn lớp lịch sử trước đó. Chúng cùng tồn tại, bổ sung cho nhau và làm nên giá trị của di tích hôm nay."
+    },
+    {
+      "type": "p",
+      "text": "Bảo tồn Thành Hoàng Đế vì thế không đơn thuần là giữ lại những đoạn tường cũ hay phục dựng một vài công trình đã mất. Điều quan trọng hơn là gìn giữ được ký ức về các nền văn hóa, những con người và những biến động đã tạo nên diện mạo của vùng đất này."
+    },
+    {
+      "type": "p",
+      "text": "Đối với người Bình Định, Thành Hoàng Đế là một phần ký ức lịch sử của quê hương. Với những người yêu lịch sử, đây là một địa chỉ giúp hiểu sâu hơn về Champa, phong trào Tây Sơn và tiến trình hình thành vùng đất miền Trung."
+    },
+    {
+      "type": "p",
+      "text": "Và với mỗi người có dịp đặt chân đến đây, tòa thành cổ như nhắc ta rằng: một vùng đất không chỉ được tạo nên bởi những gì đang hiện hữu, mà còn bởi những lớp ký ức mà thời gian đã để lại."
+    },
+    {
+      "type": "p",
+      "text": "Đọc thêm: [Vương triều Tây Sơn](/dat-vo-binh-dinh/vuong-trieu-tay-son-tu-dat-vo-binh-dinh), [Những võ đường nổi tiếng ở Bình Định](/dat-vo-binh-dinh/nhung-vo-duong-noi-tieng-o-binh-dinh), [Di sản văn hóa Bình Định](/dat-vo-binh-dinh/di-san-van-hoa-binh-dinh)."
+    },
+    {
+      "type": "h2",
+      "text": "Nguồn tham khảo"
+    },
+    {
+      "type": "li",
+      "text": "[Thành cổ nơi lưu dấu của 3 vương triều](https://dantri.com.vn/du-lich/thanh-co-noi-luu-dau-cua-3-vuong-trieu-20261128010652643.htm), Dân trí, 2026."
+    },
+    {
+      "type": "li",
+      "text": "[Đến Gia Lai ngắm tháp Cánh Tiên, thăm thành Hoàng Đế](https://thanhnien.vn/den-gia-lai-ngam-thap-canh-tien-tham-thanh-hoang-de-185250921151522817.htm), Thanh Niên, 2025."
+    },
+    {
+      "type": "li",
+      "text": "[Thành Hoàng Đế, di tích lịch sử có kiến trúc đặc biệt](https://baogialai.com.vn/thanh-hoang-de-di-tich-lich-su-co-kien-truc-dac-biet-post198361.html), Báo Gia Lai, 2021."
+    },
+    {
+      "type": "li",
+      "text": "[Thành Hoàng đế, dấu tích một vương triều](https://nhandan.vn/thanh-hoang-de-dau-tich-mot-vuong-trieu-post420704.html), Báo Nhân Dân."
+    }
+  ],
+  "notes": [
+    "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop.",
+    "Địa danh hành chính trong bài ghi theo thời điểm tháng 11/2026."
+  ],
+  "places": [
+    {
+      "name": "Thành Hoàng Đế",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A0nh%20Ho%C3%A0ng%20%C4%90%E1%BA%BF%2C%20An%20Nh%C6%A1n"
+    },
+    {
+      "name": "Tháp Cánh Tiên",
+      "url": "https://www.google.com/maps/search/?api=1&query=Th%C3%A1p%20C%C3%A1nh%20Ti%C3%AAn%2C%20An%20Nh%C6%A1n"
+    },
+    {
+      "name": "Chùa Thập Tháp",
+      "url": "https://www.google.com/maps/search/?api=1&query=Ch%C3%B9a%20Th%E1%BA%ADp%20Th%C3%A1p%20Di%20%C4%90%C3%A0%2C%20An%20Nh%C6%A1n"
+    },
+    {
+      "name": "Bảo tàng Quang Trung",
+      "url": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20t%C3%A0ng%20Quang%20Trung%2C%20T%C3%A2y%20S%C6%A1n%2C%20Gia%20Lai"
+    }
+  ]
 }
 ];
 
