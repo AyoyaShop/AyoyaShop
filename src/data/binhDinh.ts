@@ -1585,10 +1585,6 @@ export const STORIES: Story[] = [
       "text": "Cũng theo truyền thuyết, Nguyễn Nhạc có được quả ấn khắc bốn chữ \"Sơn hà xã tắc\" tại ngọn núi này, từ đó núi mang tên Ấn Sơn. Công trình Đàn tế Trời Đất (còn gọi là Đài Kính Thiên) mà du khách thấy ngày nay được xây từ năm 2011 và hoàn thành năm 2012."
     },
     {
-      "type": "p",
-      "text": "Khi giới thiệu địa điểm này, cần phân biệt rõ giá trị di tích, tư liệu lịch sử và những câu chuyện được lưu truyền trong dân gian. Chính sự phân biệt ấy giúp người đọc vừa cảm nhận được chiều sâu văn hóa, vừa có cái nhìn thận trọng về lịch sử."
-    },
-    {
       "type": "img",
       "src": "/dat-vo-binh-dinh/nhin-tu-dan-te-troi-dat-tay-son.webp",
       "width": 1280,
@@ -3089,10 +3085,6 @@ export const STORIES: Story[] = [
       "height": 960,
       "alt": "Dấu tích hồ bán nguyệt được khai quật trong thành",
       "caption": "Hồ bán nguyệt trong Thành Hoàng Đế. Ảnh: [Nguyễn Đông Sơn](https://commons.wikimedia.org/wiki/File:H%E1%BB%93_B%C3%A1n_nguy%E1%BB%87t_trong_th%C3%A0nh_Ho%C3%A0ng_%C4%90%E1%BA%BF.JPG), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (đã thu nhỏ)."
-    },
-    {
-      "type": "p",
-      "text": "Tuy nhiên, việc diễn giải ý nghĩa của từng công trình cần dựa trên kết quả khảo cổ và tư liệu chuyên môn, thay vì mặc định mọi chi tiết đều xuất phát từ một quy tắc phong thủy cố định."
     },
     {
       "type": "h3",
