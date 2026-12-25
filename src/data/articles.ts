@@ -30,7 +30,7 @@ export const ARTICLES: Article[] = [
   {
     "slug": "cach-phan-biet-nhang-sach-tu-nhien",
     "title": "Cách phân biệt nhang sạch tự nhiên và nhang tẩm hóa chất: 5 dấu hiệu cần biết",
-    "seoTitle": "Cách phân biệt nhang sạch: 5 dấu hiệu cần biết",
+    "seoTitle": "Nhang sạch hay nhang hóa chất? 5 dấu hiệu nên xem",
     "description": "Tìm hiểu cách phân biệt nhang sạch qua màu sắc, tăm tre, mùi hương và tàn nhang. Giải đáp nhang cuốn tàn có độc không và cách chọn nhang an toàn.",
     "published": "2026-11-30",
     "productIds": [
@@ -1824,7 +1824,7 @@ export const ARTICLES: Article[] = [
   {
     "slug": "chon-nhang-ban-tho",
     "title": "Chọn nhang bàn thờ: nên dùng nhang trầm hay nhang quế?",
-    "seoTitle": "Chọn nhang bàn thờ: Nên thắp nhang trầm hay nhang quế?",
+    "seoTitle": "Nên thắp nhang trầm hay nhang quế? So sánh mùi, giá",
     "description": "So sánh nhang trầm, nhang quế cây và nhang quế bó An Mộc Hương về thành phần, mùi hương, quy cách, giá bán và cách bảo quản.",
     "published": "2026-11-28",
     "productIds": [
@@ -2047,7 +2047,7 @@ export const ARTICLES: Article[] = [
   {
     "slug": "dot-than-va-nu-tram-khong-bi-tat",
     "title": "Cách đốt than xông và nụ trầm không bị tắt giữa chừng",
-    "seoTitle": "Cách đốt than xông và nụ trầm không bị tắt giữa chừng",
+    "seoTitle": "Nụ trầm hay bị tắt? Cách đốt nụ và than xông",
     "description": "Hướng dẫn mồi than xông, đốt nụ trầm thác khói không bị tắt, cách bảo quản chống ẩm và chính sách hỗ trợ đổi trả 7 ngày tại Ayoya Shop.",
     "published": "2026-11-28",
     "productIds": [
@@ -2709,7 +2709,7 @@ export const ARTICLES: Article[] = [
   {
     "slug": "cach-xong-nha-cuoi-nam",
     "title": "Cách xông nhà cuối năm bằng thảo dược: hướng dẫn từng bước đón Tết",
-    "seoTitle": "Cách xông nhà cuối năm bằng thảo dược, làm từng bước",
+    "seoTitle": "Cách xông nhà cuối năm đón Tết: 2 cách, từng bước",
     "description": "Cách xông nhà cuối năm bằng thảo dược: chuẩn bị, xông trên than hoặc đun nước, giờ nên xông, bài khấn và lưu ý an toàn. Xem hướng dẫn tại Ayoya Shop.",
     "published": "2026-11-28",
     "productIds": [

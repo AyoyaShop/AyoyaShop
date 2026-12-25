@@ -24,6 +24,7 @@ import { useCart } from '../context/CartContext';
 import { applySeo } from '../lib/seo';
 import { productMeta } from '../lib/pageMeta';
 import { toGaItem, trackShopEvent } from '../lib/analytics';
+import { variantSlug, variantsOf } from '../lib/variant';
 import { calcOriginalPrice } from '../lib/pricing';
 import { thumb, photoSrcSet } from '../lib/thumb';
 import { combosOf, comboSaving } from '../lib/combo';
@@ -54,14 +55,18 @@ export default function ProductDetail() {
   useEffect(() => {
     if (!product) return;
     applySeo(productMeta(product));
+    // A link from Google may name one size (?loai=combo-3-goi). Read after the first render, so the
+    // page still matches its prebuilt HTML.
+    const asked = new URLSearchParams(window.location.search).get('loai');
+    const opened = variantsOf(product).find(v => variantSlug(v.label) === asked);
     trackShopEvent('view_item', {
-      value: product.price,
-      items: [toGaItem({ productId: product.id, title: product.title, variantLabel: '', unitPrice: product.price }, 1)]
+      value: opened?.price ?? product.price,
+      items: [toGaItem({ productId: product.id, title: product.title, variantLabel: opened?.label ?? '', unitPrice: opened?.price ?? product.price }, 1)]
     });
     window.scrollTo(0, 0);
     // Reset per-product UI state so leftover selections/video/lightbox from a
     // previous product don't carry over when navigating via "Sản phẩm khác".
-    setSelectedLabel('');
+    setSelectedLabel(opened?.label ?? '');
     setIsPlaying(false);
     setIsMuted(true);
     setLightboxOpen(false);
@@ -86,10 +91,7 @@ export default function ProductDetail() {
     return <Navigate to="/" replace />;
   }
 
-  const variants = [
-    { label: product.priceUnit, price: product.price, weightGrams: product.weightGrams },
-    ...product.priceOptions
-  ];
+  const variants = variantsOf(product);
   const activeLabel = selectedLabel || variants[0].label;
   const selectedVariant = variants.find(v => v.label === activeLabel) ?? variants[0];
 

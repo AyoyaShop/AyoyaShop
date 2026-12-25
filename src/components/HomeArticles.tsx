@@ -3,9 +3,12 @@ import ArticleCard from './ArticleCard';
 import SectionHeading from './SectionHeading';
 import { ARTICLES } from '../data/articles';
 
-// The three newest articles; the list in data/articles.ts is kept newest first.
+// Shown first while the season lasts; clear it after Tết (06/02/2027) to go back to the newest three.
+const PINNED = 'cach-xong-nha-cuoi-nam';
+
+// The pinned article, then the newest; the list in data/articles.ts is kept newest first.
 export default function HomeArticles() {
-  const latest = ARTICLES.slice(0, 3);
+  const latest = [...ARTICLES.filter(a => a.slug === PINNED), ...ARTICLES.filter(a => a.slug !== PINNED)].slice(0, 3);
   const single = latest.length === 1;
 
   return (

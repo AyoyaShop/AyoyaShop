@@ -1,11 +1,12 @@
-import { ALL_PRODUCTS, CONTACT_INFO, PRODUCT_GALLERIES } from '../data';
+import { ALL_PRODUCTS, boxWeight, calcShippingFee, CONTACT_INFO, PRODUCT_GALLERIES, SHIPPING_ZONES } from '../data';
 import { PRODUCT_SEO } from '../data/seoText';
 import { POLICIES, type Policy } from '../data/policies';
 import { PILLARS, type Pillar } from '../data/pillars';
 import { ARTICLES, type Article } from '../data/articles';
 import { BOOKS, type Book } from '../data/books';
 import { BINH_DINH_COVER, STORIES, activeTopics, type Story, type Topic } from '../data/binhDinh';
-import { DEFAULT_SEO, SITE_URL } from './seo';
+import { DEFAULT_SEO, RETURN_POLICY_ID, SITE_URL } from './seo';
+import { variantSlug, variantsOf, type Variant } from './variant';
 
 // Shared by the pages (runtime head tags) and scripts/prerender.ts (static HTML per route).
 export interface PageMeta {
@@ -191,16 +192,44 @@ export function policyMeta(policy: Policy): PageMeta {
   return page(`/chinh-sach/${policy.slug}`, policy.title, policy.seoDescription);
 }
 
+const days = (minValue: number, maxValue: number) => ({ '@type': 'QuantitativeValue', minValue, maxValue, unitCode: 'DAY' });
+
+// Search engines cannot tell Vietnamese regions apart, so this states the dearest zone and the full
+// range of delivery days from the shipping policy.
+function shippingDetails(productId: string, variant: Variant) {
+  const weight = variant.weightGrams + boxWeight([productId]);
+  return {
+    '@type': 'OfferShippingDetails',
+    shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'VN' },
+    shippingRate: {
+      '@type': 'MonetaryAmount',
+      maxValue: Math.max(...SHIPPING_ZONES.map(zone => calcShippingFee(weight, zone.id))),
+      currency: 'VND'
+    },
+    deliveryTime: { '@type': 'ShippingDeliveryTime', handlingTime: days(0, 1), transitTime: days(1, 7) }
+  };
+}
+
 export function productMeta(product: (typeof ALL_PRODUCTS)[number]): PageMeta {
   const seo = PRODUCT_SEO[product.id];
   const meta = page(`/san-pham/${product.id}`, product.title, seo?.description ?? product.description, product.image);
-  const prices = [product.price, ...product.priceOptions.map(option => option.price)];
-  const offer = {
-    url: meta.url,
+  const variants = variantsOf(product);
+  const offer = (variant: Variant, url: string) => ({
+    '@type': 'Offer',
+    url,
+    price: variant.price,
     priceCurrency: 'VND',
     availability: 'https://schema.org/InStock',
     itemCondition: 'https://schema.org/NewCondition',
-    seller: { '@type': 'Organization', name: 'AYOYA Shop' }
+    seller: { '@type': 'Organization', name: 'AYOYA Shop' },
+    shippingDetails: shippingDetails(product.id, variant),
+    hasMerchantReturnPolicy: { '@id': RETURN_POLICY_ID }
+  });
+  const images = (PRODUCT_GALLERIES[product.id] ?? [product.image]).map(absoluteUrl);
+  const shared = {
+    name: product.title,
+    description: product.description,
+    ...(seo?.brand && { brand: { '@type': 'Brand', name: seo.brand } })
   };
   // No aggregateRating: the stars shown on the site come from Shopee and TikTok Shop, which search
   // engines do not accept as this site's own review data.
@@ -209,18 +238,24 @@ export function productMeta(product: (typeof ALL_PRODUCTS)[number]): PageMeta {
     jsonLd: {
       '@context': 'https://schema.org',
       '@graph': [
-        {
-          '@type': 'Product',
-          name: product.title,
-          sku: product.id,
-          description: product.description,
-          image: (PRODUCT_GALLERIES[product.id] ?? [product.image]).map(absoluteUrl),
-          ...(seo?.brand && { brand: { '@type': 'Brand', name: seo.brand } }),
-          offers:
-            prices.length > 1
-              ? { '@type': 'AggregateOffer', lowPrice: Math.min(...prices), highPrice: Math.max(...prices), offerCount: prices.length, ...offer }
-              : { '@type': 'Offer', price: product.price, ...offer }
-        },
+        variants.length > 1
+          ? {
+              '@type': 'ProductGroup',
+              ...shared,
+              url: meta.url,
+              productGroupID: product.id,
+              variesBy: 'https://schema.org/size',
+              hasVariant: variants.map(variant => ({
+                '@type': 'Product',
+                ...shared,
+                name: `${product.title} - ${variant.label}`,
+                sku: `${product.id}-${variantSlug(variant.label)}`,
+                size: variant.label,
+                image: images,
+                offers: offer(variant, `${meta.url}?loai=${variantSlug(variant.label)}`)
+              }))
+            }
+          : { '@type': 'Product', ...shared, sku: product.id, image: images, offers: offer(variants[0], meta.url) },
         {
           '@type': 'BreadcrumbList',
           itemListElement: [

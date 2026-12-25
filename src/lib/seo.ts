@@ -2,6 +2,9 @@ import { CONTACT_INFO } from '../data';
 
 export const SITE_URL = 'https://ayoya.com.vn';
 
+// Offers point to this id; the policy itself is stated once, on the shop.
+export const RETURN_POLICY_ID = `${SITE_URL}/#doi-tra`;
+
 export const DEFAULT_SEO = {
   title: 'AYOYA - Dầu Xoa Bóp Bình Định, Thảo Mộc Xông Nhà, Nhang Trầm',
   description:
@@ -71,6 +74,12 @@ export const ORGANIZATION_JSON_LD = {
     streetAddress: '6A/3 Nguyễn Du, Phường Bình Hòa',
     addressLocality: 'TP. Hồ Chí Minh',
     addressCountry: 'VN'
+  },
+  // Only the link: returns cover faulty or wrong goods, not a change of mind, which a plain "7 days" would hide.
+  hasMerchantReturnPolicy: {
+    '@type': 'MerchantReturnPolicy',
+    '@id': RETURN_POLICY_ID,
+    merchantReturnLink: `${SITE_URL}/chinh-sach/chinh-sach-doi-tra`
   },
   sameAs: [CONTACT_INFO.facebook, 'https://shopee.vn/kiandli', 'https://www.tiktok.com/@ayoyashop']
 };
