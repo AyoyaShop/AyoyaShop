@@ -111,8 +111,8 @@ export const POLICIES: Policy[] = [
       {
         heading: '4. Phí vận chuyển',
         paragraphs: [
-          'Phí vận chuyển được tính theo khu vực và tổng khối lượng sản phẩm trong đơn hàng, hiển thị rõ ràng ngay khi Quý khách chọn khu vực giao hàng ở bước thanh toán — không thu phí ẩn.',
-          'Do phí vận chuyển cập nhật theo thời gian thực từ hệ thống đối tác SPX, tổng giá trị thanh toán thực tế có thể dao động nhẹ (khoảng 1.000đ – 10.000đ) tùy chính sách phụ phí tại thời điểm bàn giao kiện hàng.'
+          'Phí vận chuyển được tính theo khu vực và tổng khối lượng sản phẩm trong đơn hàng, hiển thị rõ ràng ngay khi Quý khách chọn khu vực giao hàng ở bước thanh toán.',
+          'Do phí vận chuyển cập nhật theo thời gian thực từ hệ thống đối tác SPX, phí khi giao thực tế có thể chênh khoảng 1.000đ – 10.000đ. Nếu có chênh, AYOYA gọi điện báo Quý khách trước khi gửi hàng.'
         ]
       },
       {
@@ -223,7 +223,7 @@ export const POLICIES: Policy[] = [
       {
         heading: '4. Cam kết minh bạch',
         paragraphs: [
-          'Giá thanh toán cuối cùng luôn bao gồm giá sản phẩm và phí vận chuyển, được hiển thị rõ ràng trước khi Quý khách xác nhận đặt hàng — không phát sinh chi phí ẩn.'
+          'Giá thanh toán cuối cùng luôn bao gồm giá sản phẩm và phí vận chuyển, được hiển thị rõ ràng trước khi Quý khách xác nhận đặt hàng. Riêng phí vận chuyển khi giao thực tế có thể chênh khoảng 1.000đ – 10.000đ; nếu có chênh, AYOYA gọi điện báo Quý khách trước khi gửi hàng.'
         ]
       },
       {
