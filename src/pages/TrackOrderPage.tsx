@@ -12,6 +12,8 @@ function formatPrice(price: number): string {
 
 // The shop sets these in the sheet's status column.
 const STEPS = ['Đã nhận', 'Đã gửi', 'Đã giao'];
+// A bank transfer has arrived but the parcel has not left yet: still the first step.
+const PAID = 'Đã nhận tiền';
 const fieldClass = 'min-h-12 w-full rounded-xl border border-ayoya-sand bg-ayoya-white px-4';
 
 export default function TrackOrderPage() {
@@ -48,8 +50,8 @@ export default function TrackOrderPage() {
   };
 
   const order = result?.kind === 'found' ? result.order : null;
-  const cancelled = order !== null && !STEPS.includes(order.state);
-  const reached = order ? STEPS.indexOf(order.state) : -1;
+  const cancelled = order !== null && order.state !== PAID && !STEPS.includes(order.state);
+  const reached = order ? STEPS.indexOf(order.state === PAID ? STEPS[0] : order.state) : -1;
 
   return (
     <div className="px-5 pt-32 pb-20 lg:pt-28">
@@ -119,6 +121,8 @@ export default function TrackOrderPage() {
                   ))}
                 </ol>
               )}
+
+              {order.state === PAID && <p className="text-sm font-semibold text-ayoya-green">AYOYA đã nhận tiền chuyển khoản và đang chuẩn bị hàng.</p>}
 
               {order.tracking && (
                 <p className="mt-3 text-sm">

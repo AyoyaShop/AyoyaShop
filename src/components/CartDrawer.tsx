@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, Minus, Plus, Trash2, ShoppingCart, Loader2, CheckCircle2, Copy, MessageCircle } from 'lucide-react';
@@ -160,12 +160,14 @@ function CartTips({ total, weight, onBrowse }: { total: number; weight: number; 
           : <>dùng được khi đơn trên {formatPrice(PROMO_MIN_ORDER)}: còn thiếu <strong>{formatPrice(PROMO_MIN_ORDER - total + 1000)}</strong>.</>}
       </p>
       {weight < 1000 && <p>Giỏ nặng khoảng {weight}g. Đơn đến 1kg chỉ chịu một mức phí ship, mua kèm trong mức này không tốn thêm ship.</p>}
-      <Link to="/#thao-moc" onClick={onBrowse} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
+      <Link to="/#thao-moc" replace onClick={onBrowse} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
         Thêm món bán chạy
       </Link>
     </div>
   );
 }
+
+const CART_ENTRY = 'ayoyaCart';
 
 export default function CartDrawer() {
   const { items, isOpen, closeCart, totalPrice, totalWeightGrams, clearCart, checkoutIntent, clearCheckoutIntent } = useCart();
@@ -234,6 +236,30 @@ export default function CartDrawer() {
     trackShopEvent('begin_checkout', { value: totalPrice, items: items.map(i => toGaItem(i, i.quantity)) });
     // Fires once per entry into checkout, not on every cart change.
   }, [step]);
+
+  // The open cart gets its own history entry, so the phone's Back button closes it instead of leaving the page.
+  // Links inside the cart use `replace` to take over that entry.
+  const wasOpen = useRef(false);
+  useEffect(() => {
+    if (isOpen && !window.history.state?.[CART_ENTRY]) {
+      window.history.pushState({ ...window.history.state, [CART_ENTRY]: true }, '');
+    } else if (!isOpen && wasOpen.current && window.history.state?.[CART_ENTRY]) {
+      window.history.back();
+    }
+    wasOpen.current = isOpen;
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onPopState = () => {
+      if (window.history.state?.[CART_ENTRY]) return;
+      // While an order is being sent the cart cannot close, so its entry is put back.
+      if (submitting) window.history.pushState({ ...window.history.state, [CART_ENTRY]: true }, '');
+      else handleClose();
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, [isOpen, step, submitting]);
 
   // While the drawer is open the page behind it stays still, and Escape closes it.
   useEffect(() => {
@@ -480,6 +506,7 @@ export default function CartDrawer() {
                   <p>Giỏ hàng đang trống.</p>
                   <Link
                     to="/san-pham"
+                    replace
                     onClick={handleClose}
                     className="min-h-12 inline-flex items-center px-8 rounded-full bg-ayoya-green text-white text-sm font-bold uppercase tracking-widest hover:bg-ayoya-brown transition-colors"
                   >
@@ -718,6 +745,7 @@ export default function CartDrawer() {
                   </a>
                   <Link
                     to="/tra-cuu-don"
+                    replace
                     state={{ code: placed.code, phone: placed.phone }}
                     onClick={handleClose}
                     className="min-h-12 flex items-center justify-center rounded-full border border-ayoya-brown text-ayoya-brown text-sm font-bold uppercase tracking-widest"
@@ -726,6 +754,7 @@ export default function CartDrawer() {
                   </Link>
                   <Link
                     to="/san-pham"
+                    replace
                     onClick={handleClose}
                     className="min-h-12 flex items-center justify-center rounded-full bg-ayoya-green text-white text-sm font-bold uppercase tracking-widest"
                   >

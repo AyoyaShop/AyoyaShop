@@ -6,6 +6,7 @@ import { ALL_PRODUCTS, PRODUCT_GALLERIES } from '../src/data';
 import { ARTICLES } from '../src/data/articles';
 import { BOOKS } from '../src/data/books';
 import { BINH_DINH_COVER, STORIES } from '../src/data/binhDinh';
+import { priceList } from '../src/lib/priceList';
 import { allPageMeta, storyImages, type PageMeta } from '../src/lib/pageMeta';
 import { ORGANIZATION_JSON_LD, SITE_URL } from '../src/lib/seo';
 
@@ -152,6 +153,7 @@ export function prerenderRoutes(): Plugin {
         }
         fs.writeFileSync(indexFile, withBody(template, '/', render('/')));
         fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap());
+        fs.writeFileSync(path.join(outDir, 'gia.json'), JSON.stringify(priceList()));
       } finally {
         await server.close();
       }
