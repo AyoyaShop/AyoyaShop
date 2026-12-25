@@ -6,9 +6,11 @@ import { useCart, type CartItem } from '../context/CartContext';
 import { BANK_INFO, CONTACT_INFO, ORDER_SHEET_URL, SHIPPING_ZONES, calcShippingFee, getProductById } from '../data';
 import { calcOriginalPrice } from '../lib/pricing';
 import { toGaItem, trackShopEvent } from '../lib/analytics';
-import { currentOrderCode, forgetOrderCode, isValidPhone, normalizePhone } from '../lib/order';
+import {
+  awaitingTransfer, currentOrderCode, forgetOrderCode, forgetTransfer, isValidPhone, normalizePhone, rememberTransfer, type PlacedOrder
+} from '../lib/order';
 import { thumb } from '../lib/thumb';
-import { combosOf } from '../lib/combo';
+import { bestCombo } from '../lib/combo';
 import { GIFT_LINE, hasGift } from '../lib/gift';
 import { PROMO_CODES, PROMO_MIN_ORDER, forgetPromo, promoDiscount as discountFor, savedPromo } from '../lib/promo';
 
@@ -28,15 +30,6 @@ function buildVietQrUrl(amount: number, orderCode: string): string {
 
 type Step = 'cart' | 'checkout' | 'success';
 
-// What the customer ordered, kept for the confirmation screen after the cart is emptied.
-interface PlacedOrder {
-  code: string;
-  total: number;
-  bank: boolean;
-  phone: string;
-  lines: string[];
-}
-
 const emptyForm = { name: '', phone: '', address: '', note: '' };
 
 const fieldClass = (invalid: boolean) =>
@@ -51,7 +44,7 @@ function CartLine({ item }: { item: CartItem; key?: string }) {
   const product = getProductById(item.productId);
   const noDiscount = product?.noDiscount;
   const single = product && item.key === `${product.id}::${product.priceUnit}`;
-  const combo = single ? combosOf(item.productId)[0] : undefined;
+  const combo = single ? bestCombo(item.productId, item.quantity) : undefined;
 
   // Singles that fill whole combos move into them; any remainder stays as singles.
   const takeCombo = () => {
@@ -165,7 +158,7 @@ function CartTips({ total, weight, onBrowse }: { total: number; weight: number; 
           ? <>giảm cho đơn này <strong>{formatPrice(discountFor(total))}</strong>.</>
           : <>dùng được khi đơn trên {formatPrice(PROMO_MIN_ORDER)}: còn thiếu <strong>{formatPrice(PROMO_MIN_ORDER - total + 1000)}</strong>.</>}
       </p>
-      {weight < 1000 && <p>Giỏ nặng khoảng {weight}g. Đơn đến 1kg chỉ chịu một mức phí ship, mua kèm không tốn thêm ship.</p>}
+      {weight < 1000 && <p>Giỏ nặng khoảng {weight}g. Đơn đến 1kg chỉ chịu một mức phí ship, mua kèm trong mức này không tốn thêm ship.</p>}
       <Link to="/#thao-moc" onClick={onBrowse} className="inline-flex min-h-11 items-center font-bold underline underline-offset-4">
         Thêm món bán chạy
       </Link>
@@ -187,6 +180,7 @@ export default function CartDrawer() {
   const [promoInput, setPromoInput] = useState('');
   const [appliedPromo, setAppliedPromo] = useState<string | null>(null);
   const [promoError, setPromoError] = useState('');
+  const [awaiting, setAwaiting] = useState<PlacedOrder | null>(null);
 
   const startCheckout = () => {
     setPendingOrderCode(currentOrderCode());
@@ -201,6 +195,8 @@ export default function CartDrawer() {
   };
 
   const handleClose = () => {
+    // The answer is on its way; closing now would hide whether the order went through.
+    if (submitting) return;
     closeCart();
     if (step === 'success') {
       setStep('cart');
@@ -221,6 +217,10 @@ export default function CartDrawer() {
       clearCheckoutIntent();
     }
   }, [checkoutIntent, clearCheckoutIntent]);
+
+  useEffect(() => {
+    if (isOpen) setAwaiting(awaitingTransfer());
+  }, [isOpen, step]);
 
   // Removing the last item during checkout leaves nothing to order.
   useEffect(() => {
@@ -246,7 +246,7 @@ export default function CartDrawer() {
       document.body.style.overflow = previous;
       document.removeEventListener('keydown', onKeyDown);
     };
-  }, [isOpen, step]);
+  }, [isOpen, step, submitting]);
 
   const selectedZone = SHIPPING_ZONES.find(z => z.id === zoneId);
   const shippingFee = selectedZone ? calcShippingFee(totalWeightGrams, selectedZone.id) : 0;
@@ -268,7 +268,11 @@ export default function CartDrawer() {
       : !isValidPhone(form.phone)
         ? 'Số điện thoại chưa đúng (10 số, bắt đầu bằng 0).'
         : '',
-    address: !form.address.trim() ? 'Vui lòng nhập địa chỉ nhận hàng.' : '',
+    address: !form.address.trim()
+      ? 'Vui lòng nhập địa chỉ nhận hàng.'
+      : form.address.trim().length < 10
+        ? 'Địa chỉ quá ngắn. Bạn ghi thêm số nhà, đường, phường/xã, tỉnh/thành.'
+        : '',
     zone: !zoneId ? 'Vui lòng chọn khu vực giao hàng.' : ''
   };
   const hasFieldErrors = Object.values(fieldErrors).some(Boolean);
@@ -287,6 +291,13 @@ export default function CartDrawer() {
       setSubmitAttempted(true);
       // Bring the first thing to fix into view; the form is taller than a phone screen.
       requestAnimationFrame(() => document.querySelector('[data-invalid="true"]')?.scrollIntoView({ block: 'center', behavior: 'smooth' }));
+      return;
+    }
+    // A code typed without pressing "Áp dụng" would be lost silently. Apply it and let the customer see the new total.
+    if (promoInput.trim() && !appliedPromo) {
+      const known = Boolean(PROMO_CODES[promoInput.trim().toUpperCase()]);
+      handleApplyPromo();
+      setError(known ? 'Đã áp mã ưu đãi bạn vừa nhập. Bạn xem lại tổng tiền rồi bấm Đặt hàng lần nữa.' : 'Mã ưu đãi không hợp lệ. Bạn sửa hoặc xóa mã rồi bấm Đặt hàng lại.');
       return;
     }
     setError('');
@@ -341,6 +352,10 @@ export default function CartDrawer() {
         setError(`Số điện thoại này đã đặt nhiều đơn trong một giờ nên đơn chưa được ghi. Bạn nhắn Zalo ${CONTACT_INFO.phone} để shop đặt giúp.`);
         return;
       }
+      if (result?.status === 'busy') {
+        setError('Hệ thống đang bận nên đơn chưa được ghi. Bạn chờ vài giây rồi bấm Đặt hàng lần nữa.');
+        return;
+      }
       if (result?.status !== 'success') throw new Error('order not recorded');
       trackShopEvent('purchase', {
         transaction_id: code,
@@ -349,7 +364,7 @@ export default function CartDrawer() {
         coupon: promoQualifies && appliedPromo ? appliedPromo : undefined,
         items: items.map(i => toGaItem(i, i.quantity))
       });
-      setPlaced({
+      const order: PlacedOrder = {
         code,
         total: grandTotal,
         bank: paymentMethod === 'bank',
@@ -358,13 +373,15 @@ export default function CartDrawer() {
           ...items.map(i => `${i.quantity} × ${i.title}${i.variantLabel ? ` (${i.variantLabel})` : ''}`),
           ...(hasGift(items) ? [GIFT_LINE] : [])
         ]
-      });
+      };
+      setPlaced(order);
+      if (order.bank) rememberTransfer(order);
       setStep('success');
       clearCart();
       forgetOrderCode();
       if (promoQualifies) forgetPromo();
     } catch {
-      setError(`Chưa nhận được xác nhận. Giỏ hàng vẫn được giữ. Bạn bấm Đặt hàng lần nữa (đơn giống hệt không bị ghi trùng) hoặc nhắn Zalo ${CONTACT_INFO.phone} kèm mã ${code}.`);
+      setError(`Chưa nhận được xác nhận. Giỏ hàng vẫn được giữ. Bạn bấm Đặt hàng lần nữa (không bị ghi thành hai đơn) hoặc nhắn Zalo ${CONTACT_INFO.phone} kèm mã ${code}.`);
     } finally {
       window.clearTimeout(timer);
       setSubmitting(false);
@@ -414,7 +431,34 @@ export default function CartDrawer() {
             </button>
           </div>
 
-          <div className="flex-1 overflow-y-auto overscroll-contain px-6 py-6">
+          <div inert={submitting} className="flex-1 overflow-y-auto overscroll-contain px-6 py-6">
+            {step === 'cart' && awaiting && (
+              <div className="mb-4 rounded-2xl border border-ayoya-amber bg-white p-4 text-sm text-ayoya-brown">
+                <p>
+                  Đơn <strong>{awaiting.code}</strong> chọn chuyển khoản {formatPrice(awaiting.total)}.
+                </p>
+                <div className="flex flex-wrap gap-x-5">
+                  <button
+                    onClick={() => {
+                      setPlaced(awaiting);
+                      setStep('success');
+                    }}
+                    className="min-h-11 font-bold text-ayoya-green underline underline-offset-4"
+                  >
+                    Xem lại mã QR
+                  </button>
+                  <button
+                    onClick={() => {
+                      forgetTransfer();
+                      setAwaiting(null);
+                    }}
+                    className="min-h-11 underline underline-offset-4"
+                  >
+                    Đã chuyển, ẩn đi
+                  </button>
+                </div>
+              </div>
+            )}
             {step === 'cart' &&
               (items.length === 0 ? (
                 <div className="h-full flex flex-col items-center justify-center text-center text-ayoya-brown/75 gap-4">
@@ -606,8 +650,6 @@ export default function CartDrawer() {
                     <span>{formatPrice(grandTotal)}</span>
                   </div>
                 </div>
-
-                {error && <p className="text-xs text-ayoya-brick font-medium">{error}</p>}
               </div>
             )}
 
@@ -697,6 +739,8 @@ export default function CartDrawer() {
 
           {step === 'checkout' && (
             <div className="px-6 py-4 border-t border-ayoya-brown/10 bg-white/50 flex-shrink-0">
+              {/* Beside the button: at the end of the long form it was easy to miss. */}
+              {error && <p role="alert" className="mb-3 rounded-xl bg-ayoya-brick/10 px-3 py-2 text-sm text-ayoya-brick font-medium">{error}</p>}
               <p className="mb-3 text-xs text-ayoya-brown/70 leading-relaxed">
                 Khi bấm "Đặt hàng", bạn đồng ý để AYOYA dùng thông tin trên để xử lý và giao đơn theo{' '}
                 <a href="/chinh-sach/chinh-sach-bao-mat" target="_blank" rel="noopener" className="underline">Chính sách bảo mật</a>.
@@ -704,6 +748,7 @@ export default function CartDrawer() {
               <div className="flex gap-3">
                 <button
                   onClick={() => setStep('cart')}
+                  disabled={submitting}
                   className="px-5 py-4 border border-ayoya-brown/20 text-ayoya-brown rounded-full font-medium"
                 >
                   Quay lại

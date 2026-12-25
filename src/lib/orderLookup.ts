@@ -1,4 +1,5 @@
 import { ORDER_SHEET_URL } from '../data';
+import { extractOrderCode, normalizePhone } from './order';
 
 export interface TrackedOrder {
   code: string;
@@ -19,7 +20,7 @@ export async function lookupOrder(orderCode: string, phone: string): Promise<Loo
   try {
     const response = await fetch(ORDER_SHEET_URL, {
       method: 'POST',
-      body: JSON.stringify({ action: 'lookup', orderCode: orderCode.trim().toUpperCase(), phone: phone.trim() })
+      body: JSON.stringify({ action: 'lookup', orderCode: extractOrderCode(orderCode), phone: normalizePhone(phone) })
     });
     const result = await response.json();
     if (result?.status === 'success' && result.order) return { kind: 'found', order: result.order };

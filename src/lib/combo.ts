@@ -34,3 +34,11 @@ export function combosOf(productId: string): Combo[] {
 export function comboSaving(productId: string, label: string): number {
   return combosOf(productId).find(combo => combo.label === label)?.saving ?? 0;
 }
+
+// The pack to suggest for a number of singles: among packs they already fill, the one with the lowest
+// price per unit; with fewer singles, the smallest pack.
+export function bestCombo(productId: string, quantity: number): Combo | undefined {
+  const combos = combosOf(productId);
+  const filled = combos.filter(combo => combo.units <= quantity);
+  return filled.sort((a, b) => a.price / a.units - b.price / b.units)[0] ?? combos[0];
+}

@@ -9,7 +9,7 @@ export const DEFAULT_SEO = {
   title: 'AYOYA - Dầu Xoa Bóp Bình Định, Thảo Mộc Xông Nhà, Nhang Trầm',
   description:
     'AYOYA Shop: dầu xoa bóp võ thuật cổ truyền Bình Định, thảo dược xông nhà, nhang và nụ trầm, nước lau bàn thờ, thảo mộc chăm sóc cơ thể. Đồng kiểm khi nhận hàng.',
-  image: 'https://res.cloudinary.com/dfb8mvzhc/image/upload/v1776475858/chat_luong_tam_duc_final_kfwn1o.png',
+  image: `${SITE_URL}/share/ayoya-1200x630.jpg`,
   url: `${SITE_URL}/`
 };
 
