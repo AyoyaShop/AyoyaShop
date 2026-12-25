@@ -28,6 +28,220 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "tia-chan-nhang-cuoi-nam",
+    "title": "Tỉa chân nhang cuối năm: khi nào làm, để lại mấy chân, xong thì làm gì?",
+    "seoTitle": "Tỉa chân nhang khi nào? Cách làm và việc cần tránh",
+    "description": "Tỉa chân nhang khi nào, để lại mấy chân, lỡ xê dịch bát hương có sao không, chân nhang rút ra xử lý thế nào. Hướng dẫn từng bước, kèm lưu ý phòng cháy.",
+    "published": "2026-12-25",
+    "productIds": [
+      "nuoc-lau-ban-tho",
+      "nhang-tram-cao-cap"
+    ],
+    "lead": "Tỉa chân nhang là rút bớt chân nhang cũ cho bát hương gọn lại. Nhiều nhà làm từ sau lễ tiễn ông Công ông Táo 23 tháng Chạp đến trước giao thừa. Bát hương đầy sớm thì không cần chờ tới Tết.",
+    "hero": {
+      "src": "/articles/tia-chan-nhang-cuoi-nam/tia-chan-nhang-giu-bat-huong.webp",
+      "alt": "Một tay giữ bát hương, một tay rút từng chân nhang cũ",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Trong bài này, phần nào là phong tục thì ghi rõ là phong tục, vì mỗi vùng, mỗi nhà làm một khác. Phần an toàn thì nhà nào cũng nên theo."
+      },
+      {
+        "type": "h2",
+        "text": "1. Tỉa chân nhang khi nào?"
+      },
+      {
+        "type": "p",
+        "text": "Thời điểm quen thuộc nhất là sau khi cúng ông Công ông Táo, làm cùng lúc với lau dọn bàn thờ. Đây là nếp quen, không phải ngày bắt buộc."
+      },
+      {
+        "type": "p",
+        "text": "Năm nay, 23 tháng Chạp rơi vào thứ Bảy 30/01/2027. Tháng Chạp chỉ có 29 ngày, không có ngày 30, nên giao thừa là đêm thứ Sáu 05/02/2027. Bạn có gần một tuần để làm, đừng dồn tới chiều cuối."
+      },
+      {
+        "type": "p",
+        "text": "Ngoài dịp Tết, nên tỉa khi thấy một trong các dấu hiệu sau:"
+      },
+      {
+        "type": "li",
+        "text": "Chân nhang dày kín, cắm cây mới phải ấn mạnh hoặc cây bị nghiêng."
+      },
+      {
+        "type": "li",
+        "text": "Tàn nóng rơi trúng đám chân nhang khô bên dưới."
+      },
+      {
+        "type": "li",
+        "text": "Chân nhang xòe ra ngoài miệng bát, gần hoa, rèm hoặc giấy."
+      },
+      {
+        "type": "h2",
+        "text": "2. Để lại mấy chân nhang?"
+      },
+      {
+        "type": "p",
+        "text": "Theo tục phổ biến, người ta để lại số lẻ, thường là 3, 5 hoặc 7 chân. Không có một con số chung cho mọi nhà. Nhà bạn xưa nay để mấy chân thì cứ theo vậy."
+      },
+      {
+        "type": "p",
+        "text": "Nhà mới lập bàn thờ, chưa có nếp riêng, có thể hỏi người lớn trong họ. Chọn những chân thẳng, còn chắc để giữ lại."
+      },
+      {
+        "type": "h2",
+        "text": "3. Cần chuẩn bị gì?"
+      },
+      {
+        "type": "img",
+        "src": "/articles/tia-chan-nhang-cuoi-nam/do-dung-tia-chan-nhang.webp",
+        "alt": "Khay, khăn mềm, chổi nhỏ và thau nước ấm để tỉa chân nhang",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "li",
+        "text": "Một khay hoặc tờ giấy sạch để đặt chân nhang vừa rút."
+      },
+      {
+        "type": "li",
+        "text": "Một thìa nhỏ để múc bớt tro nếu bát quá đầy."
+      },
+      {
+        "type": "li",
+        "text": "Một chổi mềm và hai khăn sạch: một khăn ẩm, một khăn khô, dùng riêng cho bàn thờ."
+      },
+      {
+        "type": "li",
+        "text": "Nước ấm sạch hoặc [nước lau bàn thờ](/san-pham/nuoc-lau-ban-tho)."
+      },
+      {
+        "type": "h2",
+        "text": "4. Cách tỉa chân nhang từng bước"
+      },
+      {
+        "type": "h3",
+        "text": "Bước 1: Đợi nhang tắt hẳn"
+      },
+      {
+        "type": "p",
+        "text": "Đừng tỉa khi còn cây đang cháy. Nhiều nhà thắp một nén nhang xin phép tổ tiên trước khi làm. Nếu nhà bạn có lệ này, đợi nén nhang cháy hết và tro nguội rồi mới bắt đầu."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 2: Dọn quanh bát hương trước"
+      },
+      {
+        "type": "p",
+        "text": "Hạ bình hoa, chén nước, đĩa quả xuống để có chỗ đặt tay. Tắt đèn điện trên bàn thờ trước khi dùng khăn ẩm."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 3: Một tay giữ bát, một tay rút"
+      },
+      {
+        "type": "p",
+        "text": "Giữ nhẹ thành bát hương, rút từng chân hoặc vài chân một, bắt đầu từ vòng ngoài. Không nhổ cả nắm: tro dễ tung lên và bát dễ xoay."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 4: Bớt tro nếu cần"
+      },
+      {
+        "type": "p",
+        "text": "Tro cao sát miệng bát thì dùng thìa múc bớt, chừa lại một khoảng để tàn không rơi ra ngoài. Không đổ hết tro, cũng không thổi."
+      },
+      {
+        "type": "h3",
+        "text": "Bước 5: Lau sạch và thắp lại"
+      },
+      {
+        "type": "p",
+        "text": "Quét tro rơi bằng chổi mềm, lau bằng khăn ẩm vắt kỹ rồi lau khô. Bày đồ về chỗ cũ. Khi mặt bàn thờ đã khô, bạn có thể thắp nhang báo đã xong. Cách lau từng loại đồ gỗ, đồng, sứ có trong bài [Lau dọn bàn thờ ngày Tết](/bai-viet/lau-don-ban-tho-ngay-tet)."
+      },
+      {
+        "type": "h2",
+        "text": "5. Lỡ xê dịch bát hương có sao không?"
+      },
+      {
+        "type": "p",
+        "text": "Theo quan niệm dân gian, bát hương nên ở yên một chỗ, nên nhiều người lo khi lỡ tay làm xoay. Đây là niềm tin, không phải điều có thể kiểm chứng. Lỡ xê dịch, bạn đặt lại ngay ngắn như cũ. Nhà có lệ thắp nhang thưa với tổ tiên thì làm theo lệ nhà mình."
+      },
+      {
+        "type": "p",
+        "text": "Về an toàn, có một điều cần xem kỹ hơn: bát đã đặt lại có vững không, có kênh hay nứt không. Bát hương nứt hoặc lung lay thì chưa nên thắp."
+      },
+      {
+        "type": "p",
+        "text": "Mẹo nhỏ: chụp một tấm ảnh bàn thờ trước khi dọn. Lúc bày lại, bạn nhìn ảnh là biết món nào nằm đâu."
+      },
+      {
+        "type": "h2",
+        "text": "6. Chân nhang rút ra thì làm gì?"
+      },
+      {
+        "type": "img",
+        "src": "/articles/tia-chan-nhang-cuoi-nam/tro-nhang-nguoi-bon-goc-cay.webp",
+        "alt": "Rải một ít tro nhang đã nguội quanh gốc cây trong chậu",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "Tục phổ biến là không bỏ chung với rác bẩn mà đốt thành tro, rồi rải xuống sông suối hoặc gốc cây. Giữa hai cách, Ayoya nghiêng về gốc cây: không thêm gì xuống dòng nước, nhà ở phố cũng làm được."
+      },
+      {
+        "type": "li",
+        "text": "Đốt từng ít một trong thau hoặc lò kim loại, đặt ngoài trời, xa đồ dễ cháy. Có người trông tới khi lửa tắt."
+      },
+      {
+        "type": "li",
+        "text": "Để tro nguội hẳn, hoặc rưới nước, rồi mới gom."
+      },
+      {
+        "type": "li",
+        "text": "Chỉ rải một lớp mỏng quanh gốc, không dồn cả thau vào một chậu nhỏ."
+      },
+      {
+        "type": "li",
+        "text": "Ở chung cư, không đốt ngoài ban công hay hành lang. Bạn gói riêng chân nhang trong giấy sạch, mang về nơi có sân để hóa, hoặc hỏi ban quản lý chỗ hóa vàng."
+      },
+      {
+        "type": "h2",
+        "text": "7. Bát hương đầy và chuyện phòng cháy"
+      },
+      {
+        "type": "p",
+        "text": "Chân nhang là những que tre khô. Để dày kín, chúng thành chỗ bắt lửa khi tàn đỏ rơi xuống. Vì vậy đừng để bát hương đầy chỉ vì nghĩ đầy là nhiều lộc."
+      },
+      {
+        "type": "p",
+        "text": "[Công an TP. Hà Nội](https://lsvn.vn/cong-an-ha-noi-khuyen-cao-dam-bao-an-toan-pccc-khi-thap-huong-tho-cung-tai-moi-gia-dinh-a151555.html) khuyên để bát hương cách xa vật dễ cháy trên bàn thờ, không thắp hương vòng qua đêm và không ra khỏi nhà khi hương chưa tắt. Mấy ngày Tết thắp nhang nhiều hơn, càng nên giữ ba điều này."
+      },
+      {
+        "type": "h2",
+        "text": "8. Tỉa xong, chọn nhang cho những ngày Tết"
+      },
+      {
+        "type": "p",
+        "text": "Bát hương gọn rồi thì thắp vừa đủ, mở cửa cho thoáng. Nhà thích mùi trầm dịu có thể xem [Nhang Trầm Hương Cao Cấp](/san-pham/nhang-tram-cao-cap), hộp 50 cây giá 95.000đ. Muốn so với nhang quế, đọc bài [Nên thắp nhang trầm hay nhang quế?](/bai-viet/chon-nhang-ban-tho)"
+      },
+      {
+        "type": "p",
+        "text": "Để lau bàn thờ, [Nước Lau Bàn Thờ Cửu Vị Hương](/san-pham/nuoc-lau-ban-tho) chai 500ml giá 87.000đ, dùng nguyên chất hoặc pha một phần với ba phần nước ấm. Giá là giá trên web lúc viết bài, có thể thay đổi."
+      },
+      {
+        "type": "p",
+        "text": "Tham khảo về phong tục: VTC News, bài [ngày tỉa chân hương cuối năm](https://vtcnews.vn/tia-chan-huong-cuoi-nam-vao-ngay-nao-ar917321.html) và bài [xử lý chân hương đã rút](https://vtcnews.vn/chan-huong-sau-khi-rut-nen-xu-ly-ra-sao-ar924087.html)."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485.",
+      "Phần phong tục mang tính tham khảo; mỗi vùng, mỗi nhà có nếp riêng."
+    ]
+  },
+  {
     "slug": "cach-phan-biet-nhang-sach-tu-nhien",
     "title": "Cách phân biệt nhang sạch tự nhiên và nhang tẩm hóa chất: 5 dấu hiệu cần biết",
     "seoTitle": "Nhang sạch hay nhang hóa chất? 5 dấu hiệu nên xem",
@@ -1813,7 +2027,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Đọc thêm: [Chọn nhang bàn thờ](/bai-viet/chon-nhang-ban-tho) và [Cách đốt than xông và nụ trầm không bị tắt](/bai-viet/dot-than-va-nu-tram-khong-bi-tat)."
+        "text": "Đọc thêm: [Tỉa chân nhang cuối năm](/bai-viet/tia-chan-nhang-cuoi-nam), [Chọn nhang bàn thờ](/bai-viet/chon-nhang-ban-tho) và [Cách đốt than xông và nụ trầm không bị tắt](/bai-viet/dot-than-va-nu-tram-khong-bi-tat)."
       }
     ],
     "notes": [
