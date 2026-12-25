@@ -11,6 +11,7 @@ import {
 } from '../lib/order';
 import { thumb } from '../lib/thumb';
 import { bestCombo } from '../lib/combo';
+import { shopClosure } from '../lib/holiday';
 import { GIFT_LINE, hasGift } from '../lib/gift';
 import { PROMO_CODES, PROMO_MIN_ORDER, forgetPromo, promoDiscount as discountFor, savedPromo } from '../lib/promo';
 
@@ -181,6 +182,7 @@ export default function CartDrawer() {
   const [appliedPromo, setAppliedPromo] = useState<string | null>(null);
   const [promoError, setPromoError] = useState('');
   const [awaiting, setAwaiting] = useState<PlacedOrder | null>(null);
+  const closure = shopClosure();
 
   const startCheckout = () => {
     setPendingOrderCode(currentOrderCode());
@@ -291,6 +293,12 @@ export default function CartDrawer() {
       setSubmitAttempted(true);
       // Bring the first thing to fix into view; the form is taller than a phone screen.
       requestAnimationFrame(() => document.querySelector('[data-invalid="true"]')?.scrollIntoView({ block: 'center', behavior: 'smooth' }));
+      return;
+    }
+    // The page may have been open since before the closure began, with bank transfer still chosen.
+    if (paymentMethod === 'bank' && shopClosure()) {
+      setPaymentMethod('cod');
+      setError('AYOYA đang nghỉ Tết nên tạm ngưng nhận chuyển khoản. Đơn đã đổi sang trả tiền khi nhận hàng, bạn xem lại rồi bấm Đặt hàng lần nữa.');
       return;
     }
     // A code typed without pressing "Áp dụng" would be lost silently. Apply it and let the customer see the new total.
@@ -432,6 +440,12 @@ export default function CartDrawer() {
           </div>
 
           <div inert={submitting} className="flex-1 overflow-y-auto overscroll-contain px-6 py-6">
+            {closure && step !== 'success' && (
+              <div className="mb-4 rounded-2xl border border-ayoya-amber bg-white p-4 text-sm text-ayoya-brown">
+                <p className="font-bold">AYOYA nghỉ Tết</p>
+                <p className="mt-1">Bạn vẫn đặt hàng được. Đơn đặt lúc này sẽ gửi đi từ {closure.shipsFrom}.</p>
+              </div>
+            )}
             {step === 'cart' && awaiting && (
               <div className="mb-4 rounded-2xl border border-ayoya-amber bg-white p-4 text-sm text-ayoya-brown">
                 <p>
@@ -562,13 +576,13 @@ export default function CartDrawer() {
 
                 <div>
                   <p className={labelClass}>Phương thức thanh toán</p>
-                  <div className="grid grid-cols-2 gap-3">
+                  <div className={`grid gap-3 ${closure ? '' : 'grid-cols-2'}`}>
                     {(
                       [
                         ['cod', 'COD', 'Trả tiền khi nhận hàng'],
                         ['bank', 'Chuyển khoản', 'Mã QR hiện sau khi đặt']
                       ] as const
-                    ).map(([id, title, hint]) => (
+                    ).filter(([id]) => id === 'cod' || !closure).map(([id, title, hint]) => (
                       <button
                         key={id}
                         onClick={() => setPaymentMethod(id)}
@@ -661,6 +675,11 @@ export default function CartDrawer() {
                   <p className="text-sm text-ayoya-brown/75">
                     AYOYA sẽ liên hệ số <strong className="text-ayoya-brown">{placed.phone}</strong> để xác nhận đơn.
                   </p>
+                  {closure && !placed.bank && (
+                    <p className="text-sm text-ayoya-brown">
+                      AYOYA nghỉ Tết, đơn sẽ gửi đi từ <strong>{closure.shipsFrom}</strong>.
+                    </p>
+                  )}
                 </div>
 
                 <div className="p-4 bg-white rounded-2xl border border-ayoya-brown/10 text-sm">
