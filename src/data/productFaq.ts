@@ -37,10 +37,6 @@ export const PRODUCT_FAQ: Record<string, { question: string; answer: string }[]>
       answer: 'Không. Tuyệt đối không uống, chỉ xoa ngoài da.'
     },
     {
-      question: 'Trong chai dầu xoa bóp có những gì?',
-      answer: 'Lưu hội, đại hoàng, bạch chỉ, nhị trà, huyết kiệt, hồng hoa, tam nại, lá bạc hà, đại hồi, gừng khô và rượu.'
-    },
-    {
       question: 'Tôi bị thoát vị, thoái hóa, tràn dịch khớp thì dùng dầu được không?',
       answer: 'Shop không khuyên thay bác sĩ được. Đây không phải thuốc. Bạn hỏi bác sĩ trước khi xoa lên vùng đang điều trị.'
     },
