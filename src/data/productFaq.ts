@@ -1,7 +1,18 @@
 // Short answer shown at the top of a product page, and whether to show its price table. Approved by the shop.
 export const PRODUCT_SUMMARY: Record<string, string> = {
+  'dau-vo':
+    'Dầu Xoa Bóp Võ Thuật Cổ Truyền Bình Định là dầu xoa ngoài da ngâm cốt rượu, nhiều người cũng gọi là rượu xoa bóp. Chai 100ml giá 79.000đ, 2 chai 153.000đ, chai 500ml 370.000đ. Công thức từ võ đường Hồng Khanh, Bình Định, từ năm 1983; sản xuất tại Hoài Nhơn. Không uống; không dùng cho phụ nữ mang thai, trẻ dưới 30 tháng, người có tiền sử động kinh hoặc co giật. Giao TP.HCM và Bình Dương 1 – 2 ngày làm việc, miền Nam 2 – 4 ngày, miền Trung, Tây Nguyên, miền Bắc 3 – 7 ngày.',
   'thao-moc-xong-nha':
     'Thảo Dược Xông Nhà Như Ý - Cát Tường là gói hơn 38 vị thảo mộc dùng để xông không gian nhà ở, cửa hàng. Giá 70.000đ một gói 250g, có sẵn khay nhôm, 2 viên than, nụ trầm hương và 1 Phong Long Phù. Xông được trên than hoặc đun nước. Đun nước thì sau khi sôi 5 – 7 phút là mang đi xông. AYOYA ở 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM, giao hàng nhiều tỉnh thành: TP.HCM và Bình Dương 1 – 2 ngày làm việc, miền Nam 2 – 4 ngày, miền Trung, Tây Nguyên, miền Bắc 3 – 7 ngày.'
+};
+
+// Price tables whose unit is not "one pack": column titles, and how many units each option holds.
+export const PRICE_TABLE_UNITS: Record<string, { option: string; per: string; counts: Record<string, number> }> = {
+  'dau-vo': {
+    option: 'Loại',
+    per: 'Tính ra mỗi 100ml',
+    counts: { 'Chai 100ml': 1, '2 Chai 100ml': 2, 'Chai 500ml': 5 }
+  }
 };
 
 // Answers to what buyers actually ask, approved by the shop. Do not add health or luck claims.
@@ -16,6 +27,34 @@ export const PRODUCT_FAQ: Record<string, { question: string; answer: string }[]>
       question: 'Ai không nên dùng dầu?',
       answer:
         'Phụ nữ mang thai, trẻ dưới 30 tháng tuổi và người có tiền sử động kinh hoặc co giật. Dầu chỉ xoa ngoài da, tuyệt đối không uống. Da nhạy cảm nên thử một ít ở mặt trong cánh tay trước.'
+    },
+    {
+      question: 'Đây là dầu hay rượu xoa bóp?',
+      answer: 'Sản phẩm tên là dầu xoa bóp, dược liệu ngâm trong rượu. Gọi là rượu xoa bóp cũng là chai này.'
+    },
+    {
+      question: 'Dầu xoa bóp này có uống được không?',
+      answer: 'Không. Tuyệt đối không uống, chỉ xoa ngoài da.'
+    },
+    {
+      question: 'Trong chai dầu xoa bóp có những gì?',
+      answer: 'Lưu hội, đại hoàng, bạch chỉ, nhị trà, huyết kiệt, hồng hoa, tam nại, lá bạc hà, đại hồi, gừng khô và rượu.'
+    },
+    {
+      question: 'Tôi bị thoát vị, thoái hóa, tràn dịch khớp thì dùng dầu được không?',
+      answer: 'Shop không khuyên thay bác sĩ được. Đây không phải thuốc. Bạn hỏi bác sĩ trước khi xoa lên vùng đang điều trị.'
+    },
+    {
+      question: 'Mới bong gân, đang sưng thì có xoa dầu được không?',
+      answer: 'Không xoa bóp, không bôi dầu lên chỗ đang sưng bầm. Nên đi khám.'
+    },
+    {
+      question: 'Dùng dầu xoa bóp thế nào?',
+      answer: 'Lắc đều, thoa lên da sạch và khô, xoa tròn nhẹ 5 – 10 phút, ngày 2 – 3 lần. Xong rửa tay.'
+    },
+    {
+      question: 'Dầu xoa bóp để được bao lâu?',
+      answer: 'Hạn 36 tháng từ ngày sản xuất. Để nơi khô ráo, dưới 30°C. Quá hạn thì không dùng.'
     }
   ],
   'dau-goi-moc-an': [

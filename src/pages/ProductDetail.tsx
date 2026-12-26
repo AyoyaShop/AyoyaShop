@@ -28,7 +28,7 @@ import { variantSlug, variantsOf } from '../lib/variant';
 import { calcOriginalPrice } from '../lib/pricing';
 import { thumb, photoSrcSet } from '../lib/thumb';
 import { combosOf, comboSaving } from '../lib/combo';
-import { PRODUCT_FAQ, PRODUCT_SUMMARY } from '../data/productFaq';
+import { PRICE_TABLE_UNITS, PRODUCT_FAQ, PRODUCT_SUMMARY } from '../data/productFaq';
 import { ARTICLES } from '../data/articles';
 import { GIFT_NOTE, ORDER_INSERTS, PACKAGE_EXTRAS } from '../lib/gift';
 
@@ -461,9 +461,9 @@ export default function ProductDetail() {
             <table className="w-full rounded-2xl bg-white border border-ayoya-brown/10 text-sm text-ayoya-brown">
               <thead>
                 <tr className="text-left">
-                  <th className="px-4 py-3">Gói</th>
+                  <th className="px-4 py-3">{PRICE_TABLE_UNITS[product.id]?.option ?? 'Gói'}</th>
                   <th className="px-4 py-3 text-right">Giá</th>
-                  <th className="px-4 py-3 text-right">Tính ra mỗi gói</th>
+                  <th className="px-4 py-3 text-right">{PRICE_TABLE_UNITS[product.id]?.per ?? 'Tính ra mỗi gói'}</th>
                 </tr>
               </thead>
               <tbody>
@@ -471,7 +471,7 @@ export default function ProductDetail() {
                   <tr key={v.label} className="border-t border-ayoya-brown/10">
                     <td className="px-4 py-3">{v.label}</td>
                     <td className="px-4 py-3 text-right">{formatPrice(v.price)}</td>
-                    <td className="px-4 py-3 text-right">{formatPrice(v.price / Number(v.label.match(/\d+/)?.[0] ?? 1))}</td>
+                    <td className="px-4 py-3 text-right">{formatPrice(v.price / (PRICE_TABLE_UNITS[product.id]?.counts[v.label] ?? Number(v.label.match(/\d+/)?.[0] ?? 1)))}</td>
                   </tr>
                 ))}
               </tbody>
