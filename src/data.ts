@@ -268,7 +268,7 @@ export const PRODUCTS = [
     description: 'Gói thảo dược 38 vị quý hiếm (Trầm hương, Quế chi, Đại hồi, Thảo quả...). Năng lượng sạch từ thiên nhiên.',
     benefits: 'Không gian thơm ngát, dễ chịu hơn, đón nhận năng lượng tích cực theo quan niệm phong thủy dân gian.',
     ingredients:
-      'Hơn 38 vị thảo mộc thiên nhiên: bột trầm hương, bách xanh, sả, vỏ bưởi, quế, đại hồi, thảo quả, kim ngân, bạch chỉ, hương nhu, ngải cứu, kinh giới, quế chi, cùng nhóm thảo mộc có gai theo phong thủy dân gian (bạch tật lê, câu đằng, thương nhĩ tử...) và các loại gỗ, lá thơm tự nhiên khác.',
+      'Hơn 38 vị thảo mộc thiên nhiên: bột trầm hương, bách xanh, sả, vỏ bưởi, quế, đại hồi, thảo quả, kim ngân, bạch chỉ, hương nhu, ngải cứu, kinh giới, quế chi, thương truật, cùng nhóm thảo mộc có gai theo phong thủy dân gian (bạch tật lê, câu đằng, thương nhĩ tử...) và các loại gỗ, lá thơm tự nhiên khác.',
     usage:
       'Cách 1 (xông trên than, nên ưu tiên): đốt than cho đỏ hồng, đặt thảo dược cùng Phong Long Phù lên trên cho cháy tự nhiên, mang đi khắp nhà theo thứ tự từ trong ra ngoài. Cách 2 (đun nước, thường dùng cho căn hộ, chung cư để khói không làm hệ thống báo cháy kêu): lấy nụ trầm hương và Phong Long Phù ra đốt riêng; cho 1 gói vào nồi với 2 – 3 lít nước, đậy nắp đun sôi; sau khi sôi 5 – 7 phút thì mang nồi xông quanh nhà, từ trong ra ngoài. Nên xông vào sáng sớm hoặc chiều tối, mở cửa thông thoáng khi xông.',
     warnings:
