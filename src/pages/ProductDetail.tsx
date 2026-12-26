@@ -28,7 +28,7 @@ import { variantSlug, variantsOf } from '../lib/variant';
 import { calcOriginalPrice } from '../lib/pricing';
 import { thumb, photoSrcSet } from '../lib/thumb';
 import { combosOf, comboSaving } from '../lib/combo';
-import { PRODUCT_FAQ } from '../data/productFaq';
+import { PRODUCT_FAQ, PRODUCT_SUMMARY } from '../data/productFaq';
 import { ARTICLES } from '../data/articles';
 import { GIFT_NOTE, ORDER_INSERTS, PACKAGE_EXTRAS } from '../lib/gift';
 
@@ -256,6 +256,9 @@ export default function ProductDetail() {
 
             <h1 className="text-3xl md:text-4xl font-serif text-ayoya-brown mb-2">{product.title}</h1>
             {product.subtitle && <p className="text-ayoya-gold font-serif italic text-lg mb-4">{product.subtitle}</p>}
+            {PRODUCT_SUMMARY[product.id] && (
+              <p className="mb-4 text-sm text-ayoya-brown leading-relaxed">{PRODUCT_SUMMARY[product.id]}</p>
+            )}
 
             {PRODUCT_RATINGS[product.id] && (
               <div className="flex items-center gap-1.5 mb-6 text-ayoya-brown/70">
@@ -451,6 +454,31 @@ export default function ProductDetail() {
             </Link>
           </p>
         ))}
+
+        {PRODUCT_SUMMARY[product.id] && (
+          <div className="mt-12 max-w-4xl mx-auto">
+            <h2 className="mb-4 font-serif text-xl text-ayoya-brown">Bảng giá</h2>
+            <table className="w-full rounded-2xl bg-white border border-ayoya-brown/10 text-sm text-ayoya-brown">
+              <thead>
+                <tr className="text-left">
+                  <th className="px-4 py-3">Gói</th>
+                  <th className="px-4 py-3 text-right">Giá</th>
+                  <th className="px-4 py-3 text-right">Tính ra mỗi gói</th>
+                </tr>
+              </thead>
+              <tbody>
+                {variants.map(v => (
+                  <tr key={v.label} className="border-t border-ayoya-brown/10">
+                    <td className="px-4 py-3">{v.label}</td>
+                    <td className="px-4 py-3 text-right">{formatPrice(v.price)}</td>
+                    <td className="px-4 py-3 text-right">{formatPrice(v.price / Number(v.label.match(/\d+/)?.[0] ?? 1))}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="mt-2 text-xs text-ayoya-brown/75">Chưa gồm phí giao, phí hiện ở bước đặt hàng theo khu vực.</p>
+          </div>
+        )}
 
         {PRODUCT_FAQ[product.id] && (
           <div className="mt-12 max-w-4xl mx-auto">

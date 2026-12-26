@@ -1,3 +1,9 @@
+// Short answer shown at the top of a product page, and whether to show its price table. Approved by the shop.
+export const PRODUCT_SUMMARY: Record<string, string> = {
+  'thao-moc-xong-nha':
+    'Thảo Dược Xông Nhà Như Ý - Cát Tường là gói hơn 38 vị thảo mộc dùng để xông không gian nhà ở, cửa hàng. Giá 70.000đ một gói 250g, có sẵn khay nhôm, 2 viên than, nụ trầm hương và 1 Phong Long Phù. Xông được trên than hoặc đun nước. Đun nước thì sau khi sôi 5 – 7 phút là mang đi xông. AYOYA ở 6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM, giao hàng nhiều tỉnh thành: TP.HCM và Bình Dương 1 – 2 ngày làm việc, miền Nam 2 – 4 ngày, miền Trung, Tây Nguyên, miền Bắc 3 – 7 ngày.'
+};
+
 // Answers to what buyers actually ask, approved by the shop. Do not add health or luck claims.
 export const PRODUCT_FAQ: Record<string, { question: string; answer: string }[]> = {
   'dau-vo': [
@@ -48,6 +54,29 @@ export const PRODUCT_FAQ: Record<string, { question: string; answer: string }[]>
       question: 'Một gói xông nhà dùng được mấy lần?',
       answer:
         'Mỗi lần xông dùng 1 gói. Shop khuyên dùng đủ liệu trình 4 gói, mỗi lần cách nhau 3 – 4 ngày. Mở túi rồi thì bảo quản nơi khô ráo, thoáng mát.'
+    },
+    {
+      question: 'Xông lúc nào?',
+      answer: 'Nên xông sáng sớm hoặc chiều tối, mở cửa thông thoáng.'
+    },
+    {
+      question: 'Chung cư sợ khói báo cháy thì sao?',
+      answer:
+        'Dùng cách đun nước: cho 1 gói vào nồi với 2 – 3 lít nước, đậy nắp đun sôi, sau 5 – 7 phút mang nồi xông quanh nhà, từ trong ra ngoài. Nụ trầm hương và Phong Long Phù đốt riêng.'
+    },
+    {
+      question: 'Xông trên than thì làm thế nào?',
+      answer: 'Đốt than cho đỏ hồng, đặt thảo dược và Phong Long Phù lên trên, mang đi khắp nhà từ trong ra ngoài.'
+    },
+    {
+      question: 'Than không cháy thì sao?',
+      answer:
+        'Than không cháy dù đã đốt đúng hướng dẫn được đổi trả trong 7 ngày kể từ khi nhận hàng. Bạn gọi hoặc nhắn Zalo 0933.458.485, gửi video mở hàng.'
+    },
+    {
+      question: 'Giao bao lâu?',
+      answer:
+        'TP.HCM và Bình Dương 1 – 2 ngày làm việc, tỉnh khác ở miền Nam 2 – 4 ngày, miền Trung, Tây Nguyên, miền Bắc 3 – 7 ngày. Không tính Chủ nhật, lễ, Tết.'
     }
   ],
   'la-xong-moc-an': [
