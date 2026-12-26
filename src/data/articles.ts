@@ -28,6 +28,194 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "ngam-chan-bao-lau-thi-tot",
+    "title": "Ngâm chân bao lâu thì tốt? Nước bao nhiêu độ và pha thế nào cho vừa",
+    "seoTitle": "Ngâm chân bao lâu thì tốt? Nước mấy độ là vừa",
+    "description": "Ngâm chân bao lâu thì tốt: thường 15–20 phút với nước 38–42°C. Cách pha nước cho vừa, ngâm lúc nào và những người không nên ngâm.",
+    "published": "2026-12-26",
+    "productIds": [
+      "ngam-chan-moc-an"
+    ],
+    "lead": "Ngâm chân bao lâu thì tốt? Với người khỏe mạnh, 15–20 phút trong nước ấm 38–42°C là vừa. Ngâm lâu hơn không có nghĩa là hơn, da dễ bị khô.",
+    "hero": {
+      "src": "/articles/ngam-chan-bao-lau-thi-tot/ngam-chan-nuoc-am-buoi-toi.webp",
+      "alt": "Hai bàn chân người lớn ngâm trong chậu nước ấm",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Trời lạnh, đi đứng cả ngày về, nhiều người thích đặt chân vào chậu nước ấm. Đây là một cách thư giãn đơn giản, không thay cho việc đi khám. Trước khi ngâm, bạn xem mục 5 để chắc mình ngâm được."
+      },
+      {
+        "type": "h2",
+        "text": "1. Ngâm chân bao lâu thì tốt?"
+      },
+      {
+        "type": "p",
+        "text": "Khoảng 15–20 phút là đủ. Đây cũng là thời gian ghi trong cách dùng túi ngâm của Ayoya."
+      },
+      {
+        "type": "p",
+        "text": "Các trang hướng dẫn không đưa cùng một con số. [Hello Bacsi](https://hellobacsi.com/tam-ly-tam-than/quan-ly-cang-thang/ngam-chan-nuoc-nong/) khuyên 5–15 phút để tránh khô da. [Điện Máy Xanh](https://www.dienmayxanh.com/kinh-nghiem-hay/huong-dan-ngam-chan-dung-cach-de-khoe-hon-moi-ngay-1304522) cho rằng có thể tới 30 phút nhưng không nên lâu hơn. Da bạn vốn khô thì chọn mức ngắn, chừng 10–15 phút."
+      },
+      {
+        "type": "h2",
+        "text": "2. Nước ngâm chân bao nhiêu độ là vừa?"
+      },
+      {
+        "type": "p",
+        "text": "Nên để nước khoảng 38–42°C, tức là ấm dễ chịu, không nóng rát. Có nhiệt kế đo nước thì đo cho chắc. Không có thì nhúng khuỷu tay thử trước, vì bàn chân không phải lúc nào cũng cảm nhận đúng."
+      },
+      {
+        "type": "p",
+        "text": "Đang ngâm mà thấy rát, da đỏ lên nhiều, chóng mặt hay mệt thì nhấc chân ra ngay. Đừng cố chịu nóng cho đủ phút."
+      },
+      {
+        "type": "img",
+        "src": "/articles/ngam-chan-bao-lau-thi-tot/do-nhiet-do-nuoc-ngam-chan.webp",
+        "alt": "Đo nhiệt độ chậu nước ngâm chân bằng nhiệt kế",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "3. Pha thêm bao nhiêu nước nguội?"
+      },
+      {
+        "type": "p",
+        "text": "Lượng nước nguội phụ thuộc vào nước vòi nhà bạn mát hay ấm. Bảng dưới là ước tính theo phép pha nước, giả sử nước trong chậu còn khoảng 85°C sau khi ủ 5 phút và cần về khoảng 40°C."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Nước trong chậu sau khi ủ",
+            "Nước vòi 20°C (trời lạnh)",
+            "Nước vòi 28°C (trời nóng)"
+          ],
+          [
+            "1 lít",
+            "khoảng 2 lít",
+            "gần 4 lít"
+          ],
+          [
+            "1,5 lít",
+            "khoảng 3,5 lít",
+            "khoảng 5,5 lít"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Chậu và không khí cũng làm nước nguội bớt, nên thực tế có thể cần ít hơn. Bạn rót nước nguội từ từ, khuấy đều rồi đo lại, đừng đổ một lần theo bảng. Chưa đo xong thì chưa cho chân vào."
+      },
+      {
+        "type": "h2",
+        "text": "4. Cách ngâm chân thảo dược tại nhà"
+      },
+      {
+        "type": "li",
+        "text": "Đặt 1 túi lọc vào chậu, thêm 1–2 lít nước sôi, đợi khoảng 5 phút. Để chậu ở chỗ không ai vấp phải."
+      },
+      {
+        "type": "li",
+        "text": "Pha nước nguội cho còn 38–42°C. Nước nên ngập qua mắt cá."
+      },
+      {
+        "type": "li",
+        "text": "Ngâm 15–20 phút, xoa nhẹ lòng bàn chân và các ngón."
+      },
+      {
+        "type": "li",
+        "text": "Lau khô, nhất là các kẽ ngón. Không cần rửa lại bằng nước."
+      },
+      {
+        "type": "img",
+        "src": "/articles/ngam-chan-bao-lau-thi-tot/lau-kho-chan-sau-khi-ngam.webp",
+        "alt": "Lau khô các ngón chân bằng khăn mềm sau khi ngâm",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "Mỗi túi lọc dùng một lần. Không cần đổ thêm nước sôi vào chậu khi chân đang ở trong đó. Nước nguội dần là lúc nên lau chân."
+      },
+      {
+        "type": "p",
+        "text": "Không có túi thảo dược thì ngâm nước ấm sạch cũng được. Nhiều nhà thêm vài lát gừng hoặc nhúm muối theo thói quen, mức nhiệt và thời gian vẫn giữ như trên."
+      },
+      {
+        "type": "img",
+        "src": "/articles/qua-tet-bieu-cha-me/bich-thao-duoc-ngam-chan-moc-an.webp",
+        "alt": "Bịch thảo dược ngâm chân Mộc An 10 túi lọc",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "[Thảo Dược Ngâm Chân Mộc An](/san-pham/ngam-chan-moc-an) là túi lọc gồm gừng già, quế chi, ngải cứu, lá lốt và các thảo mộc khác. Giá 8.000đ một túi 35g, 10 túi 75.000đ, 30 túi 200.000đ. Giá là giá trên web lúc viết bài, có thể thay đổi."
+      },
+      {
+        "type": "h2",
+        "text": "5. Ai không nên ngâm chân?"
+      },
+      {
+        "type": "p",
+        "text": "Không dùng túi ngâm chân Mộc An cho các trường hợp sau:"
+      },
+      {
+        "type": "li",
+        "text": "Phụ nữ mang thai."
+      },
+      {
+        "type": "li",
+        "text": "Người mắc tiểu đường."
+      },
+      {
+        "type": "li",
+        "text": "Người bị giãn tĩnh mạch."
+      },
+      {
+        "type": "li",
+        "text": "Người có vết thương hở ở chân."
+      },
+      {
+        "type": "li",
+        "text": "Ngay sau khi ăn no."
+      },
+      {
+        "type": "p",
+        "text": "Người tiểu đường không nên ngâm chân, kể cả bằng nước không. [Viện Đái tháo đường và Bệnh thận Hoa Kỳ (NIDDK)](https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems) khuyên họ rửa chân bằng nước ấm nhưng đừng ngâm, vì da sẽ quá khô. Trang của [y tế công Anh tại hạt Kent](https://www.kentcht.nhs.uk/leaflet/diabetes-footcare-advice/) còn nhắc thử nước bằng khuỷu tay, vì chân có thể không cảm nhận rõ nóng lạnh (hai trang đều bằng tiếng Anh)."
+      },
+      {
+        "type": "p",
+        "text": "Người có bệnh tim, huyết áp, hay chóng mặt thì hỏi người có chuyên môn trước và tránh nước quá nóng. Vừa uống rượu bia cũng không nên ngâm. Người lớn tuổi hoặc người giảm cảm giác nóng lạnh cần có người đo nước giúp."
+      },
+      {
+        "type": "h2",
+        "text": "6. Ngâm lúc nào, mỗi ngày có được không?"
+      },
+      {
+        "type": "p",
+        "text": "Buổi tối, lúc đã xong việc, là giờ nhiều người chọn. Đừng ngâm ngay sau bữa ăn no; chờ khoảng một tiếng cho bụng nhẹ rồi ngâm."
+      },
+      {
+        "type": "p",
+        "text": "Người không thuộc nhóm ở mục 5 có thể ngâm mỗi ngày. Nếu da bắt đầu khô, bong hay ngứa thì ngâm thưa lại, hoặc ngưng vài hôm. Chân sưng, da nóng đỏ, đau hoặc tê kéo dài thì đi khám, đừng chỉ ngâm ở nhà."
+      },
+      {
+        "type": "p",
+        "text": "Định mua làm quà cho cha mẹ, bạn đọc thêm bài [Quà Tết biếu cha mẹ](/bai-viet/qua-tet-bieu-cha-me) hoặc xem [các bộ quà Tết](/bo-qua-tet). Nhớ hỏi thăm sức khỏe của cha mẹ trước khi chọn."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485.",
+      "Nội dung chỉ để tham khảo, không thay cho việc khám và tư vấn y tế."
+    ]
+  },
+  {
     "slug": "tia-chan-nhang-cuoi-nam",
     "title": "Tỉa chân nhang cuối năm: khi nào làm, để lại mấy chân, xong thì làm gì?",
     "seoTitle": "Tỉa chân nhang khi nào? Cách làm và việc cần tránh",
@@ -1773,6 +1961,10 @@ export const ARTICLES: Article[] = [
       {
         "type": "li",
         "text": "Lau khô bằng khăn mềm, nhất là các kẽ ngón; không cần rửa lại."
+      },
+      {
+        "type": "p",
+        "text": "Cách pha nước và thời gian ngâm có trong bài [Ngâm chân bao lâu thì tốt?](/bai-viet/ngam-chan-bao-lau-thi-tot)."
       },
       {
         "type": "h2",
