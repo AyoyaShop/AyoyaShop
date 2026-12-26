@@ -49,6 +49,18 @@ export const PRODUCT_FAQ: Record<string, { question: string; answer: string }[]>
       answer: 'Lắc đều, thoa lên da sạch và khô, xoa tròn nhẹ 5 – 10 phút, ngày 2 – 3 lần. Xong rửa tay.'
     },
     {
+      question: 'Pha với dầu dừa hoặc dầu massage được không?',
+      answer: 'Được. Bạn pha ra chén nhỏ, dùng đến đâu pha đến đó: 1 phần dầu xoa bóp với 1 đến 2 phần dầu dừa hoặc dầu massage. Đừng đổ dầu khác vào cả chai.'
+    },
+    {
+      question: 'Xoa dầu bao lâu thì tắm được?',
+      answer: 'Tốt nhất là tắm trước, lau khô, nghỉ 10 đến 15 phút rồi mới xoa. Nếu đã xoa thì chờ 1 đến 2 tiếng hãy tắm.'
+    },
+    {
+      question: 'Dược liệu ngâm bao lâu rồi mới đóng chai?',
+      answer: 'Dược liệu được ngâm 30 đến 45 ngày rồi mới đóng chai.'
+    },
+    {
       question: 'Dầu xoa bóp để được bao lâu?',
       answer: 'Hạn 36 tháng từ ngày sản xuất. Để nơi khô ráo, dưới 30°C. Quá hạn thì không dùng.'
     }
