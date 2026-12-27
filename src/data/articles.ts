@@ -28,6 +28,244 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "dau-xoa-bop-hay-ruou-xoa-bop",
+    "title": "Dầu xoa bóp hay rượu xoa bóp? Cách chọn và giá",
+    "seoTitle": "Dầu xoa bóp hay rượu xoa bóp? Cách chọn và giá",
+    "description": "Dầu xoa bóp và rượu xoa bóp khác gì, chọn theo điều gì, giá chai Bình Định của Ayoya, phí giao, cách xoa và ai không nên dùng.",
+    "published": "2026-12-27",
+    "productIds": [
+      "dau-vo"
+    ],
+    "lead": "Nên mua dầu xoa bóp hay rượu xoa bóp? Tên gọi không nói hết được chai bên trong. Cần trơn tay để xoa lâu thì chọn dầu massage. Muốn cảm giác ấm trên da thì xem chai dược liệu ngâm rượu.",
+    "hero": {
+      "src": "/articles/dau-xoa-bop-binh-dinh-tang-cha-me/dau-xoa-bop-vo-thuat-binh-dinh-100ml.webp",
+      "alt": "Chai dầu xoa bóp võ thuật cổ truyền Bình Định đặt trên bàn gỗ",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Chai của Ayoya thuộc loại thứ hai. Tên là [Dầu Xoa Bóp Võ Thuật Cổ Truyền Bình Định](/san-pham/dau-vo), dược liệu ngâm trong rượu, giá 79.000đ chai 100ml. Dưới đây là những câu khách hay hỏi trước khi mua."
+      },
+      {
+        "type": "h2",
+        "text": "1. Dầu xoa bóp và rượu xoa bóp khác nhau chỗ nào?"
+      },
+      {
+        "type": "p",
+        "text": "Khác ở phần nền. Ngoài hàng, chữ \"dầu\" được dùng cho nhiều thứ: dầu nóng, dầu gió, dầu massage để xoa trơn tay. Chữ \"rượu\" thường chỉ dược liệu ngâm rượu."
+      },
+      {
+        "type": "p",
+        "text": "Cũng có chai gọi là dầu nhưng nền là rượu, như chai của shop. Bạn gọi là rượu xoa bóp cũng đúng chai này."
+      },
+      {
+        "type": "h2",
+        "text": "2. Chọn chai xoa bóp theo điều gì?"
+      },
+      {
+        "type": "p",
+        "text": "Xem mình dùng để làm gì trước, rồi xem bốn điều trên chai hoặc trên trang bán:"
+      },
+      {
+        "type": "li",
+        "text": "Ai không được dùng, chỗ nào không được bôi. Chỗ bán không ghi thì hỏi cho rõ."
+      },
+      {
+        "type": "li",
+        "text": "Nơi làm và số điện thoại để gọi khi cần."
+      },
+      {
+        "type": "li",
+        "text": "Hạn dùng. Quá hạn thì bỏ, đừng tiếc."
+      },
+      {
+        "type": "li",
+        "text": "Dung tích. So giá thì tính ra cùng 100ml mới biết chai nào rẻ hơn."
+      },
+      {
+        "type": "p",
+        "text": "Từng dị ứng với dầu nóng hay cao xoa thì hỏi shop trước khi mua. Da nhạy cảm nên thử một ít ở mặt trong cánh tay."
+      },
+      {
+        "type": "h2",
+        "text": "3. Chai dầu xoa bóp Bình Định của Ayoya từ đâu ra?"
+      },
+      {
+        "type": "img",
+        "src": "/articles/dau-xoa-bop-binh-dinh-tang-cha-me/duoc-lieu-ngam-dau-xoa-bop.webp",
+        "alt": "Một số dược liệu dùng ngâm dầu xoa bóp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "Bài thuốc này được dùng ở võ đường Hồng Khanh của gia đình chúng tôi tại Bình Định từ năm 1983, sau những buổi tập nặng. Dược liệu ngâm 30 đến 45 ngày rồi mới đóng chai, làm tại Hoài Nhơn."
+      },
+      {
+        "type": "p",
+        "text": "Chai để được 36 tháng kể từ ngày sản xuất. Cất nơi khô ráo, dưới 30°C, xa tầm tay trẻ em."
+      },
+      {
+        "type": "h2",
+        "text": "4. Xoa lên có nóng không?"
+      },
+      {
+        "type": "p",
+        "text": "Ấm nhẹ lan dần, hơi the mát. Mỗi người cảm nhận một khác. Thấy rát thì ngưng, rửa lại bằng nước sạch."
+      },
+      {
+        "type": "h2",
+        "text": "5. Giá dầu xoa bóp Bình Định bao nhiêu?"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Loại",
+            "Giá",
+            "Tính ra 100ml"
+          ],
+          [
+            "1 chai 100ml",
+            "79.000đ",
+            "79.000đ"
+          ],
+          [
+            "2 chai 100ml",
+            "153.000đ",
+            "76.500đ"
+          ],
+          [
+            "Chai 500ml",
+            "370.000đ",
+            "74.000đ"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Đây là giá trên website ngày 27/12/2026, chưa gồm phí giao. Phí giao cho mỗi loại trên: TP.HCM và Bình Dương 18.000đ, các nơi khác 22.000đ. Phí thật có thể chênh khoảng 1.000đ đến 10.000đ. Nếu chênh, shop gọi báo khi tạo đơn giao."
+      },
+      {
+        "type": "p",
+        "text": "Mới dùng lần đầu thì lấy chai 100ml cho biết có hợp da không. Chai 500ml hợp nhà dùng thường xuyên."
+      },
+      {
+        "type": "h2",
+        "text": "6. Cách xoa bóp tại nhà thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Nên tắm trước, lau khô, nghỉ 10 đến 15 phút rồi hãy xoa. Lỡ xoa rồi thì chờ 1 đến 2 tiếng mới tắm."
+      },
+      {
+        "type": "li",
+        "text": "Lắc đều chai, đổ một ít dầu ra tay."
+      },
+      {
+        "type": "li",
+        "text": "Thoa lên vùng da sạch, khô và lành lặn."
+      },
+      {
+        "type": "li",
+        "text": "Xoa vòng tròn nhẹ tay 5 đến 10 phút, ngày 2 đến 3 lần."
+      },
+      {
+        "type": "li",
+        "text": "Xong rửa tay bằng xà phòng, đừng dụi mắt."
+      },
+      {
+        "type": "img",
+        "src": "/articles/dau-xoa-bop-binh-dinh-tang-cha-me/con-xoa-bop-vai-cho-cha-me.webp",
+        "alt": "Con nhẹ nhàng xoa vai cho cha mẹ",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "Xoa lưng cho người thân thì để họ nằm sấp thoải mái. Xoa phần cơ hai bên, không ấn lên xương sống, không bẻ hay vặn lưng. Họ kêu đau thì dừng."
+      },
+      {
+        "type": "h2",
+        "text": "7. Pha với dầu dừa, dầu massage được không?"
+      },
+      {
+        "type": "p",
+        "text": "Được. Lấy 1 phần dầu xoa bóp với 1 đến 2 phần dầu dừa hoặc dầu massage. Pha ra chén nhỏ, dùng đến đâu pha đến đó, đừng đổ dầu khác vào chai."
+      },
+      {
+        "type": "p",
+        "text": "Bạn làm nghề massage thì hỏi khách về những trường hợp ở mục 8 trước khi xoa."
+      },
+      {
+        "type": "h2",
+        "text": "8. Ai không nên dùng dầu xoa bóp?"
+      },
+      {
+        "type": "li",
+        "text": "Phụ nữ mang thai."
+      },
+      {
+        "type": "li",
+        "text": "Trẻ dưới 30 tháng tuổi."
+      },
+      {
+        "type": "li",
+        "text": "Người có tiền sử động kinh hoặc co giật."
+      },
+      {
+        "type": "li",
+        "text": "Người mẫn cảm với dầu nóng, cao xoa hay dầu xoa bóp."
+      },
+      {
+        "type": "p",
+        "text": "Dầu chỉ xoa ngoài da. Không bôi lên vết thương hở, da trầy, mắt, miệng, niêm mạc. Ngứa, rát, nổi mẩn thì ngưng dùng và rửa bằng nước sạch."
+      },
+      {
+        "type": "p",
+        "text": "Vừa bong gân, đang sưng bầm thì không xoa bóp, không bôi dầu lên chỗ đó. Đau nhiều hoặc sưng to thì đi khám."
+      },
+      {
+        "type": "p",
+        "text": "Chai dầu không phải là thuốc. Bạn đau kéo dài, tê tay chân, khớp sưng, đang bị thoát vị hay thoái hóa thì hỏi bác sĩ trước. Người loãng xương nặng, có bệnh mạch máu hoặc đang uống thuốc chống đông cũng vậy."
+      },
+      {
+        "type": "h2",
+        "text": "9. Rượu xoa bóp uống được không?"
+      },
+      {
+        "type": "p",
+        "text": "Chai của shop không uống được, dù nền là rượu. Nhà có người hay uống rượu ngâm thì cất riêng, đừng để chung chỗ với rượu uống. Lỡ uống phải thì đến cơ sở y tế ngay, mang theo chai và gọi shop số 0933.458.485 để bác sĩ hỏi thêm."
+      },
+      {
+        "type": "h2",
+        "text": "10. Mua dầu xoa bóp võ cổ truyền Bình Định ở đâu?"
+      },
+      {
+        "type": "p",
+        "text": "Bạn đặt ngay trên [trang dầu xoa bóp](/san-pham/dau-vo), hoặc mua ở Shopee, TikTok Shop của Ayoya. Đơn đặt trên website được đồng kiểm khi nhận, trả tiền lúc nhận hàng cũng được. Hàng lỗi, vỡ hay giao sai thì xem [chính sách đổi trả](/chinh-sach/chinh-sach-doi-tra)."
+      },
+      {
+        "type": "p",
+        "text": "Đơn website gửi TP.HCM, Bình Dương dự kiến 1 đến 2 ngày làm việc, các tỉnh miền Nam khác 2 đến 4 ngày. Miền Trung, Tây Nguyên, miền Bắc 3 đến 7 ngày, gửi ra Hải Phòng cũng vậy. Chủ nhật và ngày lễ không tính."
+      },
+      {
+        "type": "p",
+        "text": "Tết này shop nghỉ gửi hàng từ 31/01/2027, làm lại ngày 12/02. Ở xa nên đặt trước 28/01, càng sớm càng tốt."
+      },
+      {
+        "type": "p",
+        "text": "Xem thêm [cách dùng cho người tập thể thao](/bai-viet/dau-xoa-bop-vo-thuat-binh-dinh-cho-nguoi-tap-the-thao) và [món quà cho cha mẹ](/bai-viet/dau-xoa-bop-binh-dinh-tang-cha-me)."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485.",
+      "Nội dung mang tính tham khảo, không thay thế tư vấn y tế chuyên môn."
+    ]
+  },
+  {
     "slug": "ngam-chan-bao-lau-thi-tot",
     "title": "Ngâm chân bao lâu thì tốt? Nước bao nhiêu độ và pha thế nào cho vừa",
     "seoTitle": "Ngâm chân bao lâu thì tốt? Nước mấy độ là vừa",
@@ -1314,7 +1552,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Bài thuốc xoa bóp này được dùng ở võ đường Hồng Khanh của gia đình chúng tôi tại Bình Định từ năm 1983, sau những buổi luyện tập cường độ cao. Xem [Chuyện nhà võ](/ve-chung-toi)."
+        "text": "Bài thuốc xoa bóp này được dùng ở võ đường Hồng Khanh của gia đình chúng tôi tại Bình Định từ năm 1983, sau những buổi luyện tập cường độ cao. Xem [Chuyện nhà võ](/ve-chung-toi). Còn phân vân giữa hai tên gọi thì đọc [dầu xoa bóp hay rượu xoa bóp](/bai-viet/dau-xoa-bop-hay-ruou-xoa-bop)."
       },
       {
         "type": "li",
