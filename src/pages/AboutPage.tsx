@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, HeartHandshake, MapPin, MessageCircle, Shield, Sparkles } from 'lucide-react';
-import { ALL_PRODUCTS, CONTACT_INFO, CORE_VALUES, REVIEW_SUMMARY } from '../data';
+import { ALL_PRODUCTS, CONTACT_INFO, CORE_VALUES, REVIEW_SUMMARY, YOUTUBE_TBN } from '../data';
 import { applySeo } from '../lib/seo';
 import { ABOUT_META } from '../lib/pageMeta';
 import { BINH_DINH_COVER } from '../data/binhDinh';
@@ -109,6 +109,12 @@ export default function AboutPage() {
               AYOYA. Từ đó đến nay, tôi vẫn trực tiếp chọn từng vị thảo dược, đóng gói từng đơn và trả lời từng tin nhắn của
               khách, không qua trung gian, không thuê đội chăm sóc khách hàng bên ngoài. Với tôi, đó là cách giữ đúng chất lượng
               và giữ đúng lời hứa.
+            </p>
+            <p>
+              Ngoài việc ở shop, tôi còn kể chuyện cổ học và truyện đêm khuya trên kênh{' '}
+              <a href={YOUTUBE_TBN} target="_blank" rel="noopener noreferrer" className="font-bold text-ayoya-green underline underline-offset-4">
+                YouTube Tri Bất Ngôn
+              </a>.
             </p>
           </div>
         </section>

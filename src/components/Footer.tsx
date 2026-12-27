@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { SHOPEE_LINK, CONTACT_INFO, TIKTOK_PROFILE } from '../data';
+import { SHOPEE_LINK, CONTACT_INFO, TIKTOK_PROFILE, YOUTUBE_TBN } from '../data';
 import { BRAND_DESCRIPTION, PILLARS } from '../data/pillars';
 import { POLICIES } from '../data/policies';
 import TikTokShopLink from './TikTokShopLink';
@@ -44,6 +44,7 @@ export default function Footer() {
           <a href={CONTACT_INFO.facebook} target="_blank" rel="noopener noreferrer" className={linkClass}>Facebook</a>
           <a href={CONTACT_INFO.instagram} target="_blank" rel="noopener noreferrer" className={linkClass}>Instagram</a>
           <a href={TIKTOK_PROFILE} target="_blank" rel="noopener noreferrer" className={linkClass}>TikTok</a>
+          <a href={YOUTUBE_TBN} target="_blank" rel="noopener noreferrer" className={linkClass}>YouTube Tri Bất Ngôn</a>
           <a href={SHOPEE_LINK} target="_blank" rel="noopener noreferrer" className={linkClass}>Gian hàng Shopee</a>
           <TikTokShopLink label="Gian hàng TikTok Shop" className={`${linkClass} text-left cursor-pointer`}>Gian hàng TikTok Shop</TikTokShopLink>
         </div>

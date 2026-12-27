@@ -1,6 +1,8 @@
 export const SHOPEE_LINK = 'https://shopee.vn/kiandli';
 export const TIKTOK_LINK = 'https://vt.tiktok.com/ZS4qEo8dm/?page=TikTokShop';
 export const TIKTOK_PROFILE = 'https://www.tiktok.com/@ayoyashop';
+// Kênh kể chuyện của Kiệt, không bán hàng. Đuôi utm để đếm người đi từ web sang.
+export const YOUTUBE_TBN = 'https://www.youtube.com/@tribatngon?utm_source=ayoya.com.vn';
 
 export const CONTACT_INFO = {
   address: '6A/3 Nguyễn Du, Phường Bình Hòa, TP.HCM',
