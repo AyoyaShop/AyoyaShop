@@ -111,7 +111,7 @@ export default function AboutPage() {
               và giữ đúng lời hứa.
             </p>
             <p>
-              Ngoài việc ở shop, tôi còn làm video về cổ học tinh hoa trên kênh{' '}
+              Ngoài việc ở shop, tôi còn làm video cổ học tinh hoa và truyện audio trên kênh{' '}
               <a href={YOUTUBE_TBN} target="_blank" rel="noopener noreferrer" className="font-bold text-ayoya-green underline underline-offset-4">
                 YouTube Tri Bất Ngôn
               </a>.
