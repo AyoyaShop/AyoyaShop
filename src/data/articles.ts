@@ -28,6 +28,233 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "xong-nha-thao-duoc-gia-bao-nhieu",
+    "title": "Xông nhà bằng thảo dược giá bao nhiêu? Giá gói, phí giao và cách dùng cho đỡ phí",
+    "seoTitle": "Xông nhà bằng thảo dược giá bao nhiêu?",
+    "description": "Giá gói thảo dược xông nhà Ayoya loại 1, 3, 5 gói, trong gói có gì, phí giao theo khu vực và một liệu trình hết bao nhiêu tiền.",
+    "published": "2026-12-29",
+    "productIds": [
+      "thao-moc-xong-nha",
+      "tram-huong-xong-nha"
+    ],
+    "lead": "Xông nhà bằng thảo dược giá bao nhiêu? Gói Như Ý - Cát Tường của Ayoya giá 70.000đ một gói 250g, có sẵn khay, than và nụ trầm.",
+    "hero": {
+      "src": "/articles/cach-xong-nha-cuoi-nam/goi-thao-duoc-xong-nha-nhu-y-cat-tuong.webp",
+      "alt": "Gói thảo dược xông nhà Như Ý – Cát Tường của Ayoya Shop",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Gói [Thảo Dược Xông Nhà Như Ý - Cát Tường](/san-pham/thao-moc-xong-nha) của Ayoya giá 70.000đ một gói 250g. Mua 3 gói giá 204.000đ, mua 5 gói giá 325.000đ. Giá chưa gồm phí giao, là giá trên website ngày 29/12/2026."
+      },
+      {
+        "type": "h2",
+        "text": "1. Vì sao không nên chỉ so giá theo cân nặng?"
+      },
+      {
+        "type": "p",
+        "text": "Nhiều người hỏi giá bằng cách lấy số gam chia ra rồi so với bột xông hoặc túi lá vài vị. Cách so đó bỏ qua thứ nằm trong gói. Hai gói nặng bằng nhau có thể khác hẳn về số vị và nguyên liệu."
+      },
+      {
+        "type": "p",
+        "text": "Giá một gói Như Ý - Cát Tường gồm bốn phần. Thứ nhất là hơn 38 vị thảo mộc: quế chi, đại hồi, thảo quả, sả, vỏ bưởi, hương nhu, ngải cứu, kinh giới, thương truật và nhiều vị khác, phối để mùi quyện vào nhau."
+      },
+      {
+        "type": "p",
+        "text": "Thứ hai là trầm hương, vị đắt nhất trong gói, giúp mùi đằm hơn. Thứ ba là công sơ chế: thảo dược được làm sạch bụi, chia cỡ đều, phơi sấy để không ẩm mốc, không tẩm hóa chất tạo mùi hay chất dẫn cháy."
+      },
+      {
+        "type": "p",
+        "text": "Thứ tư là công trộn và đóng gói bằng tay. Cân từng vị, trộn từng gói để gói nào cũng đủ, không gói toàn cành, gói toàn vụn."
+      },
+      {
+        "type": "h2",
+        "text": "2. Giá gói 1, 3 và 5 là bao nhiêu?"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Số gói",
+            "Giá",
+            "Mỗi gói"
+          ],
+          [
+            "1 gói",
+            "70.000đ",
+            "70.000đ"
+          ],
+          [
+            "3 gói",
+            "204.000đ",
+            "68.000đ"
+          ],
+          [
+            "5 gói",
+            "325.000đ",
+            "65.000đ"
+          ]
+        ]
+      },
+      {
+        "type": "img",
+        "src": "/articles/mot-goi-xong-nha-dung-may-lan/goi-le-va-combo-thao-duoc-xong-nha.webp",
+        "alt": "Các lựa chọn gói lẻ và combo thảo dược xông nhà của Ayoya Shop",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "Mỗi gói có thảo dược, 1 khay nhôm, 2 viên than, nụ trầm hương và 1 Phong Long Phù. Mỗi đơn có thêm 1 tờ hướng dẫn, 1 menu và 1 thẻ rùa phong thủy, dù bạn mua mấy gói."
+      },
+      {
+        "type": "h2",
+        "text": "3. Một căn nhà cần mấy gói?"
+      },
+      {
+        "type": "p",
+        "text": "Chung cư, nhà phố 1 đến 2 tầng, cửa hàng vừa và nhỏ thường dùng 1 gói cho một lần xông đủ các phòng và khu thờ."
+      },
+      {
+        "type": "p",
+        "text": "Nhà 3 đến 4 tầng, nhà có sân rộng hoặc kho thường dùng 2 gói, chia 2 khay than để khói đều và không nguội giữa chừng."
+      },
+      {
+        "type": "p",
+        "text": "Nhiều khách mua bộ 3 hoặc 5 gói để sẵn trong nhà, dùng vào Rằm, mùng Một, mùng 2 và 16 âm lịch, khi dọn nhà mới, khai trương hoặc những hôm trời nồm ẩm."
+      },
+      {
+        "type": "h2",
+        "text": "4. Một gói xông được bao lâu?"
+      },
+      {
+        "type": "p",
+        "text": "Xông trên than, một gói thường cho khói khoảng 25 đến 35 phút, tùy cách rải và gió trong nhà. Đừng đổ cả gói lên than một lần: khói sẽ đặc và hết sau khoảng 15 đến 20 phút."
+      },
+      {
+        "type": "p",
+        "text": "Cách shop hay dặn là chia gói làm 2 đến 3 lần. Rắc lớp đầu lên than hồng rồi bưng đi khắp nhà. Khi khói dịu thì rắc tiếp lớp sau. Các bước đầy đủ có trong bài [cách xông nhà cuối năm](/bai-viet/cach-xong-nha-cuoi-nam)."
+      },
+      {
+        "type": "h2",
+        "text": "5. Phí giao hết bao nhiêu?"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Khu vực",
+            "1 gói",
+            "3 gói",
+            "5 gói"
+          ],
+          [
+            "TP.HCM, Bình Dương",
+            "18.000đ",
+            "20.000đ",
+            "25.000đ"
+          ],
+          [
+            "Tỉnh khác ở miền Nam",
+            "22.000đ",
+            "24.000đ",
+            "29.000đ"
+          ],
+          [
+            "Miền Trung, Tây Nguyên, miền Bắc",
+            "22.000đ",
+            "27.000đ",
+            "35.000đ"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Phí thật khi giao có thể chênh khoảng 1.000đ đến 10.000đ. Nếu chênh, shop gọi báo trước khi gửi."
+      },
+      {
+        "type": "p",
+        "text": "Một kiện nhỏ vẫn chịu một mức phí tối thiểu. Ở TP.HCM, 1 gói chịu 18.000đ phí giao, còn 3 gói là 20.000đ. Nếu chắc sẽ dùng nhiều lần, mua bộ 3 gói lợi hơn."
+      },
+      {
+        "type": "h2",
+        "text": "6. Một liệu trình hết bao nhiêu tiền?"
+      },
+      {
+        "type": "p",
+        "text": "Mỗi lần xông dùng ít nhất 1 gói. Shop khuyên dùng liệu trình 4 gói cho nhà dùng 1 gói mỗi lần, cách nhau 3 đến 4 ngày. Mua 1 gói và 1 bộ 3 gói thì tiền hàng là 274.000đ. Mua bộ 5 gói là 325.000đ, dư 1 gói cho lần sau."
+      },
+      {
+        "type": "p",
+        "text": "Nếu bạn mới dùng lần đầu, mua 1 gói thử trước để xem mùi có hợp không. Xem thêm [một gói dùng được mấy lần](/bai-viet/mot-goi-xong-nha-dung-may-lan)."
+      },
+      {
+        "type": "h2",
+        "text": "7. Chọn gói thảo dược hay gói trầm hương?"
+      },
+      {
+        "type": "p",
+        "text": "Gói thảo dược giá 70.000đ, hơn 38 vị, hợp người thích mùi thảo mộc. [Gói Trầm Hương Xông Nhà Như Ý - Cát Tường](/san-pham/tram-huong-xong-nha) giá 125.000đ, lấy trầm hương làm chính."
+      },
+      {
+        "type": "h2",
+        "text": "8. Chuyện lúc làm gói xông"
+      },
+      {
+        "type": "p",
+        "text": "Điều tôi nhớ nhất khi làm nghề không phải đơn hàng lớn, mà là những lần ngồi cân chia 38 vị. Chỉ cần mở bao quế chi, đại hồi hay chạm tay vào trầm vụn là cả góc xưởng thơm ấm lên."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-xong-nha-cuoi-nam/thao-duoc-xong-nha-tren-met-tre.webp",
+        "alt": "Thảo dược xông nhà trải trên mẹt tre",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "type": "p",
+        "text": "Có một anh khách ở xa đặt vài gói về xông căn nhà vừa sửa. Sau đó anh nhắn rằng mùi khói gợi nhớ bếp củi và tiệm thuốc Bắc ngày xưa. Nghe vậy, công nhặt từng cọng rác, cân từng vị thấy đáng."
+      },
+      {
+        "type": "h2",
+        "text": "9. Cần cẩn thận gì khi xông?"
+      },
+      {
+        "type": "p",
+        "text": "Khay nhôm nóng lên nhanh, bạn lót đĩa sứ hoặc viên gạch bên dưới. Mở cửa cho thoáng và tránh hít khói đậm đặc lâu. Để xa trẻ em và đồ dễ cháy."
+      },
+      {
+        "type": "p",
+        "text": "Ở chung cư sợ báo cháy thì dùng cách đun nước: cho 1 gói vào nồi với 2 đến 3 lít nước, đun sôi 5 đến 7 phút rồi mang đi xông."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cach-xong-nha-cuoi-nam/xong-nha-chung-cu.webp",
+        "alt": "Phòng khách căn hộ mở cửa thông thoáng trước khi xông nhà",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "10. Mua ở đâu, trả tiền thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Bạn mua tại website này, Shopee hoặc TikTok Shop. Giá trên sàn có thể khác khi sàn chạy khuyến mãi."
+      },
+      {
+        "type": "p",
+        "text": "Bạn được đồng kiểm khi nhận hàng. Nếu chọn trả khi nhận, bạn kiểm xong rồi trả tiền mặt cho người giao. Shop cũng nhận chuyển khoản. Từ 31/01/2027 shop nghỉ gửi hàng ăn Tết, bạn nên đặt sớm."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485.",
+      "Nội dung mang tính tham khảo theo kinh nghiệm dân gian, không thay thế tư vấn y tế chuyên môn."
+    ]
+  },
+  {
     "slug": "dau-xoa-bop-hay-ruou-xoa-bop",
     "title": "Dầu xoa bóp hay rượu xoa bóp? Cách chọn và giá",
     "seoTitle": "Dầu xoa bóp hay rượu xoa bóp? Cách chọn và giá",
@@ -3172,7 +3399,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Chỉ nên mua số gói bạn dùng hết trong hạn sử dụng. Phí giao hàng tùy địa chỉ và khối lượng kiện, bạn xem tổng tiền ở bước đặt hàng."
+        "text": "Chỉ nên mua số gói bạn dùng hết trong hạn sử dụng. Phí giao hàng tùy địa chỉ và khối lượng kiện, bạn xem tổng tiền ở bước đặt hàng. Giá từng bộ và phí giao theo khu vực có trong bài [xông nhà bằng thảo dược giá bao nhiêu](/bai-viet/xong-nha-thao-duoc-gia-bao-nhieu)."
       },
       {
         "type": "p",
@@ -3641,7 +3868,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Giá 70.000đ một gói, 204.000đ combo 3 gói, 325.000đ 5 gói. Mỗi gói 250g, có sẵn 1 khay nhôm, 2 viên than, nụ trầm hương và 1 Phong Long Phù. Mỗi đơn tặng thêm 1 thẻ rùa phong thủy."
+        "text": "Giá 70.000đ một gói, 204.000đ combo 3 gói, 325.000đ 5 gói. Mỗi gói 250g, có sẵn 1 khay nhôm, 2 viên than, nụ trầm hương và 1 Phong Long Phù. Mỗi đơn tặng thêm 1 thẻ rùa phong thủy. Xem thêm [giá gói và phí giao](/bai-viet/xong-nha-thao-duoc-gia-bao-nhieu)."
       },
       {
         "type": "p",
