@@ -28,6 +28,216 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "cung-ong-tao-truoc-hay-don-ban-tho-truoc",
+    "title": "Cúng ông Công ông Táo trước hay dọn bàn thờ trước?",
+    "seoTitle": "Cúng ông Táo trước hay dọn bàn thờ trước?",
+    "description": "Cúng ông Công ông Táo trước hay dọn bàn thờ trước? Bảng chia việc nên làm trước lễ, việc để sau và lịch gợi ý cho ngày 23 tháng Chạp 30/01/2027.",
+    "published": "2026-12-31",
+    "productIds": [
+      "nuoc-lau-ban-tho",
+      "nhang-tram-cao-cap"
+    ],
+    "lead": "Cúng ông Công ông Táo trước hay dọn bàn thờ trước? Nhiều nhà dọn gọn trước, cúng tiễn xong mới bao sái và tỉa chân nhang. Dưới đây là bảng chia việc và lịch gợi ý cho 23 tháng Chạp năm nay.",
+    "hero": {
+      "src": "/articles/cung-ong-tao-truoc-hay-don-ban-tho-truoc/cung-ong-tao-truoc-hay-don-ban-tho.webp",
+      "alt": "Bàn thờ gia tiên đã dọn gọn, có đĩa trái cây, khăn lau để bên cạnh",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Thứ tự này là nếp quen của nhiều nhà, không phải luật. Ở đâu, nhà nào có lệ khác thì cứ theo lệ nhà mình. Phần dưới nói vì sao người ta hay làm vậy và cách chia việc cho đỡ cập rập."
+      },
+      {
+        "type": "h2",
+        "text": "Vì sao nhiều nhà cúng trước, bao sái sau?"
+      },
+      {
+        "type": "p",
+        "text": "Theo quan niệm dân gian, bàn thờ và bát hương là nơi các vị thần ngự. Ông Công ông Táo đã về trời thì lúc đó dọn kỹ, xê dịch đồ thờ cũng yên tâm hơn."
+      },
+      {
+        "type": "p",
+        "text": "Trên [VietNamNet](https://vietnamnet.vn/bao-sai-ban-tho-nam-2026-truoc-hay-sau-le-cung-ong-cong-ong-tao-2486692.html), nhà nghiên cứu văn hóa Phạm Đình Hải khuyên tách hai việc. Trước lễ, dọn dẹp và bày biện cho gọn. Sau lễ mới bao sái, tỉa chân nhang."
+      },
+      {
+        "type": "p",
+        "text": "Cũng có nhà lau dọn xong mới cúng, để mâm lễ đặt lên chỗ sạch. [Báo Nông nghiệp và Môi trường](https://nongnghiepmoitruong.vn/don-ban-tho-nen-lam-truoc-hay-sau-khi-cung-ong-cong-ong-tao-d417884.html) ghi nhận cả hai cách, tùy quan niệm và sắp xếp của mỗi gia đình. Điều nên nhớ là làm xong trước bữa cúng tất niên."
+      },
+      {
+        "type": "h2",
+        "text": "Việc nào làm trước lễ, việc nào để sau?"
+      },
+      {
+        "type": "p",
+        "text": "Cách dễ nhất là chia theo một câu hỏi: việc này có đụng tới bát hương không. Không đụng thì làm trước được. Có đụng thì nhiều nhà để sau lễ."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Việc",
+            "Trước lễ tiễn",
+            "Sau lễ tiễn"
+          ],
+          [
+            "Quét trần, lau cửa, dọn lối quanh bàn thờ",
+            "Nên làm",
+            ""
+          ],
+          [
+            "Bỏ hoa héo, trái cây cũ, thay nước",
+            "Nên làm",
+            ""
+          ],
+          [
+            "Lau mặt bàn chỗ đặt mâm lễ, không xê dịch bát hương",
+            "Được",
+            ""
+          ],
+          [
+            "Kiểm tra đèn điện, dây cắm trên bàn thờ",
+            "Nên làm",
+            ""
+          ],
+          [
+            "Hạ đồ thờ xuống lau từng món",
+            "",
+            "Nên để sau"
+          ],
+          [
+            "Tỉa chân nhang, bớt tro",
+            "",
+            "Nên để sau"
+          ],
+          [
+            "Bày lại bàn thờ đón Tết",
+            "",
+            "Làm sau cùng"
+          ]
+        ]
+      },
+      {
+        "type": "img",
+        "src": "/articles/cung-ong-tao-truoc-hay-don-ban-tho-truoc/don-gon-truoc-le.webp",
+        "alt": "Tay lau mặt bàn thờ bằng khăn mềm, bát hương vẫn để nguyên chỗ",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "Năm 2027, 23 tháng Chạp là ngày nào?"
+      },
+      {
+        "type": "p",
+        "text": "Ngày 23 tháng Chạp rơi vào thứ Bảy, 30/01/2027. Giao thừa là đêm thứ Sáu, 05/02/2027. Từ sau lễ tiễn tới giao thừa bạn còn gần một tuần, không cần làm hết trong một buổi."
+      },
+      {
+        "type": "p",
+        "text": "Theo tục, nhiều nhà tiễn ông Táo trước trưa ngày 23. Nhà đi làm có thể chia việc như sau:"
+      },
+      {
+        "type": "li",
+        "text": "Tối thứ Năm, thứ Sáu (28 và 29/01): quét dọn quanh bàn thờ, giặt khăn, xem lại đèn và dây điện."
+      },
+      {
+        "type": "li",
+        "text": "Sáng thứ Bảy 30/01: thay nước, bày lễ, cúng tiễn."
+      },
+      {
+        "type": "li",
+        "text": "Chiều thứ Bảy hoặc Chủ nhật: đợi nhang tắt hẳn, rồi lau kỹ và tỉa chân nhang."
+      },
+      {
+        "type": "li",
+        "text": "Những ngày còn lại: bày lại đồ thờ, chuẩn bị hoa quả cho tất niên."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cung-ong-tao-truoc-hay-don-ban-tho-truoc/mam-le-tien-ong-tao.webp",
+        "alt": "Mâm lễ gồm xôi, gà luộc và trái cây bày trên bàn trước bàn thờ",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "Lỡ dọn kỹ trước khi cúng thì có sao không?"
+      },
+      {
+        "type": "p",
+        "text": "Không cần làm lại. Thứ tự này là phong tục, chưa có gì cho thấy làm khác đi sẽ gây ra chuyện gì. Nếu thấy chưa yên lòng, bạn làm theo cách người lớn trong nhà vẫn làm, chẳng hạn thắp một nén nhang thưa lại."
+      },
+      {
+        "type": "p",
+        "text": "Chiều ngược lại cũng vậy. Bận quá, chưa kịp lau trước lễ, bạn chỉ cần dọn một khoảng sạch để đặt mâm. Phần còn lại để sau."
+      },
+      {
+        "type": "h2",
+        "text": "Sau lễ, lau và tỉa theo thứ tự nào?"
+      },
+      {
+        "type": "p",
+        "text": "Đợi nhang tắt hẳn và tro nguội. Lau từ trên cao xuống thấp. Khi tỉa chân nhang, một tay giữ bát hương, tay kia rút từng ít một, rồi quét tro rơi và lau lại lần cuối."
+      },
+      {
+        "type": "p",
+        "text": "Phần này Ayoya đã viết riêng: [cách lau dọn bàn thờ ngày Tết](/bai-viet/lau-don-ban-tho-ngay-tet) theo từng chất liệu, và [cách tỉa chân nhang từng bước](/bai-viet/tia-chan-nhang-cuoi-nam), kèm chuyện để lại mấy chân."
+      },
+      {
+        "type": "p",
+        "text": "Để lau, nước ấm sạch và khăn mềm là đủ cho nhiều món. Nhà thích mùi thảo mộc có thể dùng [Nước Lau Bàn Thờ Cửu Vị Hương](/san-pham/nuoc-lau-ban-tho), chai 500ml giá 87.000đ. Đồ sơn son thếp vàng hay đồ đồng thì thử ở góc khuất trước."
+      },
+      {
+        "type": "h2",
+        "text": "Ngày 23 cần giữ an toàn những gì?"
+      },
+      {
+        "type": "p",
+        "text": "Ngày này vừa nấu mâm lễ, vừa thắp nhang, vừa hóa vàng, nên cần để ý lửa. [Công an TP. Hà Nội](https://lsvn.vn/cong-an-ha-noi-khuyen-cao-dam-bao-an-toan-pccc-khi-thap-huong-tho-cung-tai-moi-gia-dinh-a151555.html) khuyên:"
+      },
+      {
+        "type": "li",
+        "text": "Để bát hương cách xa vật dễ cháy trên bàn thờ."
+      },
+      {
+        "type": "li",
+        "text": "Không ra khỏi nhà khi hương chưa tắt, không thắp hương vòng qua đêm."
+      },
+      {
+        "type": "li",
+        "text": "Đốt vàng mã phải có người trông, đúng nơi quy định, xa vật dễ cháy, không đốt quá nhiều."
+      },
+      {
+        "type": "p",
+        "text": "Nhiều nhà còn thả cá chép sau lễ. Bạn thả nhẹ tay sát mặt nước và mang túi ni lông về, đừng bỏ lại bên bờ."
+      },
+      {
+        "type": "img",
+        "src": "/articles/cung-ong-tao-truoc-hay-don-ban-tho-truoc/ca-chep-cho-tha.webp",
+        "alt": "Ba con cá chép đỏ trong chậu nước sạch trước khi mang đi thả",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "Chuẩn bị gì từ bây giờ?"
+      },
+      {
+        "type": "p",
+        "text": "Còn khoảng một tháng, bạn đủ thời gian xem lại khăn lau, chổi nhỏ, khay đặt đồ và lượng nhang còn trong nhà. Đang phân vân mùi nhang cho ngày Tết thì đọc bài [nên thắp nhang trầm hay nhang quế](/bai-viet/chon-nhang-ban-tho). Nhà hợp mùi trầm có thể xem [Nhang Trầm Hương Cao Cấp](/san-pham/nhang-tram-cao-cap), hộp 50 cây giá 95.000đ."
+      },
+      {
+        "type": "p",
+        "text": "Giá là giá trên web lúc viết bài, có thể thay đổi."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485.",
+      "Phần phong tục mang tính tham khảo; mỗi vùng, mỗi nhà có nếp riêng."
+    ]
+  },
+  {
     "slug": "xong-nha-thao-duoc-gia-bao-nhieu",
     "title": "Xông nhà bằng thảo dược giá bao nhiêu? Giá gói, phí giao và cách dùng cho đỡ phí",
     "seoTitle": "Xông nhà bằng thảo dược giá bao nhiêu?",
@@ -708,7 +918,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Thời điểm quen thuộc nhất là sau khi cúng ông Công ông Táo, làm cùng lúc với lau dọn bàn thờ. Đây là nếp quen, không phải ngày bắt buộc."
+        "text": "Thời điểm quen thuộc nhất là sau khi cúng ông Công ông Táo, làm cùng lúc với lau dọn bàn thờ. Đây là nếp quen, không phải ngày bắt buộc. Còn phân vân thứ tự, xem bài [cúng ông Táo trước hay dọn bàn thờ trước](/bai-viet/cung-ong-tao-truoc-hay-don-ban-tho-truoc)."
       },
       {
         "type": "p",
@@ -2515,7 +2725,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Nhiều nhà bao sái vào những ngày cuối năm, trước giao thừa. Không có một ngày bắt buộc cho mọi nhà: bạn chọn lúc hợp sinh hoạt và nếp nhà mình."
+        "text": "Nhiều nhà bao sái vào những ngày cuối năm, trước giao thừa. Không có một ngày bắt buộc cho mọi nhà: bạn chọn lúc hợp sinh hoạt và nếp nhà mình. Riêng ngày 23 tháng Chạp, xem [việc nào làm trước lễ tiễn ông Táo, việc nào để sau](/bai-viet/cung-ong-tao-truoc-hay-don-ban-tho-truoc)."
       },
       {
         "type": "li",
