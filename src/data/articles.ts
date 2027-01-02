@@ -28,6 +28,213 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    "slug": "lau-ban-tho-than-tai-bang-nuoc-gi",
+    "title": "Lau bàn thờ Thần Tài bằng nước gì? Cách lau từng món",
+    "seoTitle": "Lau bàn thờ Thần Tài bằng nước gì? Cách lau từng món",
+    "description": "Lau bàn thờ Thần Tài bằng nước gì? Cách chọn nước ấm, rượu gừng, nước thơm theo từng chất liệu, thứ tự lau và an toàn điện trước ngày vía 15/02/2027.",
+    "published": "2027-01-02",
+    "productIds": [
+      "nuoc-lau-ban-tho"
+    ],
+    "lead": "Lau bàn thờ Thần Tài bằng nước gì? Nước sạch ấm là đủ cho phần lớn đồ thờ. Nhiều nhà còn dùng nước thơm, rượu trắng hoặc nước gừng. Chọn loại nào nên tùy chất liệu từng món.",
+    "hero": {
+      "src": "/articles/lau-ban-tho-than-tai-bang-nuoc-gi/lau-ban-tho-than-tai.webp",
+      "alt": "Bàn thờ Thần Tài Ông Địa đặt sát đất đã dọn gọn, khăn lau và chén nước để bên cạnh",
+      "width": 1280,
+      "height": 720
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Không có một loại nước bắt buộc cho mọi nhà. Điều đáng để ý hơn là khăn sạch dùng riêng, khăn không quá ướt, và món nào sợ ẩm thì lau khô ngay."
+      },
+      {
+        "type": "h2",
+        "text": "Nên lau bằng nước gì?"
+      },
+      {
+        "type": "p",
+        "text": "Nước sạch ấm là lựa chọn an toàn nhất khi bạn chưa rõ lớp sơn của tượng. Nếu nhà quen dùng nước thơm thì có vài cách hay gặp."
+      },
+      {
+        "type": "p",
+        "text": "Trên [báo Thanh Niên](https://thanhnien.vn/cach-chuan-bi-mam-cung-va-bai-khan-ngay-via-than-tai-185250206204125859.htm), TS Dương Hoàng Lộc nói các gia đình có thể lau tượng ông Thần Tài, Thổ Địa bằng nước sạch pha cánh hoa tươi, rượu trắng hoặc nước gừng, dùng khăn sạch để tẩy bụi."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Loại nước",
+            "Hợp với",
+            "Lưu ý"
+          ],
+          [
+            "Nước sạch ấm",
+            "Hầu hết đồ thờ",
+            "Lau lại bằng khăn khô"
+          ],
+          [
+            "Nước pha cánh hoa tươi",
+            "Đồ sứ, gốm tráng men",
+            "Lọc bỏ xác hoa để không bám vào kẽ tượng"
+          ],
+          [
+            "Nước gừng, rượu gừng",
+            "Đồ sứ tráng men, kính",
+            "Rượu có thể làm bạc sơn, thử góc khuất trước"
+          ],
+          [
+            "Rượu trắng",
+            "Đồ sứ tráng men, kính",
+            "Để xa nhang, nến và đèn dầu đang cháy"
+          ],
+          [
+            "Nước lau bàn thờ pha sẵn",
+            "Đồ thờ, mặt bàn",
+            "Làm theo tỷ lệ ghi trên chai"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Nhà ngại nấu nước thơm có thể dùng [Nước Lau Bàn Thờ Cửu Vị Hương](/san-pham/nuoc-lau-ban-tho) của Ayoya. Chai 500ml giá 87.000đ, gồm nước tinh khiết và tinh chất 9 loại thảo mộc: mùi già, quế, đại hồi, đinh hương, gừng, hương nhu, bạc hà, sả, vỏ bưởi. Không cồn, không chất tẩy công nghiệp. Dùng nguyên chất hoặc pha 1 phần với 3 phần nước ấm."
+      },
+      {
+        "type": "h2",
+        "text": "Lau từng món theo chất liệu thế nào?"
+      },
+      {
+        "type": "p",
+        "text": "Đồ càng nhiều sơn, nhũ, giấy thì càng lau khô tay. Đồ men bóng thì thoải mái hơn."
+      },
+      {
+        "type": "li",
+        "text": "Tượng sứ tráng men: khăn thấm nước, lau nhẹ từ đầu xuống chân, rồi lau khô."
+      },
+      {
+        "type": "li",
+        "text": "Tượng sơn màu, dát nhũ vàng: phủi bụi bằng cọ mềm trước, sau đó lau bằng khăn hơi ẩm. Không ngâm, không chà."
+      },
+      {
+        "type": "li",
+        "text": "Khung thờ bằng gỗ: khăn vắt thật ráo, lau theo thớ gỗ, lau khô ngay."
+      },
+      {
+        "type": "li",
+        "text": "Đồ đồng: lau khô hoặc hơi ẩm, không dùng miếng nhám."
+      },
+      {
+        "type": "li",
+        "text": "Chén, đĩa, lọ hoa: rửa bằng nước sạch trong chậu riêng, úp ráo rồi mới đặt lại."
+      },
+      {
+        "type": "li",
+        "text": "Đồ giấy như thỏi vàng giấy, câu đối: chỉ phủi bụi bằng cọ khô."
+      },
+      {
+        "type": "img",
+        "src": "/articles/lau-ban-tho-than-tai-bang-nuoc-gi/lau-tuong-bang-khan-mem.webp",
+        "alt": "Tay cầm khăn mềm lau nhẹ tượng Ông Địa bằng sứ tráng men",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "Lau theo thứ tự nào?"
+      },
+      {
+        "type": "p",
+        "text": "Lau từ trên xuống dưới, từ trong ra ngoài, nền nhà để sau cùng. Làm vậy bụi không rơi lại vào chỗ đã sạch."
+      },
+      {
+        "type": "li",
+        "text": "Đợi nhang tắt hẳn, rút điện đèn thờ."
+      },
+      {
+        "type": "li",
+        "text": "Chuẩn bị khay sạch, hai khăn mềm dùng riêng và một cọ nhỏ."
+      },
+      {
+        "type": "li",
+        "text": "Nhấc chén nước, lọ hoa, đĩa trái cây ra khay."
+      },
+      {
+        "type": "li",
+        "text": "Lau tượng và khung thờ. Bát hương nhiều nhà giữ nguyên chỗ: một tay giữ, một tay lau quanh."
+      },
+      {
+        "type": "li",
+        "text": "Lau mặt sàn dưới bàn thờ, rồi đợi khô hẳn mới đặt đồ lại và cắm điện."
+      },
+      {
+        "type": "p",
+        "text": "Nhà có lệ khấn xin trước khi dọn hay chọn người dọn thì cứ theo lệ nhà. Cần tỉa chân nhang, xem [cách tỉa chân nhang từng bước](/bai-viet/tia-chan-nhang-cuoi-nam)."
+      },
+      {
+        "type": "img",
+        "src": "/articles/lau-ban-tho-than-tai-bang-nuoc-gi/khay-do-tho-va-khan-lau.webp",
+        "alt": "Khay đặt tạm chén nước, lọ hoa, khăn mềm và cọ nhỏ trên nền gạch",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "h2",
+        "text": "Bàn thờ đặt sát đất cần giữ an toàn gì?"
+      },
+      {
+        "type": "p",
+        "text": "Ở Nam bộ, Thần Tài thường được thờ chung với Ông Địa, [đặt dưới đất và nhìn ra cửa chính](https://thanhnien.vn/ngay-via-than-tai-ong-than-tai-la-ai-mua-vang-ngay-nay-co-hen-ca-nam-post1427903.html). Vị trí thấp nên dễ dính nước lau nhà, đồ đạc và chân người qua lại."
+      },
+      {
+        "type": "li",
+        "text": "Rút điện trước khi lau, tay khô mới cắm lại."
+      },
+      {
+        "type": "li",
+        "text": "Xem dây đèn có nứt, hở hay bị đồ đè lên không."
+      },
+      {
+        "type": "li",
+        "text": "Để bát hương xa vật dễ cháy, không ra khỏi nhà khi nhang chưa tắt."
+      },
+      {
+        "type": "p",
+        "text": "[Công an TP. Hà Nội cũng khuyến cáo](https://laodong.vn/ldt/tin-tuc/canh-bao-nguy-co-chay-no-tu-viec-tho-cung-dot-vang-ma-trong-nha-dan-1547394.ldo): thiết bị điện trên bàn thờ phải an toàn, có chỗ đóng ngắt; không thắp hương vòng qua đêm."
+      },
+      {
+        "type": "h2",
+        "text": "Nên lau khi nào, trước vía Thần Tài ra sao?"
+      },
+      {
+        "type": "p",
+        "text": "Lau khi thấy bụi là được, không cần theo lịch cố định. Năm 2027, vía Thần Tài (mùng 10 tháng Giêng) rơi vào thứ Hai 15/02. Nhiều nhà lau dọn trước ngày đó, để sáng vía chỉ còn bày lễ."
+      },
+      {
+        "type": "p",
+        "text": "Nhà bán hàng nghỉ Tết có thể chia làm hai lần: lau kỹ cuối năm, trước giao thừa 05/02; đến ngày mùng 8, mùng 9 chỉ lau bụi và thay hoa, thay nước."
+      },
+      {
+        "type": "img",
+        "src": "/articles/lau-ban-tho-than-tai-bang-nuoc-gi/thay-hoa-thay-nuoc.webp",
+        "alt": "Thay bình hoa cúc tươi trên bàn thờ Thần Tài có ba chén nước nhỏ",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "p",
+        "text": "Bàn thờ gia tiên thì cách làm khác một chút, bạn xem bài [lau dọn bàn thờ ngày Tết](/bai-viet/lau-don-ban-tho-ngay-tet). Còn ngày ông Táo nên làm gì trước, xem [cúng ông Táo trước hay dọn bàn thờ trước](/bai-viet/cung-ong-tao-truoc-hay-don-ban-tho-truoc)."
+      },
+      {
+        "type": "p",
+        "text": "Giá là giá trên web lúc viết bài, có thể thay đổi."
+      }
+    ],
+    "notes": [
+      "Người viết: Nguyễn Tuấn Kiệt, Ayoya Shop. Điện thoại/Zalo: 0933.458.485.",
+      "Phần phong tục mang tính tham khảo; mỗi vùng, mỗi nhà có nếp riêng."
+    ]
+  },
+  {
     "slug": "cung-ong-tao-truoc-hay-don-ban-tho-truoc",
     "title": "Cúng ông Công ông Táo trước hay dọn bàn thờ trước?",
     "seoTitle": "Cúng ông Táo trước hay dọn bàn thờ trước?",
@@ -2725,7 +2932,7 @@ export const ARTICLES: Article[] = [
       },
       {
         "type": "p",
-        "text": "Nhiều nhà bao sái vào những ngày cuối năm, trước giao thừa. Không có một ngày bắt buộc cho mọi nhà: bạn chọn lúc hợp sinh hoạt và nếp nhà mình. Riêng ngày 23 tháng Chạp, xem [việc nào làm trước lễ tiễn ông Táo, việc nào để sau](/bai-viet/cung-ong-tao-truoc-hay-don-ban-tho-truoc)."
+        "text": "Nhiều nhà bao sái vào những ngày cuối năm, trước giao thừa. Không có một ngày bắt buộc cho mọi nhà: bạn chọn lúc hợp sinh hoạt và nếp nhà mình. Riêng ngày 23 tháng Chạp, xem [việc nào làm trước lễ tiễn ông Táo, việc nào để sau](/bai-viet/cung-ong-tao-truoc-hay-don-ban-tho-truoc). Bàn thờ Thần Tài đặt sát đất thì xem riêng [lau bàn thờ Thần Tài bằng nước gì](/bai-viet/lau-ban-tho-than-tai-bang-nuoc-gi)."
       },
       {
         "type": "li",
